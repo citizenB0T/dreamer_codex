@@ -1,0 +1,126 @@
+# Gestion des doutes, imprévus & cadre éthique (Boîte à outils de crise)
+
+Animer un ARG dans une classe de secondaire supérieur (15–18 ans) implique forcément des imprévus : un élève très malin fait une recherche OSINT dès le premier jour, un autre angoisse à l'idée d'être espionné, un troisième refuse catégoriquement d'installer quoi que ce soit. Cette boîte à outils prépare vos réponses à chaque scénario.
+
+---
+
+## 1. FAQ de crise : « Que faire si... ? »
+
+<details open>
+<summary>Un élève devine trop tôt que « c'est un faux / un jeu / un montage du prof »</summary>
+
+**Réflexe #1 : Ne vous braquez pas et ne niez pas avec agressivité.** Un mensonge trop appuyé brise la relation de confiance enseignant-élève.
+
+**Réponse recommandée (posture de l'allié neutre) :**
+*« Ah bon, tu penses ? Qu'est-ce qui te met la puce à l'oreille ? Garde tes preuves de côté, c'est super intéressant qu'on vérifie ça ensemble plus tard. »*
+
+**Si l'élève a déjà trouvé des preuves irréfutables** (ex. nom de domaine fictif, absence d'entreprise NOO à la BCE belge, code source) :
+1. Félicitez-le discrètement en aparté à la fin du cours pour son **excellent réflexe de lecture latérale** !
+2. Proposez-lui un rôle valorisant de **« complice silencieux / observateur »** jusqu'au débriefing : *« Tu as grillé le dispositif grâce à un vrai réflexe de fact-checking, bravo ! Est-ce que tu acceptes de ne pas spoiler les autres d'ici la fin de l'expérience ? Tu m'aideras à co-animer le débriefing sur ce qui t'a permis de vérifier. »* Dans 95 % des cas, les élèves adorent ce statut de complice !
+
+</details>
+
+<details>
+<summary>Un élève fait une lecture latérale en classe (Google, Wikipédia, BCE) et crie « NOO n'existe pas ! »</summary>
+
+1. Ne paniquez pas : **c'est un succès pédagogique**, même s'il arrive plus tôt que prévu !
+2. En pleine classe, temporisez calmement : *« Tiens, c'est curieux, ils nous ont dit que c'était une jeune start-up en phase bêta fermée... Ou alors tu as peut-être mis le doigt sur quelque chose de très important. Ne tirez pas de conclusion trop vite, on garde cette question ouverte pour la suite. »*
+3. Si toute la classe a percé l'illusion, ne vous acharnez pas dans le déni : basculez avec humour et élégance en mode **« simulation assumée »** (*« OK, vous êtes trop forts, vous avez appliqué les bons réflexes avant même qu'on vous les apprenne — continuons l'expérience comme une simulation grandeur nature pour voir jusqu'où vont leurs stratégies ! »*). Un ARG joué en « suspension consentie de l'incrédulité » fonctionne encore très bien pédagogiquement.
+
+</details>
+
+<details>
+<summary>Un élève refuse de donner ses données personnelles ou de participer au test de n00bi</summary>
+
+**Ne le forcez JAMAIS.** Dans l'esprit même de l'EMI et du RGPD, refuser une collecte excessive de données est un comportement citoyen exemplaire !
+
+- Proposez-lui d'utiliser un **compte invité / pseudonyme** ou des réponses 100 % fictives.
+- Ou confiez-lui un rôle d'**observateur critique** assis à côté d'un binôme volontaire, chargé de lister tout ce qui lui semble douteux dans l'interface.
+- Au débriefing (Étape 5), ce refus deviendra un formidable point d'appui pour discuter du **consentement éclairé**.
+
+</details>
+
+<details>
+<summary>Un élève ressent une vraie angoisse, de la paranoïa ou de la détresse émotionnelle (ex. peur d'être piraté ou attachement à « l'IA torturée »)</summary>
+
+**Priorité absolue : sécurité psychologique > immersion.**
+
+- Sortez immédiatement du jeu **en aparté** avec cet élève.
+- Parlez-lui franchement, sans infantilisation : *« Je vais te rassurer tout de suite hors cadre : c'est une simulation pédagogique montée pour le cours. Ton téléphone n'est pas piraté, personne ne collecte tes données réelles et aucune IA ne souffre. Je te le dis à toi pour que tu sois parfaitement serein·e ; si tu veux, tu peux garder le secret pour les autres ou te mettre en retrait de l'activité. »*
+- Prévenez l'équipe PMS / éducateurs si l'élève montre un mal-être qui dépasse le cadre du jeu.
+
+</details>
+
+<details>
+<summary>Un élève prend les rumeurs du Kernel au premier degré et s'en prend verbalement à l'école ou à vous</summary>
+
+Il peut arriver qu'un adolescent s'indigne sincèrement : *« Comment l'école ose-t-elle nous livrer à une entreprise qui vole nos données ?! »*
+
+- Accueillez l'émotion sans vous sentir attaqué personnellement : *« Je comprends ta réaction, tu poses une vraie question sur la responsabilité de l'école face aux outils numériques. Note exactement ce qui te choque : on fera une vraie mise au point ensemble après le test. »*
+- Cette indignation est précisément ce qui nourrira l'encadré **« Gouvernance scolaire et responsabilité des institutions éducatives »** au [Module 2](#/emi-module-2).
+
+</details>
+
+<details>
+<summary>Un élève pose une question technique très pointue (chiffrement, proxy, backdoor, AI Act)</summary>
+
+Vous n'avez **pas** à être ingénieur en cybersécurité ! Votre posture d'enseignant non spécialiste est même plus réaliste :
+- *« Là tu me poses une colle technique, je ne suis pas développeur chez NOO ! Note la question, on la décortiquera ensemble après l'expérience. »*
+- Au débriefing, utilisez les fiches [Module 3 (Algorithmes, backdoors & biais)](#/emi-module-3) et [Matrice & Bibliographie](#/emi-matrice-biblio) pour apporter les réponses exactes.
+
+</details>
+
+---
+
+## 2. Cadre déontologique et conformité RGPD réelle
+
+Un ARG sur la protection des données doit lui-même être **irréprochable** sur le plan éthique et juridique :
+
+1. **Aucune collecte réelle illicite** : assurez-vous que l'application de jeu `n00bi` utilisée dans le cadre du Projet DREAMER ne conserve aucune donnée personnelle sensible réelle des élèves (ou fonctionne sur identifiants anonymisés/pseudonymes avec purge garantie après le projet).
+2. **Respect de la dignité au débriefing** : interdiction absolue de se moquer d'un élève qui « s'est fait avoir ». Rappelez toujours que même des adultes et des experts se font piéger par des *dark patterns* et des manipulations émotionnelles bien conçues.
+3. **Transparence institutionnelle en amont** : la direction de l'école (et idéalement l'équipe éducative proche) doit être informée **avant** l'Étape 1, afin qu'un collègue ou un parent inquiet qui appelle le secrétariat reçoive immédiatement une réponse sereine et cohérente.
+4. **Droit à l'oubli après le jeu** : les affiches et flyers de l'Étape 1 doivent être retirés des couloirs après l'expérience pour éviter toute confusion avec d'autres classes.
+
+---
+
+## 3. Modèles de communication prêts à l'emploi
+
+### A. Note confidentielle à la direction (avant l'Étape 1)
+
+> [!SCRIPT] Modèle de courriel confidentiel à la direction
+> Objet : [Confidentiel] Projet ludopédagogique EMI « DREAMER » — Classe de [Classe]
+>
+> Bonjour [Nom du/de la directeur·rice],
+>
+> Dans le cadre de l'éducation aux médias et à la citoyenneté numérique (référentiels FWB / CSEM), je souhaite mener avec la classe de [Classe] le dispositif pédagogique « Projet DREAMER » entre [Mois] et mars 2027.
+>
+> Il s'agit d'une simulation immersive en réalité alternée (ARG) en 5 étapes permettant aux élèves d'éprouver concrètement les enjeux liés à l'intelligence artificielle, à la collecte de données personnelles (EdTech/RGPD) et à la désinformation :
+> 1. Affichage discret de faux tracts/affiches critiques autour d'une entreprise fictive (« NOO ») dans le local ;
+> 2. Séance de 50 min de test d'un assistant fictif (« n00bi ») ;
+> 3. Annonce courte de sélection pour une sortie pédagogique à Namur en mars 2027 ;
+> 4. Activité mobile encadrée dans les rues de Namur ;
+> 5. Débriefing complet hors-jeu et séquences d'éducation aux médias.
+>
+> Le dispositif respecte strictement la vie privée des élèves (aucune collecte réelle de données sensibles) et repose sur un dévoilement complet lors du débriefing. Je souhaitais vous en informer en amont afin que le secrétariat ne s'inquiète pas si des affiches fictives sont signalées ou si un parent appelle avant la fin du projet.
+>
+> Je reste à votre disposition pour en discuter brièvement.
+> Bien cordialement,
+> [Votre nom]
+
+### B. Lettre d'information post-jeu aux parents (après l'Étape 5)
+
+> [!SCRIPT] Modèle de message aux parents après le débriefing
+> Objet : Retour sur le projet d'Éducation aux Médias « DREAMER » (Classe de [Classe])
+>
+> Chers parents,
+>
+> Au cours des dernières semaines, votre enfant a participé avec sa classe au « Projet DREAMER », une expérience pédagogique immersive consacrée à l'éducation aux médias, à l'intelligence artificielle et à la citoyenneté numérique, culminant avec notre sortie encadrée à Namur.
+>
+> Les acteurs rencontrés durant ce parcours (la société « NOO », son assistant « n00bi » et le collectif « Le Kernel ») étaient entièrement fictifs. Cette mise en situation encadrée avait pour objectif de permettre aux élèves d'expérimenter concrètement, puis d'analyser avec recul, des mécanismes bien réels : discours promotionnel des géants de la Tech, collecte excessive de données personnelles, algorithmes de recommandation, rumeurs virales et vérification des sources.
+>
+> Aucune donnée personnelle réelle de votre enfant n'a été exploitée commercialement ni conservée à l'issue du projet. La séance de débriefing hors-jeu a déjà eu lieu en classe et ouvre désormais une série d'ateliers critiques ancrés dans les référentiels de la Fédération Wallonie-Bruxelles.
+>
+> N'hésitez pas à en discuter avec votre enfant — leurs retours sont souvent passionnants ! — et à me contacter pour toute question.
+>
+> Bien cordialement,
+> [Votre nom]

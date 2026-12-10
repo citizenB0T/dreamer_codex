@@ -1,0 +1,37 @@
+# Débriefing DREAMER — Le procès des 4 responsabilités
+
+*Fiche d'activité collective élève (à projeter ou distribuer **uniquement après la révélation hors-jeu**).*
+
+---
+
+## 1. Ni « gentils » ni « méchants » : les 4 responsabilités de l'affaire DREAMER
+
+Dans le scénario que vous venez de vivre jusqu'à Namur, **aucun acteur n'est irréprochable**. Voici la carte des quatre types de manquements éthiques, juridiques et citoyens révélés par l'expérience :
+
+| Acteur dans l'expérience | Méthodes employées dans DREAMER | Manquements éthiques ou légaux dans le monde réel |
+| :--- | :--- | :--- |
+| **1. NOO & Adrien Delvaux (« DAD »)** | Collecte massive (**MNEMOSYNE** & **CHIMERA**), profilage prédictif (**Synapse Bridge**), dépendance à **Whitefield Inc.**, serveurs énergivores du **CODEX**. | Atteinte à la vie privée (données sensibles), violation des droits d'auteur, *nudging* réduisant le libre arbitre, opacité / perte de souveraineté, coût écologique caché, *ethics-washing*. |
+| **2. Le Kernel & Sara Bellarbi** | Chiffrement du CODEX par **ransomware**, faille *supply chain* sur les appareils des élèves, rumeurs complotistes et **deepfakes** de DAD, **empoisonnement de données** (*Poison Pill*). | Cybercriminalité caractérisée (rançongiciel, intrusion illégale), diffamation et guerre d'information, sabotage délibéré de connaissances collectives. |
+| **3. L'instrumentalisation des élèves** | **Côté NOO :** utilisation des exercices scolaires pour nourrir gratuitement CHIMERA.<br>**Côté Kernel :** mise en scène d'une « IA consciente torturée » pour mobiliser la classe. | ***Digital Labor*** non rémunéré de mineurs ; **manipulation affective** exploitant l'empathie et l'**effet ELIZA** pour faire des jeunes des complices à leur insu. |
+| **4. Les institutions éducatives** | Déploiement précipité de `n00bi` en classe et organisation d'un concours sans audit éthique préalable ni garde-fous. | Carence dans l'évaluation RGPD / AI Act des outils **EdTech**, défaut de vigilance et de protection des mineurs face aux acteurs commerciaux et aux failles techniques. |
+
+---
+
+## 2. Débat en classe (30–40 min) : « Le Tribunal du Conseil Numérique »
+
+### Phase 1 — Préparation par groupes (15 min)
+Répartissez la classe en **4 groupes** correspondant aux 4 lignes du tableau ci-dessus (ou en 4 équipes représentant : *Option A Resealing*, *Option B Poison Pill*, *Option C Open Codex*, et *La 4e voie citoyenne*).
+
+Chaque groupe répond en 4 points courts :
+1. **Ce que nous avons fait ou défendu** (les intentions affichées).
+2. **Les failles réelles** que l'on ne peut pas nier.
+3. **Ce qui aurait dû se passer** si les lois européennes (**RGPD**, **AI Act**, **DSA**, **Directive lanceurs d'alerte**) avaient été appliquées dès le début.
+4. **Une proposition concrète** pour éviter ce scénario dans une vraie école belge aujourd'hui.
+
+### Phase 2 — Audience & Verdict collectif (15–20 min)
+- Chaque groupe présente ses conclusions en **3 minutes**.
+- La classe construit collectivement **« La 4e voie citoyenne »** (hors des pièges de NOO, du Kernel et de l'ouverture brute) :
+  - *Quel rôle pour l'école et les enseignants ?*
+  - *Quel rôle pour les élèves et leurs parents ?*
+  - *Quel rôle pour la justice, les autorités indépendantes (APD) et les journalistes ?*
+  - *Comment utiliser l'IA de façon lucide, sobre et éthique sans renoncer à l'esprit critique ?*

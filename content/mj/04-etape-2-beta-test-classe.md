@@ -1,0 +1,67 @@
+# Étape 2 — Séance en classe : premier test bêta de n00bi
+
+> [!INGAME] Phase 2 : L'infiltration bienveillante & l'appât des données
+> - **Statut :** In-Game (TINAG actif).
+> - **Durée :** 1 période de cours (**50 minutes**).
+> - **Matériel :** PC/tablettes ou smartphones des élèves, accès à l'interface bêta de `n00bi`, votre ordinateur enseignant (portail MJ fermé ou verrouillé !).
+> - **Objectif narratif :** Faire découvrir `n00bi` comme un outil EdTech prometteur, tout en confrontant les élèves à une **demande manifestement excessive de données personnelles** justifiée par l'accès au bêta-test et à un **concours** permettant de participer aux phases suivantes.
+
+---
+
+## 1. Checklist de préparation avant la séance
+
+- [ ] Vérifier que l'accès technique à la version bêta de `n00bi` fonctionne sur le réseau Wi-Fi de l'école.
+- [ ] Vérifier que les données saisies par les élèves dans le cadre du jeu sont bien **fictives ou strictement cloisonnées/supprimées** selon le protocole RGPD réel du projet (voir [Cadre éthique & RGPD](#/mj-crise-ethique)).
+- [ ] Fermer cet onglet (ou cliquer sur le cadenas **Verrouiller** `Alt+L`) avant d'allumer le projecteur !
+- [ ] Préparer un petit bloc-notes pour relever qui lit les conditions d'utilisation, qui hésite à remplir certains champs et qui cède par appât du concours.
+
+---
+
+## 2. Déroulé minuté de la séance (50 minutes)
+
+| Timing | Séquence | Ce que font les élèves | Votre posture MJ |
+| :--- | :--- | :--- | :--- |
+| **00–08 min** | **Introduction officielle** | Écoutent la présentation du programme pilote EdTech de NOO. | Ton institutionnel détendu : vous présentez `n00bi` comme une opportunité gratuite pour tester une IA d'aide scolaire européenne. |
+| **08–22 min** | **Inscription & profilage excessif** | Créent leur profil bêta sur `n00bi` et répondent au questionnaire d'onboarding. | **Moment clé !** Laissez les élèves découvrir eux-mêmes que l'assistant réclame des données intrusives (habitudes familiales, humeurs, récits locaux, préférences personnelles, autorisations larges). Ne commentez pas avant eux. |
+| **22–40 min** | **Test pratique de l'assistant** | Testent `n00bi` sur une petite tâche scolaire ou culturelle (méthodologie, patrimoine local, questions personnelles) pour accumuler des points/compléter le défi du concours. | Circulez dans les rangs. Observez les réactions aux réponses ultra-personnalisées ou aux micro-anomalies éventuelles. |
+| **40–50 min** | **Clôture & enjeu du concours** | Finalisent leur participation pour tenter de qualifier la classe pour la phase suivante (bêta-test de terrain). | Recueillez 2–3 impressions à chaud sans orienter, et annoncez que NOO sélectionne seulement quelques classes pilotes en Belgique. |
+
+---
+
+## 3. Les « drapeaux rouges » intentionnels de cette séance
+
+Ne les signalez **pas** aux élèves aujourd'hui : observez simplement combien d'entre eux les repèrent !
+
+1. **Disproportion des données demandées** : un simple assistant d'aide aux devoirs n'a aucune raison légale ni technique de connaître les conflits personnels, les croyances familiales, la géolocalisation fine ou les légendes locales des proches (en violation directe du principe de **minimisation des données** du RGPD).
+2. **Dark patterns & incitation par le concours** : l'interface utilise la promesse d'une récompense (être sélectionné pour la suite / sortie terrain) pour pousser les élèves à cliquer vite sur « Tout accepter » sans lire.
+3. **Discours anthropomorphique et paternaliste** : `n00bi` adopte un ton faussement amical (« je te comprends », « aide-moi à mieux te connaître ») pour abaisser la vigilance.
+4. **Collecte gratuite de contenu culturel (CHIMERA)** : sous couvert d'un exercice scolaire ludique, les élèves produisent gratuitement des données d'entraînement (*digital labor*).
+
+---
+
+## 4. Éléments de langage & gestion des réactions en direct
+
+> [!SCRIPT] Introduction en début d'heure (à adapter à votre ton habituel)
+> « Aujourd'hui, on fait une séance un peu spéciale. L'école a été contactée pour tester en avant-première la version bêta d'un nouvel assistant scolaire européen, `n00bi`, conçu par une jeune entreprise bruxelloise, NOO. L'idée, c'est d'évaluer si ce genre d'outil est vraiment utile pour les devoirs et l'orientation en secondaire. En plus, NOO organise un petit challenge entre classes pilotes : les groupes les plus actifs seront sélectionnés pour tester la version mobile sur le terrain en mars. Allez-y, connectez-vous et testez-le comme vous le feriez normalement. »
+
+### Comment réagir si un élève tique sur les données demandées ?
+
+> [!MJ] Ne forcez JAMAIS un élève à donner de vraies données intimes !
+> C'est une règle déontologique absolue. Si un élève refuse légitimement de renseigner un champ personnel (adresse, humeur, infos familiales, vrai nom), **valorisez sa prudence sans casser le jeu** :
+> *« Tu as tout à fait raison de ne pas vouloir mettre tes vraies infos sur une version bêta. Mets des données fictives ou un pseudo si tu préfères, et garde bien cette remarque pour notre évaluation de l'outil ! »*
+
+### Comment réagir si un élève fait le lien avec les flyers de l'Étape 1 ?
+- Souriez légèrement et répondez de manière ouverte : *« Ah, tu repenses aux affiches de la semaine passée ? C'est intéressant : tu trouves que ce qu'on voit dans l'application confirme ou contredit ce qui était écrit dessus ? »*
+- Notez soigneusement les arguments échangés entre élèves (les sceptiques vs les pragmatiques qui disent « de toute façon TikTok a déjà toutes nos données »).
+
+---
+
+## 5. Ce que vous notez à la fin de l'heure (pour l'Étape 5)
+
+- Combien d'élèves ont cliqué sur « Accepter » en moins de 5 secondes ?
+- Combien ont ouvert ou lu les conditions d'utilisation ?
+- Combien ont questionné la pertinence des informations demandées ?
+- L'argument du **concours** a-t-il fait basculer des élèves initialement réticents ?
+
+> [!EMI] Pont vers les futurs modules EMI
+> Cette séance fournit la matière vivante des [Module 1 (Discours Tech & IA)](#/emi-module-1) et [Module 2 (Données personnelles, Digital Labor & EdTech)](#/emi-module-2). L'argument classique *« je n'ai rien à cacher / les autres applis le font déjà »* sera directement déconstruit lors du débriefing.

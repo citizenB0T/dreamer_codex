@@ -1,0 +1,3 @@
+# Empêche l'indexation par les moteurs de recherche (protection TINAG / anti-spoiler ARG)
+User-agent: *
+Disallow: /

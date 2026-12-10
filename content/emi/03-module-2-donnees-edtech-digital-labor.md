@@ -1,0 +1,64 @@
+# Module 2 — Données personnelles, Digital Labor & Éthique de l'EdTech (50 min)
+
+> [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
+> - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans).
+> - **Durée :** 1 période (**50 minutes**).
+> - **Fiches élèves projetables :** [05. Vie privée, Digital Labor & EdTech](#/fiche-vie-privee-edtech) et [09. Mémento Droits citoyens numériques (RGPD, AI Act, DSA)](#/fiche-memento-droits).
+> - **Référentiels mobilisés :** RGPD, AI Act (UE 2024/1689), Plateforme *Citoyens Numériques* (Comprendre / Agir / Protéger), Conseil de l'Europe (Vie privée et protection des données), CSEM.
+
+---
+
+## 1. Pont entre le jeu DREAMER et les enjeux réels
+
+Ce module s'appuie directement sur l'[Étape 2 (le test intrusif de n00bi)](#/mj-etape-2), l'[Étape 3 (la caution de l'école)](#/mj-etape-3) et l'**Option C (*Open Codex*)** du climax à Namur :
+
+> [!EMI] 1. Vie privée & collecte de données sensibles (MNEMOSYNE)
+> - **Dans DREAMER :** Le programme **MNEMOSYNE** collecte des données privées, comportementales et même **médicales/psychologiques**, tandis que `n00bi` demande à l'Étape 2 bien plus d'informations qu'un outil scolaire n'en a besoin.
+> - **Enjeux réels :** Qu'est-ce qu'une donnée à caractère personnel et une donnée sensible au sens du **RGPD** ? Que signifie le principe de **minimisation des données** ? Pourquoi l'argument *« je n'ai rien à cacher »* ne protège-t-il pas les libertés individuelles et collectives ?
+
+> [!EMI] 2. Le « Travail du clic » (*Digital Labor*)
+> - **Dans DREAMER :** Via **CHIMERA**, les élèves sont incités à documenter leur patrimoine local, interroger leurs proches et partager des récits régionaux pour enrichir gratuitement le CODEX sous couvert d'un exercice scolaire.
+> - **Enjeux réels :** Comment les plateformes « gratuites » ou éducatives transforment-elles les usagers en producteurs gratuits de données d'entraînement (*digital labor*, Antonio Casilli) ? Qui crée réellement la valeur dans l'économie de l'IA ?
+
+> [!EMI] 3. Consentement éclairé des mineurs & Gouvernance scolaire de l'EdTech
+> - **Dans DREAMER :** L'école déploie `n00bi` sans audit éthique préalable ni recueil rigoureux du consentement éclairé des mineurs et des parents, laissant la classe vulnérable aux intérêts commerciaux de NOO et au piratage du Kernel.
+> - **Enjeux réels :** À partir de quel âge un mineur peut-il consentir seul au traitement de ses données numériques en Belgique (13 ans pour les services de la société de l'information, avec conditions strictes de clarté et de licéité) ? Quelle est la responsabilité juridique et morale d'une école lorsqu'elle introduit une EdTech en classe ?
+
+> [!EMI] 4. Le paradoxe Open Source vs Vie privée (*Open Codex* & RGPD)
+> - **Dans DREAMER :** L'**Option C (*Open Codex*)** à Namur propose de libérer toute la base de données en Open Source au nom des communs numériques — mais expose du même coup de façon irréversible les secrets et données intimes capturés dedans.
+> - **Enjeux réels :** Comment concilier transparence démocratique (logiciel/modèles ouverts) et protection des données personnelles (RGPD, droit à l'oubli) ?
+
+---
+
+## 2. Déroulé de la séance (50 minutes) : « Audit éthique de n00bi »
+
+### 1. Retour statistique sur l'Étape 2 (10 min)
+Partagez avec la classe (de manière anonyme et bienveillante) vos observations de l'Étape 2 :
+- Combien d'élèves ont accepté les conditions sans les lire ?
+- Quels champs ont semblé suspects ou intrusifs ?
+- Quel rôle a joué la promesse du **concours / sortie à Namur** dans la décision de cliquer « Accepter » ?
+
+Introduisez la notion de ***dark patterns*** (interfaces manipulatrices conçues pour extorquer un consentement rapide) et de ***digital labor***.
+
+### 2. Atelier en petits groupes : « La Commission d'audit scolaire » (25 min)
+Répartissez la classe en groupes de 3–4 élèves. Chaque groupe joue le rôle d'une **commission d'audit citoyenne** chargée d'évaluer l'introduction de `n00bi` dans l'école selon **4 critères RGPD / EdTech** :
+
+| Critère d'audit | Question posée au groupe | Verdict attendu pour `n00bi` (et pour une vraie appli EdTech) |
+| :--- | :--- | :--- |
+| **1. Finalité & Minimisation** | Chaque donnée demandée est-elle *strictement nécessaire* à l'aide aux devoirs ? | Non : humeurs, données psychologiques (MNEMOSYNE) et récits familiaux (CHIMERA) sont hors finalité. |
+| **2. Consentement libre & éclairé** | Le consentement est-il vraiment libre s'il est conditionné à un concours ou imposé par l'école ? | Non : un consentement obtenu sous pression scolaire ou par appât d'un gain n'est pas juridiquement libre. |
+| **3. Modèle économique & *Digital Labor*** | « Si c'est gratuit, qui paie vraiment ? » Que deviennent les productions des élèves ? | Les élèves travaillent gratuitement à enrichir le dataset commercial CODEX financé par Whitefield. |
+| **4. Sécurité & Droits des usagers** | Un élève peut-il supprimer ses données (droit à l'effacement) ? Que se passe-t-il en cas de fuite ou d'ouverture (*Open Codex*) ? | Une fois les données absorbées dans un grand modèle d'IA ou publiées en Open Source brut, le droit à l'oubli devient quasiment impossible. |
+
+### 3. Débat & Charte de la classe (15 min)
+- **Mise en commun (8 min)** : chaque groupe présente son point de blocage majeur et évoque le dilemme de l'**Option C (*Open Codex*)** — peut-on défendre les communs numériques *sans* sacrifier la vie privée ? (Piste : anonymisation rigoureuse, données ouvertes *consentie*, modèles ouverts entraînés sur des corpus licenciés).
+- **Production concrète (7 min)** : rédaction collective de **5 questions réflexes** que la classe (et l'école !) devrait toujours poser avant d'adopter une nouvelle application gratuite ou une IA éducative.
+
+---
+
+## 3. Repères juridiques & bibliographiques clés
+
+- **Antonio A. Casilli (2019)** — *En attendant les robots : Enquête sur le travail du clic* (Seuil) : montre comment l'entraînement des IA repose sur le travail humain invisible (micro-travailleurs rémunérés à la tâche *et* usagers gratuits des plateformes).
+- **Règlement Général sur la Protection des Données (RGPD)** & **Autorité de Protection des Données (APD — Belgique)** : principes de licéité, minimisation, limitation des finalités, protection renforcée des mineurs et droit à l'effacement.
+- **Règlement européen sur l'IA (AI Act — Règlement (UE) 2024/1689)** : classe les systèmes d'IA utilisés dans l'éducation (évaluation, orientation, surveillance d'examen) parmi les systèmes **à haut risque** soumis à des obligations strictes d'audit et de transparence, et **interdit** la reconnaissance des émotions dans les établissements d'enseignement !
+- **Plateforme « Citoyens Numériques » (Belgique)** — *Référentiel Comprendre / Agir / Protéger* : fiches opérationnelles sur l'économie des données.

@@ -1,0 +1,32 @@
+# Débriefing DREAMER — Carte des « drapeaux rouges »
+
+*Fiche d'analyse collective élève (à projeter ou distribuer **uniquement après la révélation hors-jeu**).*
+
+---
+
+## 1. Retour sur l'expérience : qu'est-ce qui aurait dû nous mettre la puce à l'oreille ?
+
+En petits groupes ou en classe entière, retracez les 4 étapes vécues et identifiez tous les indices d'alerte (*drapeaux rouges*) qui révélaient une manipulation :
+
+| Étape de l'expérience | Ce que nous avons vu / vécu | Les « drapeaux rouges » repérés (ou manqués) | Quel réflexe citoyen adopter dans la vie réelle ? |
+| :--- | :--- | :--- | :--- |
+| **1. Les flyers & affiches en classe** | Messages anonymes alarmistes sur NOO et « DAD ». | *(Ex. pas de signature, ton paniquant, aucune source vérifiable...)* | |
+| **2. Le bêta-test de `n00bi` en classe** | Formulaire intrusif, ton amical, promesse d'un concours. | *(Ex. questions sans rapport avec les devoirs, clic rapide sur « Accepter »...)* | |
+| **3. L'annonce de la sélection (Namur)** | Victoire au concours et validation de la sortie scolaire. | *(Ex. sentiment d'être privilégié, confiance aveugle dans le cadre...)* | |
+| **4. La sortie terrain à Namur** | Interférences du Kernel, appel à l'aide de « l'IA », pression pour choisir. | *(Ex. urgence artificielle, empathie pour un logiciel, 2 camps opaques...)* | |
+
+---
+
+## 2. Le Dilemme du Conseil Numérique : peser les conséquences
+
+À la fin du parcours à Namur, trois choix s'opposaient. Aucun n'était « magique » — chacun comporte un coût démocratique ou éthique :
+
+| Option | Ce qu'elle promet | Ce qu'elle met en danger |
+| :--- | :--- | :--- |
+| **Option A — *Resealing* (NOO)** | Stabilité, charte éthique volontaire, compensation pour les écoles. | Maintien d'un monopole privé opaque (*ethics-washing*) et poursuite du profilage. |
+| **Option B — *Poison Pill* (Le Kernel)** | Neutraliser l'IA de NOO par sabotage de la base de données. | Cybercriminalité, manipulation des jeunes et corruption de la connaissance (*data poisoning*). |
+| **Option C — *Open Codex* (Tout ouvrir)** | Transparence totale en Open Source. | Divulgation publique et irréversible des données intimes collectées (atteinte au RGPD). |
+
+### Question de synthèse collective
+> **Et s'il existait une 4e voie hors du piège ?**  
+> Quels outils démocratiques, juridiques (RGPD, AI Act, DSA, Autorité de Protection des Données) et citoyens existent dans le monde réel pour ne pas avoir à choisir entre la surveillance privée et le sabotage clandestin ?
