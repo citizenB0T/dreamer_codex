@@ -524,9 +524,9 @@ body.is-home-page .toc-sticky {
 }
 
 .sponsor-logo-csem {
-  height: 32px;
+  height: 64px;
   max-width: 165px;
-  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5)) drop-shadow(0 2px 12px rgba(0, 0, 0, 0.4));
+  filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.75)) drop-shadow(0 2px 12px rgba(0, 0, 0, 0.4));
 }
 .sponsor-logo-digi {
   height: 62px;
