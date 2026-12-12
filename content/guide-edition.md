@@ -6,7 +6,7 @@ Ce site a été conçu pour être **100 % statique et sans étape de compilation
 
 ## 1. Modifier une fiche existante
 
-1. Ouvrez le fichier `.md` correspondant dans `content/` (le chemin exact est indiqué en bas de chaque fiche, ex. `content/mj/04-etape-2-beta-test-classe.md`).
+1. Ouvrez le fichier `.md` correspondant dans `content/` (le chemin exact est indiqué en bas de chaque fiche, ex. `content/mj/04-etape-2-beta-test-classe.md`). Notez que la page autonome de révélation de l'Expérience SOLO ([`/menterie/`](./menterie/)) lit directement son contenu dans `content/solo/menterie.md`, éditable exactement de la même manière !
 2. Modifiez le texte en Markdown classique (titres `#`, gras `**texte**`, listes `-`, tableaux `| ... |`).
 3. Enregistrez (ou cliquez sur **Commit changes** directement dans l'interface web de GitHub).
 

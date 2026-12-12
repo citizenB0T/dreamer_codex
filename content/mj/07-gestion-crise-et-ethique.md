@@ -41,12 +41,12 @@ Animer un ARG dans une classe de secondaire supérieur (15–18 ans) implique fo
 </details>
 
 <details>
-<summary>Un élève ressent une vraie angoisse, de la paranoïa ou de la détresse émotionnelle (ex. peur d'être piraté ou attachement à « l'IA torturée »)</summary>
+<summary>Un élève ressent une vraie angoisse ou de la paranoïa (ex. peur que son téléphone soit réellement piraté ou que des données familiales soient volées)</summary>
 
 **Priorité absolue : sécurité psychologique > immersion.**
 
 - Sortez immédiatement du jeu **en aparté** avec cet élève.
-- Parlez-lui franchement, sans infantilisation : *« Je vais te rassurer tout de suite hors cadre : c'est une simulation pédagogique montée pour le cours. Ton téléphone n'est pas piraté, personne ne collecte tes données réelles et aucune IA ne souffre. Je te le dis à toi pour que tu sois parfaitement serein·e ; si tu veux, tu peux garder le secret pour les autres ou te mettre en retrait de l'activité. »*
+- Parlez-lui franchement, sans infantilisation : *« Je vais te rassurer tout de suite hors cadre : c'est une simulation pédagogique montée pour le cours. Ton téléphone n'est pas piraté, aucune donnée réelle n'est collectée et aucun livre rare n'a été détruit. Je te le dis à toi pour que tu sois parfaitement serein·e ; si tu veux, tu peux garder le secret pour les autres ou te mettre en retrait de l'activité. »*
 - Prévenez l'équipe PMS / éducateurs si l'élève montre un mal-être qui dépasse le cadre du jeu.
 
 </details>
@@ -77,9 +77,10 @@ Vous n'avez **pas** à être ingénieur en cybersécurité ! Votre posture d'ens
 Un ARG sur la protection des données doit lui-même être **irréprochable** sur le plan éthique et juridique :
 
 1. **Aucune collecte réelle illicite** : assurez-vous que l'application de jeu `n00bi` utilisée dans le cadre du Projet DREAMER ne conserve aucune donnée personnelle sensible réelle des élèves (ou fonctionne sur identifiants anonymisés/pseudonymes avec purge garantie après le projet).
-2. **Respect de la dignité au débriefing** : interdiction absolue de se moquer d'un élève qui « s'est fait avoir ». Rappelez toujours que même des adultes et des experts se font piéger par des *dark patterns* et des manipulations émotionnelles bien conçues.
-3. **Transparence institutionnelle en amont** : la direction de l'école (et idéalement l'équipe éducative proche) doit être informée **avant** l'Étape 1, afin qu'un collègue ou un parent inquiet qui appelle le secrétariat reçoive immédiatement une réponse sereine et cohérente.
-4. **Droit à l'oubli après le jeu** : les affiches et flyers de l'Étape 1 doivent être retirés des couloirs après l'expérience pour éviter toute confusion avec d'autres classes.
+2. **Prudence face à la désinformation (raison d'être de l'Expérience DIRIGÉE) :** l'équipe DREAMER sépare strictement l'**Expérience SOLO** en ligne (autour du faux site de NOO et de sa page de révélation [`/menterie/`](./menterie/)) de l'**Expérience DIRIGÉE** (qui seule introduit les tracts, rumeurs et tensions entre factions). Ne diffusez jamais les tracts ou faux documents de l'Étape 1 dans l'espace public hors de votre cadre éducatif encadré (classe, maison de jeunesse, atelier), afin de ne jamais devenir involontairement un vecteur de désinformation auprès de personnes qui ne bénéficieront pas du débriefing.
+3. **Respect de la dignité au débriefing** : interdiction absolue de se moquer d'un participant qui « s'est fait avoir ». Rappelez toujours que même des adultes et des experts se font piéger par des *dark patterns* et des manipulations bien conçues.
+4. **Transparence institutionnelle en amont** : la direction de l'école ou la coordination de la maison de jeunesse / structure d'accueil doit être informée **avant** l'Étape 1, afin qu'un collègue ou un parent inquiet reçoive immédiatement une réponse sereine et cohérente.
+5. **Droit à l'oubli après le jeu** : les affiches et flyers de l'Étape 1 doivent être retirés des couloirs après l'expérience pour éviter toute confusion avec d'autres publics.
 
 ---
 

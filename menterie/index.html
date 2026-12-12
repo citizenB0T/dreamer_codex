@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>La Menterie — Vous venez de parcourir un ARG pédagogique (Projet DREAMER)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3557'/%3E%3Cpath d='M9 10h6.5c3.6 0 6.5 2.6 6.5 6s-2.9 6-6.5 6H9V10zm3.2 2.8v6.4h3.1c2 0 3.4-1.3 3.4-3.2s-1.4-3.2-3.4-3.2h-3.1z' fill='%23FAF9F6'/%3E%3Ccircle cx='24' cy='9' r='2.5' fill='%23D97706'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    /* Ajustements propres à la page autonome /menterie/ (chemins relatifs ../assets/) */
+    body.menterie-page {
+      background-color: #0d1626;
+      min-height: 100vh;
+    }
+
+    body.menterie-page::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image: url("../assets/img/dreamer-banner.jpg");
+      background-size: cover;
+      background-position: center 36%;
+      background-repeat: no-repeat;
+      transform: scale(1.01);
+    }
+
+    body.menterie-page::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(
+          180deg,
+          rgba(10, 18, 32, 0.68) 0%,
+          rgba(10, 18, 32, 0.48) 32%,
+          rgba(10, 18, 32, 0.78) 68%,
+          rgba(10, 18, 32, 0.92) 100%
+        ),
+        radial-gradient(circle at 20% 22%, rgba(14, 116, 144, 0.24), transparent 52%),
+        radial-gradient(circle at 82% 35%, rgba(217, 119, 6, 0.16), transparent 48%);
+      pointer-events: none;
+    }
+
+    .menterie-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: var(--topbar-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0 1.25rem;
+      background: color-mix(in srgb, var(--bg-surface) 84%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+    }
+
+    .menterie-main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    .menterie-hero {
+      margin-bottom: 1.5rem;
+    }
+
+    .menterie-hero-stage {
+      padding: clamp(1.6rem, 3.5vw, 2.5rem);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(
+        118deg,
+        rgba(10, 18, 32, 0.78) 0%,
+        rgba(10, 18, 32, 0.56) 60%,
+        rgba(10, 18, 32, 0.3) 100%
+      );
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      box-shadow: 0 20px 50px rgba(6, 12, 24, 0.34);
+      color: #f8fafc;
+    }
+
+    .menterie-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(217, 119, 6, 0.28);
+      border: 1px solid rgba(251, 191, 36, 0.48);
+      color: #fef3c7;
+      margin-bottom: 0.9rem;
+    }
+
+    .menterie-title {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.85rem, 3.8vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+    }
+
+    .menterie-lead {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1rem, 1.8vw, 1.12rem);
+      line-height: 1.55;
+      color: #e2e8f0;
+      max-width: 660px;
+    }
+
+    .menterie-reassure {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: rgba(21, 128, 61, 0.24);
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      color: #ecfdf5;
+      font-size: 0.94rem;
+      line-height: 1.5;
+      margin-bottom: 1.25rem;
+    }
+
+    .menterie-reassure-icon {
+      font-size: 1.15rem;
+      line-height: 1.3;
+      flex-shrink: 0;
+    }
+
+    .menterie-card {
+      max-width: none;
+      background: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-color: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 22px 58px rgba(6, 12, 24, 0.32);
+    }
+
+    .menterie-footer {
+      margin-top: 2rem;
+    }
+
+    @media print {
+      body.menterie-page::before,
+      body.menterie-page::after,
+      .menterie-topbar,
+      .home-hero-actions {
+        display: none !important;
+      }
+      body.menterie-page {
+        background: #ffffff !important;
+      }
+      .menterie-main {
+        max-width: none !important;
+        padding: 0 !important;
+      }
+      .menterie-hero-stage {
+        background: #162133 !important;
+        box-shadow: none !important;
+        padding: 14pt !important;
+      }
+      .menterie-card {
+        box-shadow: none !important;
+        border: 0 !important;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="menterie-page">
+  <header class="menterie-topbar">
+    <div class="topbar-left">
+      <a href="../" class="brand">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">
+          <strong>Projet DREAMER</strong>
+          <small>Révélation — Expérience SOLO</small>
+        </span>
+      </a>
+    </div>
+
+    <div class="topbar-actions">
+      <a href="../#/fiche-tech-ia" class="btn btn-sm btn-ghost">Fiches EMI (Accès libre)</a>
+      <button type="button" id="menterie-print-btn" class="btn btn-sm btn-ghost">Imprimer / PDF</button>
+      <button type="button" id="menterie-theme-btn" class="icon-btn" aria-label="Basculer le thème clair/sombre" title="Thème clair / sombre">
+        <svg id="m-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg id="m-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <a href="../" class="btn btn-sm btn-outline">🔒 Espace Éducateur / MJ</a>
+    </div>
+  </header>
+
+  <main class="menterie-main">
+    <div class="print-header" aria-hidden="true">
+      <span>Projet DREAMER — Expérience SOLO (Éducation aux Médias &amp; Citoyenneté numérique)</span>
+      <span>Page de révélation « La Menterie »</span>
+    </div>
+
+    <section class="menterie-hero" aria-labelledby="menterie-title">
+      <div class="menterie-hero-stage">
+        <span class="menterie-kicker">🎭 Expérience SOLO • Rideau levé</span>
+        <h1 id="menterie-title" class="menterie-title">Bravo : vous venez de percer la menterie !</h1>
+        <p class="menterie-lead">
+          Le site de l'entreprise <strong>NOO</strong> que vous venez de parcourir est un <strong>faux site</strong>,
+          conçu dans le cadre d'un <strong>Alternate Reality Game (ARG)</strong> à vocation d'éducation aux médias et à la citoyenneté numérique :
+          le projet <strong>DREAMER</strong> (<em>Digital Readiness Enablers in ARGs as Media Education Reinforcement</em>).
+        </p>
+
+        <div class="menterie-reassure" role="status">
+          <span class="menterie-reassure-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong>Aucune inquiétude à avoir :</strong> la firme NOO n'existe pas et
+            <strong>aucune donnée personnelle réelle n'a été collectée, vendue ou exploitée</strong>.
+            Cette mise en situation volontairement cavalière avait un seul but : vous faire éprouver, de l'intérieur,
+            les mécanismes de persuasion et de collecte abusive sur le Web.
+          </div>
+        </div>
+
+        <div class="home-hero-actions">
+          <a href="../#/fiche-tech-ia" class="btn btn-hero-primary">Explorer les fiches d'esprit critique →</a>
+          <a href="../" class="btn btn-hero-secondary">Portail Éducateurs &amp; CODEX</a>
+        </div>
+      </div>
+    </section>
+
+    <article class="article-container menterie-card">
+      <div id="menterie-markdown-body" class="markdown-body">
+        <p class="loading-state">Chargement des explications...</p>
+      </div>
+    </article>
+
+    <footer class="menterie-footer">
+      <div class="sponsors-bar" aria-label="Partenaires et soutiens du projet DREAMER">
+        <span class="sponsors-label">Avec le soutien &amp; partenariat de</span>
+        <div class="sponsors-logos">
+          <img src="../assets/logos/CSEM_logo.png" alt="CSEM — Conseil Supérieur de l'Éducation aux Médias" class="sponsor-logo sponsor-logo-csem" loading="lazy">
+          <img src="../assets/logos/digi.png" alt="digifactory" class="sponsor-logo sponsor-logo-digi" loading="lazy">
+          <img src="../assets/logos/nadi.png" alt="NADI — Namur Digital Institute" class="sponsor-logo sponsor-logo-nadi" loading="lazy">
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../config.js"></script>
+  <script src="../assets/js/markdown.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const THEME_KEY = "dreamer_mj_theme_v1";
+      const sun = document.getElementById("m-sun");
+      const moon = document.getElementById("m-moon");
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        const isDark = theme === "dark";
+        sun.hidden = !isDark;
+        moon.hidden = isDark;
+        try { localStorage.setItem(THEME_KEY, theme); } catch (_) {}
+      }
+
+      let initTheme = "light";
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        if (saved === "dark" || saved === "light") initTheme = saved;
+      } catch (_) {}
+      applyTheme(initTheme);
+
+      document.getElementById("menterie-theme-btn").addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme") || "light";
+        applyTheme(cur === "dark" ? "light" : "dark");
+      });
+
+      document.getElementById("menterie-print-btn").addEventListener("click", () => window.print());
+
+      fetch("../content/solo/menterie.md", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error("Impossible de charger content/solo/menterie.md (" + res.status + ")");
+          return res.text();
+        })
+        .then((raw) => {
+          const rendered = window.DreamerMarkdown.render(raw, { pageId: "menterie" });
+          document.getElementById("menterie-markdown-body").innerHTML = rendered.html;
+        })
+        .catch((err) => {
+          document.getElementById("menterie-markdown-body").innerHTML =
+            '<div class="callout callout-caution"><div class="callout-header"><span class="callout-title">Erreur de chargement</span></div>' +
+            '<div class="callout-body"><p>' + err.message + "</p></div></div>";
+        });
+    })();
+  </script>
+</body>
+</html>

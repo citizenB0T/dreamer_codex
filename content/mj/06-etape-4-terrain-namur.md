@@ -2,9 +2,9 @@
 
 > [!INGAME] Phase 4 : L'affrontement en direct & le Dilemme final
 > - **Statut :** In-Game (TINAG actif jusqu'à la fin de l'activité sur le terrain).
-> - **Date & Lieu :** **Mars 2027**, dans les rues de Namur (avec point de convergence final / Citadelle selon votre itinéraire).
+> - **Date & Lieu :** **Mars 2027** (colocalisée avec le **Printemps des Sciences**), dans les rues de Namur (avec point de convergence final / Citadelle selon votre itinéraire).
 > - **Format :** Demi-journée de sortie pédagogique par petits groupes (3 à 5 élèves).
-> - **Objectif narratif :** Les élèves testent `n00bi` en version mobile dans les rues de Namur, mais le collectif hacktiviste **Le Kernel** intervient pour tenter de les détourner du test officiel (signaux parasites, rumeurs, appel à l'aide d'une « IA captive »), jusqu'au **Dilemme du Conseil Numérique**.
+> - **Objectif narratif :** Les élèves testent `n00bi` en version mobile dans les rues de Namur pour collecter des savoirs locaux rares, mais le collectif hacktiviste **Le Kernel** intervient via la porte dérobée pour tenter de les détourner du test officiel (énigmes ancrées dans le folklore namurois — Molons, chwans — qui libèrent des documents internes compromettants sur NOO), jusqu'au **Dilemme du Conseil Numérique**.
 
 ---
 
@@ -23,14 +23,15 @@
 
 Pendant le parcours dans Namur, les élèves vivent en temps réel la **bataille du bêta-test** :
 
-### Phase A — Le test mobile officiel (NOO)
-Les élèves utilisent `n00bi` sur mobile/tablette pour accomplir des missions urbaines (repérer des lieux patrimoniaux de Namur, documenter des récits locaux, valider des balises de synchronisation). En coulisses, NOO cherche à utiliser la convergence des terminaux pour restaurer l'accès au **CODEX** chiffré par le ransomware du Kernel.
+### Phase A — Le test mobile officiel (NOO & CHIMERA)
+Les élèves utilisent `n00bi` sur mobile/tablette pour accomplir des missions urbaines ciblant des **savoirs locaux hautement spécifiques et non indexés sur le Web** : mémoire orale, toponymie vernaculaire, expressions wallonnes, traditions namuroises. En coulisses, NOO alimente **CHIMERA** et cherche à utiliser la convergence des terminaux pour restaurer l'accès au **CODEX** chiffré par le ransomware du Kernel.
 
-### Phase B — L'interférence et la tentative de détournement (Le Kernel)
-Progressivement, le parcours est perturbé par **L'Opération Janus** du Kernel :
-- Apparition de **messages parasites** ou d'alertes détournées sur l'interface de `n00bi` (grâce à la porte dérobée *supply chain*).
-- Diffusion de **contre-discours alarmistes** (et éventuellement de faux documents / extraits audio-vidéo truqués d'Adrien Delvaux ou d'interventions d'acteurs/indices urbains).
-- Mise en scène du **mythe de l'IA captive** : un appel à l'aide poignant personnalisé laisse croire qu'une IA consciente est torturée par NOO et supplie les élèves de dévier du protocole officiel pour la « libérer ».
+### Phase B — L'interférence et le détournement par le folklore (Le Kernel)
+Progressivement, le parcours est perturbé par **l'Opération Janus** du Kernel :
+- Apparition de **messages parasites** et d'**énigmes culturelles cryptées** sur l'interface de `n00bi` (grâce à la porte dérobée *supply chain*).
+- Détournement de figures emblématiques du **folklore namurois et wallon** — en particulier l'esprit mystificateur et satirique des **40 Molons de la Société Royale Moncrabeau** (*hurluberluche*, concours de menteries) et **les chwans** (consultez l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons) pour maîtriser chaque référence !).
+- Chaque énigme folklorique résolue sur le terrain débloque des **documents internes compromettants** révélant les dérives de NOO (collecte de données sensibles MNEMOSYNE, **numérisation destructive** d'ouvrages wallons rares), renforcés par des rumeurs virales et des deepfakes d'Adrien Delvaux.
+- **Le piège caché :** en résolvant les énigmes et en pensant démasquer NOO grâce à leur patrimoine local, les élèves sont incités par gamification à valider des clés locales permettant au Kernel d'injecter un **dataset altéré**.
 
 ### Phase C — Convergence & Dilemme du Conseil Numérique
 Lorsque tous les groupes se rejoignent au point final, les deux camps exercent une pression contradictoire pour obtenir la validation des terminaux. La classe (ou chaque groupe) doit trancher face au **Dilemme du Conseil Numérique** :
@@ -49,9 +50,9 @@ Lorsque tous les groupes se rejoignent au point final, les deux camps exercent u
 > La sécurité physique et émotionnelle passe **toujours** avant la fiction. Si un élève se blesse, se perd ou se sent réellement mal à l'aise, vous sortez immédiatement du jeu pour lui sans hésiter.
 
 ### Comment accompagner sans diriger le choix ?
-1. **Laissez le débat éclater au sein des groupes.** Certains élèves voudront suivre NOO (« c'est le projet de l'école »), d'autres voudront « sauver l'IA » ou aider Le Kernel (« NOO nous ment depuis le début »), d'autres proposeront de refuser les deux camps ou de tout ouvrir.
+1. **Laissez le débat éclater au sein des groupes.** Certains élèves voudront suivre NOO (« c'est le projet de l'école »), d'autres se prendront au jeu des énigmes folkloriques du Kernel (« ils nous montrent des preuves internes sur NOO »), d'autres proposeront de refuser les deux camps ou de tout ouvrir.
 2. **Ne validez aucune option comme étant la « bonne ».** Toutes les trois comportent un piège éthique — c'est précisément ce qui rendra le débriefing passionnant !
-3. **Gardez la trace de ce qui se dit.** Prenez en note (ou en mémo vocal discret) les arguments que les élèves avancent pour justifier leur choix : peur, empathie pour l'IA, loyauté scolaire, méfiance envers Big Tech, colère contre la manipulation.
+3. **Gardez la trace de ce qui se dit.** Prenez en note (ou en mémo vocal discret) les arguments que les élèves avancent pour justifier leur choix : plaisir ludique des énigmes, fierté patrimoniale, loyauté scolaire, méfiance envers Big Tech, colère face à la numérisation destructive ou à la manipulation.
 
 > [!SCRIPT] Éléments de langage pendant les interférences à Namur
 > - Si un groupe vous montre un message du Kernel : *« Attendez, ne cliquez pas n'importe où trop vite. Vous êtes sûrs que ça vient de NOO ? Qu'est-ce qui vous fait penser que c'est vrai ou que c'est un piratage ? Discutez-en dans votre groupe avant de décider. »*
@@ -67,4 +68,4 @@ Deux options s'offrent à vous selon votre emploi du temps :
 - **Si l'Étape 5 suit dans la foulée :** Enchaînez directement par un moment de pause (boisson/collation) avant d'ouvrir la séance de débriefing hors-jeu ([Étape 5](#/emi-etape-5-debrief)).
 
 > [!CAUTION] Ne laissez jamais un élève rentrer chez lui dans l'angoisse
-> Si vous percevez qu'un adolescent croit encore premier degré qu'une cyberattaque réelle a compromis son téléphone personnel ou qu'une IA souffre réellement, rassurez-le **immédiatement** en aparté (ou devant tout le groupe) avant la dispersion de la sortie.
+> Si vous percevez qu'un adolescent croit encore premier degré qu'une cyberattaque réelle a compromis son téléphone personnel ou que des archives de la ville ont réellement été détruites, rassurez-le **immédiatement** en aparté (ou devant tout le groupe) avant la dispersion de la sortie.

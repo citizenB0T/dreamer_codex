@@ -3,7 +3,7 @@
 > [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
 > - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans).
 > - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [06. Profilage prédictif, Nudging & Bulles de filtre](#/fiche-profilage-bulles) et [07. Droits d'auteur, Deepfakes & Sécurité des IA](#/fiche-deepfakes-securite).
+> - **Fiches élèves projetables :** [06. Profilage prédictif, Nudging & Bulles de filtre](#/fiche-profilage-bulles), [07. Droits d'auteur, Deepfakes & Sécurité des IA](#/fiche-deepfakes-securite) et [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore).
 > - **Référentiels mobilisés :** Digital Services Act (DSA — UE 2022/2065), AI Act (UE 2024/1689), CLEMI (*Aborder l'IA en classe* & *Désordres de l'information*), Média Animation ASBL (2026), UNESCO.
 
 ---
@@ -20,9 +20,9 @@ Ce module démonte les **mécanismes algorithmiques et techniques** à l'œuvre 
 > - **Dans DREAMER :** Pour maximiser l'engagement, `n00bi` adapte ses réponses aux préférences de chaque élève, renforçant ses préjugés et polarisant la classe.
 > - **Enjeux réels :** Comment les algorithmes de recommandation (réseaux sociaux, chatbots personnalisés) créent-ils des chambres d'écho ? Pourquoi une IA entraînée sur des données humaines n'est-elle **jamais neutre** (biais d'entraînement et biais de confirmation) ?
 
-> [!EMI] 3. Droits d'auteur, deepfakes et intégrité de l'information
-> - **Dans DREAMER :** Double dérive — NOO aspire le folklore et les créations locales via **CHIMERA** sans consentement d'auteur, tandis que Le Kernel diffuse de **faux enregistrements audio et deepfakes vidéo** d'Adrien Delvaux pour déstabiliser l'opinion.
-> - **Enjeux réels :** Comment protéger les auteurs face au moissonnage massif (*scraping*) pour l'entraînement des IA ? Quels défis juridiques et démocratiques posent les deepfakes (droit à l'image, diffamation, obligation de marquage dans l'AI Act) ?
+> [!EMI] 3. Droits d'auteur, numérisation destructive, deepfakes et intégrité de l'information
+> - **Dans DREAMER :** Double dérive — NOO rachète, numérise de façon **destructive** et aspire le folklore wallon et des œuvres rares via **CHIMERA** sans consentement d'auteur, tandis que Le Kernel diffuse de **faux enregistrements audio et deepfakes vidéo** d'Adrien Delvaux pour déstabiliser l'opinion.
+> - **Enjeux réels :** Comment protéger les auteurs et le patrimoine culturel face au moissonnage massif (*scraping*) et à la privatisation d'œuvres indisponibles pour l'entraînement des IA ? Quels défis juridiques et démocratiques posent les deepfakes (droit à l'image, diffamation, obligation de marquage dans l'AI Act) ?
 
 > [!EMI] 4. Injection de portes dérobées (*Backdoors*) et empoisonnement de données (*Data Poisoning*)
 > - **Dans DREAMER :** L'**Option B (*Poison Pill*)** du Kernel consiste à réinjecter un dataset altéré contenant une porte dérobée pour que NOO devienne incapable de distinguer faits, croyances et fictions.

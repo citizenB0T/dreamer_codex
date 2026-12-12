@@ -3,7 +3,7 @@
 > [!INGAME] Phase 3 : L'accélération & la légitimation institutionnelle
 > - **Statut :** In-Game (TINAG actif).
 > - **Durée :** Séance courte (**15 à 20 minutes**, en début ou en fin d'un cours habituel).
-> - **Objectif narratif :** Annoncer officiellement que la classe a **remporté le concours** de l'Étape 2 et fait partie des classes sélectionnées pour le **bêta-test de terrain en version mobile dans les rues de Namur en mars 2027**.
+> - **Objectif narratif :** Annoncer officiellement que le groupe/la classe a **remporté le concours** de l'Étape 2 et fait partie des groupes sélectionnés pour le **bêta-test de terrain en version mobile dans les rues de Namur en mars 2027** (colocalisé avec le **Printemps des Sciences**).
 
 ---
 

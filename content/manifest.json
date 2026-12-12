@@ -177,6 +177,46 @@
       ]
     },
     {
+      "id": "folklore",
+      "title": "Encyclopédie du folklore régional mobilisé",
+      "icon": "book",
+      "items": [
+        {
+          "id": "folklore-molons",
+          "title": "Les 40 Molons, Moncrabeau, les Chwans & l'esprit satirique",
+          "shortTitle": "Molons, Moncrabeau & Chwans",
+          "file": "content/folklore/01-molons-moncrabeau-et-tradition-satirique.md",
+          "badge": "Folklore",
+          "badgeType": "folklore",
+          "duration": "Notice",
+          "projectable": false,
+          "tags": ["folklore", "namur", "molons", "moncrabeau", "hurluberluche", "roi des menteurs", "chwans", "djoseph", "francwes", "relis namurwes", "cahiers wallons", "chimera"]
+        },
+        {
+          "id": "folklore-namur",
+          "title": "Grandes traditions vivantes de Namur et de sa province",
+          "shortTitle": "Traditions vivantes de Namur",
+          "file": "content/folklore/02-traditions-vivantes-namur.md",
+          "badge": "Folklore",
+          "badgeType": "folklore",
+          "duration": "Notice",
+          "projectable": false,
+          "tags": ["folklore", "namur", "echasseurs", "melans", "avresses", "unesco", "fetes de wallonie", "bia bouquet", "masuis", "cotelis", "alfers", "caracole", "marches", "entre-sambre-et-meuse", "chinels", "fosses-la-ville"]
+        },
+        {
+          "id": "folklore-sources",
+          "title": "Patrimoine wallon, numérisation ouverte & sources",
+          "shortTitle": "Archives & Répertoire des sources",
+          "file": "content/folklore/03-patrimoine-wallon-archives-et-sources.md",
+          "badge": "Sources",
+          "badgeType": "folklore",
+          "duration": "21 ressources",
+          "projectable": false,
+          "tags": ["folklore", "sources", "bibliographie", "folknam", "neptun", "guetteur wallon", "san", "agatha", "connaitre la wallonie", "numeriques.be", "vie wallonne", "binche", "ath", "belgicapress", "kbr", "sllw", "objectif plumes", "numerisation destructive"]
+        }
+      ]
+    },
+    {
       "id": "fiches",
       "title": "Fiches Projetables Élèves",
       "icon": "projector",
@@ -278,9 +318,21 @@
           "tags": ["fiche eleve", "projetable", "complotisme", "accelerationnisme", "fatigue informationnelle", "cynisme", "lanceur d'alerte", "whistleblower", "open source", "rgpd"]
         },
         {
+          "id": "fiche-patrimoine-folklore",
+          "title": "Fiche élève — Patrimoine, Numérisation destructive & Folklore",
+          "shortTitle": "09. Patrimoine & Folklore",
+          "file": "content/fiches/12-patrimoine-numerisation-destructive-et-folklore.md",
+          "badge": "Élèves",
+          "badgeType": "student",
+          "duration": "Projetable (40 min)",
+          "projectable": true,
+          "publicStudent": true,
+          "tags": ["fiche eleve", "projetable", "patrimoine", "numerisation destructive", "archives", "oeuvres indisponibles", "folklore", "memoire collective", "guerre informationnelle"]
+        },
+        {
           "id": "fiche-memento-droits",
           "title": "Fiche élève — Mémento : Droits citoyens numériques (BE / UE)",
-          "shortTitle": "09. Mémento Droits (RGPD, AI Act, DSA)",
+          "shortTitle": "10. Mémento Droits (RGPD, AI Act, DSA)",
           "file": "content/fiches/10-memento-droits-citoyens-numeriques.md",
           "badge": "Élèves",
           "badgeType": "student",
@@ -292,7 +344,7 @@
         {
           "id": "fiche-drapeaux-rouges",
           "title": "Fiche élève — Débriefing : Drapeaux rouges & Conseil Numérique",
-          "shortTitle": "10. Débrief : Drapeaux rouges",
+          "shortTitle": "11. Débrief : Drapeaux rouges",
           "file": "content/fiches/03-grille-drapeaux-rouges-debrief.md",
           "badge": "Post-Jeu",
           "badgeType": "horsjeu",
@@ -304,7 +356,7 @@
         {
           "id": "fiche-4-responsabilites",
           "title": "Fiche élève — Débriefing : Le procès des 4 responsabilités",
-          "shortTitle": "11. Débrief : 4 Responsabilités",
+          "shortTitle": "12. Débrief : 4 Responsabilités",
           "file": "content/fiches/11-proces-des-4-responsabilites-debrief.md",
           "badge": "Post-Jeu",
           "badgeType": "horsjeu",

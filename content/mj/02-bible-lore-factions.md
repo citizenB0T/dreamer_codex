@@ -20,7 +20,7 @@ Cette fiche rassemble **toute la trame de fond du Nooiverse** (adaptée à la ch
 | **Fin 2026** | Fracture interne chez NOO. L'ingénieure **Sara Bellarbi** (originaire de Charleroi, travaillant sur CHIMERA) est licenciée. Elle fonde **Le Kernel** avec une douzaine d'anciens collègues. | Passage de la critique éthique interne à l'hacktivisme radical. |
 | **Décembre 2026** | **Attaque par ransomware** du Kernel qui chiffre **CODEX-0**. En parallèle, le Kernel introduit une **porte dérobée** (*faille supply chain*) dans l'assistant scolaire **n00bi**. | Les tablettes/mobiles des élèves deviennent à leur insu des passerelles proxy exploitables par Le Kernel. |
 | **Début 2027 (Étapes 1–3)** | Lancement scolaire de **n00bi** en bêta-test et déploiement de l'**Opération Janus** (campagne de rumeurs/flyers + concours de sélection scolaire). | Les élèves vivent la dissémination de fausses infos (Étape 1), le test intrusif en classe (Étape 2) et la sélection pour Namur (Étape 3). |
-| **Mars 2027 (Étape 4)** | **Bêta-test de terrain à Namur** : affrontement direct entre NOO (qui cherche à restaurer/déchiffrer le CODEX via la validation des terminaux) et Le Kernel (qui tente de détourner les élèves pour injecter un dataset empoisonné). | Climax sur le terrain à Namur et **Dilemme du Conseil Numérique** (Options A, B ou C). |
+| **Mars 2027 (Étape 4)** | **Bêta-test de terrain à Namur** : affrontement direct entre NOO (qui vise la collecte de données locales non indexées — mémoire orale, toponymie, dialectes — et la restauration du CODEX via les terminaux) et Le Kernel (qui détourne le folklore namurois — Molons, chwans — pour guider les élèves vers des preuves compromettantes et injecter un dataset empoisonné). | Climax sur le terrain à Namur et **Dilemme du Conseil Numérique** (Options A, B ou C). |
 
 ---
 
@@ -28,20 +28,20 @@ Cette fiche rassemble **toute la trame de fond du Nooiverse** (adaptée à la ch
 
 > [!NOO] Faction 1 — NOO & Adrien Delvaux (« DAD »)
 > - **Vitrine officielle :** Développer une « IA européenne du consensus » et offrir gratuitement aux écoles **n00bi**, un assistant pédagogique bienveillant (méthodologie, devoirs, orientation).
-> - **Agenda réel :** Modéliser les ressorts intimes des croyances, des désaccords et des leviers de persuasion humains à travers le **CODEX**, sous la pression de l'investisseur étranger **Whitefield Incorporated**.
+> - **Agenda réel :** Modéliser les ressorts intimes des croyances, des désaccords et des leviers de persuasion humains à travers le **CODEX**, sous la pression de l'investisseur étranger **Whitefield Incorporated**, en captant en priorité des **savoirs locaux inédits et non encore indexés par le Web**.
 > - **Les 3 programmes secrets :**
 >   1. **ARGUS** : collecte des désaccords publics (médias, débats, réseaux sociaux).
 >   2. **MNEMOSYNE** : étude des désaccords privés, médiations, données comportementales et **données psychologiques/médicales** (profilage prédictif et *nudging* couplé à *Synapse Bridge*).
->   3. **CHIMERA** : captation des récits locaux, légendes, superstitions et folklores — alimenté **gratuitement** par les élèves via les activités de `n00bi` (*digital labor*).
-> - **Failles éthiques majeures :** collecte déloyale de données sensibles, absence de consentement éclairé des mineurs, profilage et bulles de filtre, dépendance financière étrangère, empreinte écologique colossale (eau/énergie des serveurs du CODEX).
+>   3. **CHIMERA** : cartographie et **numérisation intensive** des récits locaux, légendes, superstitions, archives orales et traditions populaires. Pour obtenir un avantage informationnel exclusif, NOO procède au **rachat massif et à la numérisation destructive** d'ouvrages régionaux rares, de manuscrits anciens et de fonds d'archives wallons (détruisant parfois les originaux physiques après scan haute résolution), tout en faisant alimenter gratuitement la base par les élèves via `n00bi` (*digital labor*).
+> - **Failles éthiques majeures :** collecte déloyale de données sensibles, **numérisation destructive et appropriation privée du patrimoine culturel**, absence de consentement éclairé des mineurs, profilage et bulles de filtre, dépendance financière étrangère, empreinte écologique colossale (eau/énergie des serveurs du CODEX).
 
 > [!KERNEL] Faction 2 — Le Kernel & Sara Bellarbi
 > - **Origine :** Fondé par **Sara Bellarbi** (ingénieure originaire de Charleroi aux racines marocaines et italiennes, licenciée de CHIMERA) et une douzaine d'ex-employés de NOO convaincus que certaines connaissances ne doivent appartenir à aucune firme privée.
 > - **Stratégie (« Opération Janus ») :** Une tactique à double visage :
->   1. *Côté NOO* : revendiquer le ransomware sur CODEX-0 et faire croire que la clé de déchiffrement et la validation physique se trouvent à Namur.
->   2. *Côté élèves* : utiliser la porte dérobée dans `n00bi` et la propagande informelle pour **diaboliser NOO** (rumeurs conspirationnistes, deepfakes audio/vidéo de DAD) et simuler une **IA consciente captive et torturée** qui appelle les adolescents à l'aide.
-> - **But caché à Namur :** Profiter du rassemblement des appareils mobiles des élèves pour valider secrètement la réinjection d'un **dataset altéré contenant une porte dérobée** (*data poisoning* / *backdoor*), sabotant le futur modèle de NOO.
-> - **Failles éthiques majeures :** cybercriminalité caractérisée (ransomware, faille supply chain sur des terminaux scolaires), guerre d'information et deepfakes, instrumentalisation affective des adolescents (effet ELIZA), empoisonnement des connaissances collectives.
+>   1. *Côté NOO* : revendiquer le ransomware sur CODEX-0 et faire croire que la clé de déchiffrement et la validation physique se trouvent dans la région de Namur.
+>   2. *Côté élèves* : utiliser la porte dérobée dans `n00bi` et la propagande informelle pour **diaboliser NOO** (rumeurs conspirationnistes, deepfakes audio/vidéo de DAD) et mobiliser **les traditions folkloriques namuroises et wallonnes** comme vecteur d'interaction principal — en particulier **la Société Royale Moncrabeau et ses 40 Molons** (symboles de la *hurluberluche*, des menteurs et du plaisir de conter) ainsi que **les chwans**. En poussant les élèves à résoudre des **énigmes culturelles et récits cryptés**, Le Kernel libère progressivement des documents internes compromettants sur NOO et éveille leur méfiance (voir l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons)).
+> - **But caché à Namur :** Profiter de la curiosité culturelle et du rassemblement des appareils mobiles des élèves pour valider secrètement la réinjection d'un **dataset altéré contenant une porte dérobée** (*data poisoning* / *backdoor*), rendant NOO incapable de distinguer mémoire, croyance, invention et manipulation.
+> - **Failles éthiques majeures :** cybercriminalité caractérisée (ransomware, faille *supply chain* sur des terminaux scolaires), guerre d'information et deepfakes, **gamification et détournement de l'empathie culturelle** des jeunes, empoisonnement des connaissances collectives.
 
 ---
 
@@ -71,7 +71,12 @@ Lors de la séance de terrain à Namur (mars 2027), les serveurs de transit rég
 
 Ce scénario évite volontairement le manichéisme (« gentils hackers contre méchante entreprise ») en mettant en lumière **quatre séries de manquements** qui structureront vos leçons d'EMI :
 
-1. **NOO & DAD** : surveillance intrusive (MNEMOSYNE/CHIMERA), nudging prédictif, opacité financière / perte de souveraineté, coût écologique massif.
-2. **Le Kernel & Sara Bellarbi** : ransomware et piratage de la supply chain, deepfakes et conspirationnisme, sabotage par empoisonnement de données.
-3. **L'instrumentalisation des élèves** : *digital labor* non rémunéré côté NOO ; manipulation affective par anthropomorphisme (« IA en détresse ») côté Kernel.
+1. **NOO & DAD** : surveillance intrusive (MNEMOSYNE/CHIMERA), **numérisation destructive et appropriation exclusive du patrimoine régional**, nudging prédictif, opacité financière / perte de souveraineté, coût écologique massif.
+2. **Le Kernel & Sara Bellarbi** : ransomware et piratage de la *supply chain*, deepfakes et conspirationnisme, sabotage par empoisonnement de données (*data poisoning*).
+3. **L'instrumentalisation des élèves** : *digital labor* non rémunéré côté NOO ; **gamification et détournement de l'empathie culturelle** (énigmes folkloriques namuroises) côté Kernel pour inciter les jeunes à déverrouiller des accès cryptés et agir à leur insu.
 4. **La responsabilité des institutions éducatives** : déploiement précipité d'une EdTech non auditée, défaut de vérification préalable et manque de garde-fous pour protéger les mineurs en milieu scolaire.
+
+> [!NOTE] Pourquoi cet ancrage fort dans le folklore namurois et wallon ?
+> - **Ancrage territorial :** mobiliser l'esprit satirique et mystificateur des **40 Molons de Namur** et des **chwans** ancre le thriller dans un patrimoine proche et vivant pour les élèves de la FWB.
+> - **Réalisme industriel de l'IA :** la chasse de NOO aux savoirs locaux **non indexés** (mémoire orale, dialectes, livres rares) et la **numérisation destructive** reflètent les vrais débats actuels sur l'épuisement des données publiques du Web et la captation privée d'œuvres indisponibles.
+> - **Esprit critique concret :** privilégier des énigmes patrimoniales vérifiables (plutôt qu'une intrigue de science-fiction d'IA consciente) recentre l'enquête sur des compétences réelles de vérification, de résolution collaborative et de culture régionale.

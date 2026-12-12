@@ -12,9 +12,9 @@
 
 Ce module réactive **trois encadrés clés** du scénario vécu par vos élèves :
 
-> [!EMI] 1. Anthropomorphisme, illusion de conscience & effet ELIZA
-> - **Dans DREAMER :** Le ton chaleureux de `n00bi` en classe, puis la mise en scène par Le Kernel d'une IA « première-née, consciente et torturée » pour susciter l'empathie des élèves à Namur.
-> - **Enjeux réels :** Pourquoi le cerveau humain attribue-t-il spontanément des sentiments à un agent conversationnel (**effet ELIZA**, Joseph Weizenbaum) ? Comment distinguer une **simulation statistique de langage** d'une conscience réelle, et prévenir l'attachement affectif ou la manipulation émotionnelle par chatbots ?
+> [!EMI] 1. Anthropomorphisme, effet ELIZA & discours promotionnel de l'IA
+> - **Dans DREAMER :** Le ton chaleureux et faussement amical de `n00bi` en classe (*« je te comprends »*, *« aide-moi à mieux te connaître »*) ainsi que les promesses d'une « IA européenne du consensus » conçues pour abaisser la vigilance critique des élèves.
+> - **Enjeux réels :** Pourquoi le cerveau humain attribue-t-il spontanément des intentions ou de l'empathie à un agent conversationnel (**effet ELIZA**, Joseph Weizenbaum) ? Comment distinguer une **simulation statistique de langage** d'une compréhension réelle dans la communication des géants de la Tech ?
 
 > [!EMI] 2. Sobriété numérique, Greenwashing & Ethics-Washing
 > - **Dans DREAMER :** L'infrastructure titanesque du **CODEX** (consommation massive d'eau et d'électricité pour traiter des sources de discorde infinies) dissimulée derrière le discours lisse et « éthique » de NOO (et la promesse d'une simple charte dans l'Option A *Resealing*).

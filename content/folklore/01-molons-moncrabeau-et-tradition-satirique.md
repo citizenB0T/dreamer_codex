@@ -1,0 +1,64 @@
+# Les 40 Molons, la Société Royale Moncrabeau, les Chwans & l'esprit satirique namurois
+
+Cette première notice de l'**Encyclopédie du folklore régional mobilisé** documente les figures satiriques, mystificatrices et linguistiques de Namur placées au cœur de la révision **v5.7** du Projet DREAMER — en particulier les **40 Molons de Moncrabeau** et **les chwans**.
+
+> [!IMPORTANT] Pourquoi ce folklore est-il central dans le scénario ?
+> Dans DREAMER, la mémoire orale et l'esprit moqueur namurois deviennent un **double champ de bataille** :
+> - **NOO (programme CHIMERA)** convoite ces traditions vivantes, dialectales et souvent absentes des corpus Web standards (jusqu'à racheter et numériser de manière destructive des ouvrages rares).
+> - **Le Kernel (Opération Janus)** détourne l'esprit facétieux et mystificateur des **Molons** et des **chwans** pour diffuser des énigmes culturelles cryptées à travers `n00bi` et débloquer des documents internes sur NOO.
+
+---
+
+## 1. La Société Royale Moncrabeau et les 40 Molons (fondée en 1843)
+
+### Origines et identité
+Fondée à Namur en **1843**, la **Société Royale Moncrabeau** est l'une des sociétés folkloriques et philanthropiques les plus célèbres de Wallonie. Son nom fait clin d'œil au village gascon de Moncrabeau (réputé pour son académie de menteurs) et à la célèbre tradition namuroise de la **plaisanterie, de la menterie facétieuse et de la satire bon enfant**.
+
+Ses **40 membres titulaires** — les **40 Molons** (un clin d'œil parodique aux 40 immortels de l'Académie française !) — tirent leur nom du wallon *molon* :
+- au sens propre, la larve du hanneton (le ver blanc) ;
+- au sens figuré dans l'esprit namurois, un **esprit fantasque, un « hurluberluche »**, quelqu'un qui a « un molon dans la tête » — c'est-à-dire une fantaisie créative, un goût de l'invention et de l'autodérision.
+
+### Instruments insolites, chansons en wallon & philanthropie
+- **Organologie unique :** la « fanfare » des Molons utilise des instruments folkloriques détournés et insolites tels que la **chiripe**, la **blague** ou le **tambour à friction**, jouant sur le contraste entre solennité parodique et humour populaire.
+- **Répertoire wallon :** les Molons perpétuent un riche patrimoine de chansons satiriques et festives en wallon namurois, notamment lors des Fêtes de Wallonie et des cortèges de la ville.
+- **Vocation philanthropique :** derrière la facétie et la collecte de rue (avec la célèbre *chiripe*), la société soutient historiquement des œuvres caritatives locales.
+
+### Le concours du « Roi des Menteurs » (*Li Rwè des Minteûs*)
+Chaque année, la Société Royale Moncrabeau organise le célèbre **concours annuel de menteries** qui couronne le **« Roi des Menteurs »**. L'art de la menterie wallonne n'est pas le mensonge malveillant : c'est l'**art assumé du conte invraisemblable**, de l'exagération poétique et de la mystification où le public sait qu'il assiste à un jeu d'esprit.
+
+> [!EMI] Parallèle pédagogique avec l'EMI
+> Cette distinction est de l'or pur pour le débriefing ! **La menterie des Molons** repose sur un contrat ludique transparent (tout le monde sait que c'est une fiction satirique), tandis que **la guerre d'information et les fake news** dissimulent leur caractère fabriqué pour manipuler les comportements — exactement la frontière que franchit Le Kernel lorsqu'il instrumentalise les Molons dans DREAMER.
+
+- **Source officielle :** [La Société Royale Moncrabeau (Les 40 Molons)](https://www.royalemoncrabeau.be)
+
+---
+
+## 2. Les Chwans et l'imaginaire dialectal namurois
+
+Dans le patrimoine oral, les récits satiriques et les expressions populaires mobilisés autour de Namur, la figure des **chwans** renvoie à l'univers des récits nocturnes, des surnoms facétieux et du bestiaire/folklore vernaculaire wallon — ce vocabulaire **endogène** immédiatement reconnaissable pour les initiés locaux, mais opaque pour un algorithme générique entraîné uniquement sur du français standard !
+
+> [!MJ] Usage dans les énigmes de terrain (Étape 4)
+> En s'appuyant sur des figures comme les **Molons** et les **chwans**, les énigmes du Kernel obligent les élèves à mobiliser une **culture locale vivante** (demander à un passant, lire une plaque, interroger la mémoire familiale ou une ressource régionale fiable) — illustrant en acte la différence entre un savoir ancré dans un territoire et une donnée abstraite aspirée par un modèle d'IA.
+
+---
+
+## 3. Autres figures satiriques et littéraires de Namur
+
+### Djoseph et Françwès (les personnages typiques namurois)
+Figures populaires emblématiques de l'humour namurois (immortalisées en bronze dans le centre-ville de Namur et accompagnées de leurs célèbres escargots — symbole de la « lenteur » bonhomme dont les Namurois rient eux-mêmes !), **Djoseph et Françwès** incarnent la gouaille locale, la chronique du quotidien et la convivialité wallonne.
+- **Ressource :** [Le Fief de Namur](https://www.lefiefnamur.be)
+
+### Les Rèlîs Namurwès (fondés en 1909) & *Les Cahiers Wallons*
+Société royale littéraire fondée en **1909** pour la défense et l'illustration de la langue et de la littérature wallonnes de Namur, les **Rèlîs Namurwès** publient depuis des décennies la revue ***Les Cahiers Wallons***, rassemblant poèmes, contes, proverbes, chansons et études linguistiques dialectales.
+- **Lien direct avec CHIMERA :** ces revues locales imprimées à tirage modeste et ces recueils dialectaux incarnent précisément le type de **patrimoine écrit rare et fragile** visé par la problématique de la *numérisation destructive* dans DREAMER.
+- **Source officielle :** [Les Rèlîs Namurwès](https://www.relis-namurwes.be) • [Société de Langue et de Littérature Wallonnes (SLLW)](https://www.sllw.be)
+
+---
+
+## 4. Pistes d'exploitation en classe (MJ & EMI)
+
+| Point d'ancrage folklorique | Usage narratif dans DREAMER | Question de réflexion à poser au débriefing |
+| :--- | :--- | :--- |
+| **Concours du Roi des Menteurs (Moncrabeau)** | Clin d'œil utilisé par Le Kernel pour brouiller le vrai et le faux. | *Quelle différence entre une menterie folklorique (contrat de jeu assumé) et une infox politique ou commerciale ?* |
+| **Vocabulaire wallon (*Molons*, *chwans*, *Rèlîs Namurwès*)** | Savoirs vernaculaires non indexés convoités par NOO (CHIMERA). | *Pourquoi les géants de l'IA s'intéressent-ils aujourd'hui aux langues régionales, archives orales et livres anciens rares ?* |
+| **Fierté patrimoniale locale** | Levier d'empathie culturelle utilisé pour gamifier les énigmes à Namur. | *Pourquoi baisse-t-on plus facilement sa garde quand un message reprend les codes culturels de notre propre ville ?* |

@@ -35,7 +35,7 @@ Ne les signalez **pas** aux élèves aujourd'hui : observez simplement combien d
 1. **Disproportion des données demandées** : un simple assistant d'aide aux devoirs n'a aucune raison légale ni technique de connaître les conflits personnels, les croyances familiales, la géolocalisation fine ou les légendes locales des proches (en violation directe du principe de **minimisation des données** du RGPD).
 2. **Dark patterns & incitation par le concours** : l'interface utilise la promesse d'une récompense (être sélectionné pour la suite / sortie terrain) pour pousser les élèves à cliquer vite sur « Tout accepter » sans lire.
 3. **Discours anthropomorphique et paternaliste** : `n00bi` adopte un ton faussement amical (« je te comprends », « aide-moi à mieux te connaître ») pour abaisser la vigilance.
-4. **Collecte gratuite de contenu culturel (CHIMERA)** : sous couvert d'un exercice scolaire ludique, les élèves produisent gratuitement des données d'entraînement (*digital labor*).
+4. **Collecte gratuite de patrimoine non indexé (CHIMERA)** : sous couvert d'un exercice scolaire ludique, les élèves sont invités à partager des expressions locales, récits familiaux et traditions régionales rares — exactement le type de données absentes du Web classique que NOO cherche à capter gratuitement (*digital labor*), en complément de sa **numérisation destructive** d'ouvrages wallons rares.
 
 ---
 

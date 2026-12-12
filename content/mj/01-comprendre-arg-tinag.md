@@ -1,6 +1,9 @@
 # Comprendre l'ARG & la posture de Maître du Jeu (TINAG)
 
-Avant de placer la première affiche dans votre local ou d'ouvrir `n00bi` avec votre classe, il est essentiel de comprendre la mécanique singulière d'un **Alternate Reality Game (ARG)** et le rôle très particulier que vous allez endosser : celui de **Maître du Jeu** (*Puppet Master*), sans jamais vous présenter comme tel.
+Avant de placer la première affiche dans votre local ou d'ouvrir `n00bi` avec votre groupe (classe de secondaire, maison de jeunesse ou atelier), il est essentiel de comprendre la mécanique singulière d'un **Alternate Reality Game (ARG)** et le rôle très particulier que vous allez endosser : celui de **Maître du Jeu** (*Puppet Master*), sans jamais vous présenter comme tel.
+
+> [!IMPORTANT] Pourquoi une Expérience DIRIGÉE plutôt que la seule Expérience SOLO ?
+> Alors que l'**Expérience SOLO** (accessible en continu sur le Web via la vitrine fictive de NOO et sa page de révélation [`/menterie/`](./menterie/)) se limite volontairement au questionnement d'un faux site et de sa collecte cavalière de données, l'**Expérience DIRIGÉE** mobilise des mécanismes plus poussés de guerre d'information et de rumeurs. C'est par **prudence déontologique** — pour ne jamais risquer de diffuser de la désinformation sans garde-fou ni devenir un vecteur de propagande — que l'équipe réserve ce parcours en 4 étapes à un cadre accompagné par un éducateur-MJ.
 
 ---
 
@@ -36,7 +39,7 @@ En milieu scolaire, la posture la plus efficace et la plus facile à tenir dans 
 2. **Ne jamais mentir sur la sécurité réelle** : le mensonge ludique porte uniquement sur la *fiction* (l'existence de NOO et du Kernel). Si un élève exprime une véritable inquiétude sur ses données personnelles réelles ou sa sécurité physique à Namur, rassurez-le sans détour (voir [Doutes, Crises & Éthique](#/mj-crise-ethique)).
 3. **Pratiquer la « réponse-miroir » face aux doutes** : renvoyez la question au groupe plutôt que de trancher. *« Et vous, pourquoi pensez-vous que ce collectif s'oppose à NOO ? Vous avez vérifié d'où vient ce flyer ? »*
 4. **Rester en retrait du débat idéologique** : vous n'êtes ni pro-NOO fanatique, ni complice du Kernel. Votre neutralité un peu pragmatique laisse toute la place aux élèves pour observer, douter et argumenter.
-5. **Prendre des notes discrètes pour le débriefing** : notez les phrases fortes, les réflexes critiques (qui a tiqué sur les CGU ? qui a cru au message de l'IA captive ? qui a suivi la foule ?) — ce sera l'or pur de l'[Étape 5 (Débriefing)](#/emi-etape-5-debrief).
+5. **Prendre des notes discrètes pour le débriefing** : notez les phrases fortes, les réflexes critiques (qui a tiqué sur les CGU ? qui s'est laissé embarquer par les énigmes folkloriques du Kernel ? qui a suivi la foule ?) — ce sera l'or pur de l'[Étape 5 (Débriefing)](#/emi-etape-5-debrief).
 
 > [!SCRIPT] Formules réflexes pour maintenir le cadre TINAG sans vous enfermer
 > - Face à un élève qui questionne l'authenticité : *« Franchement, je n'en sais pas beaucoup plus que vous : c'est un programme pilote proposé aux écoles, on nous a demandé de tester et de faire un retour critique. »*

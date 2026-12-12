@@ -3,7 +3,7 @@
 > [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
 > - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans) — sans prérequis technique.
 > - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [02. 3 Verrous de vérification & Fabrique du doute](#/fiche-3-verrous), [08. Complotisme, Fatigue info, Lanceurs d'alerte & Open Source](#/fiche-complotisme-fatigue-opensource) et [09. Mémento Droits citoyens numériques](#/fiche-memento-droits).
+> - **Fiches élèves projetables :** [02. 3 Verrous de vérification & Fabrique du doute](#/fiche-3-verrous), [08. Complotisme, Fatigue info, Lanceurs d'alerte & Open Source](#/fiche-complotisme-fatigue-opensource), [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) et [10. Mémento Droits citoyens numériques](#/fiche-memento-droits).
 > - **Référentiels mobilisés :** CSEM (*theoriesducomplot.be*), Stanford COR (*Lecture latérale*), Directive UE 2019/1937 & FIRM-IFDH (Belgique — lanceurs d'alerte), CLEMI, Académies de Montpellier & Toulouse.
 
 ---
@@ -23,6 +23,10 @@ Ce module s'attaque au cœur de l'**Opération Janus** menée par Le Kernel (Ét
 > [!EMI] 3. Fatigue informationnelle & cynisme numérique
 > - **Dans DREAMER :** Pris entre les mensonges marketing de NOO et les manipulations du Kernel, certains élèves concluent : *« De toute façon tout est faux, on ne peut plus croire personne ! »*
 > - **Enjeux réels :** Comment éviter que l'esprit critique ne glisse vers la **fatigue informationnelle**, le relativisme généralisé ou le cynisme désabusé envers tous les médias et les institutions ?
+
+> [!EMI] 4. Instrumentalisation du folklore, mémoire collective & guerre informationnelle
+> - **Dans DREAMER :** À Namur, Le Kernel détourne les figures folkloriques namuroises — en particulier **les 40 Molons de la Société Royale Moncrabeau** (menteries, *hurluberluche*) et **les chwans** — pour concevoir des énigmes ludiques qui éveillent l'empathie culturelle des jeunes et les amènent à libérer des documents compromettants et valider une porte dérobée à leur insu (voir l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons)).
+> - **Enjeux réels :** Comment les mythes, récits locaux et traditions populaires peuvent-ils être réappropriés à des fins de guerre d'information et d'influence ? Comment préserver l'intégrité du patrimoine culturel face aux stratégies de gamification et d'influence numérique ?
 
 ---
 

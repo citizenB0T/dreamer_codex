@@ -3,7 +3,7 @@
 > [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
 > - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans).
 > - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [05. Vie privée, Digital Labor & EdTech](#/fiche-vie-privee-edtech) et [09. Mémento Droits citoyens numériques (RGPD, AI Act, DSA)](#/fiche-memento-droits).
+> - **Fiches élèves projetables :** [05. Vie privée, Digital Labor & EdTech](#/fiche-vie-privee-edtech), [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) et [10. Mémento Droits citoyens numériques (RGPD, AI Act, DSA)](#/fiche-memento-droits).
 > - **Référentiels mobilisés :** RGPD, AI Act (UE 2024/1689), Plateforme *Citoyens Numériques* (Comprendre / Agir / Protéger), Conseil de l'Europe (Vie privée et protection des données), CSEM.
 
 ---
@@ -16,9 +16,9 @@ Ce module s'appuie directement sur l'[Étape 2 (le test intrusif de n00bi)](#/mj
 > - **Dans DREAMER :** Le programme **MNEMOSYNE** collecte des données privées, comportementales et même **médicales/psychologiques**, tandis que `n00bi` demande à l'Étape 2 bien plus d'informations qu'un outil scolaire n'en a besoin.
 > - **Enjeux réels :** Qu'est-ce qu'une donnée à caractère personnel et une donnée sensible au sens du **RGPD** ? Que signifie le principe de **minimisation des données** ? Pourquoi l'argument *« je n'ai rien à cacher »* ne protège-t-il pas les libertés individuelles et collectives ?
 
-> [!EMI] 2. Le « Travail du clic » (*Digital Labor*)
-> - **Dans DREAMER :** Via **CHIMERA**, les élèves sont incités à documenter leur patrimoine local, interroger leurs proches et partager des récits régionaux pour enrichir gratuitement le CODEX sous couvert d'un exercice scolaire.
-> - **Enjeux réels :** Comment les plateformes « gratuites » ou éducatives transforment-elles les usagers en producteurs gratuits de données d'entraînement (*digital labor*, Antonio Casilli) ? Qui crée réellement la valeur dans l'économie de l'IA ?
+> [!EMI] 2. Le « Travail du clic » (*Digital Labor*) & la numérisation destructive du patrimoine (CHIMERA)
+> - **Dans DREAMER :** Via **CHIMERA**, les élèves sont incités à documenter la mémoire orale des aînés, la toponymie et les traditions namuroises (absentes du Web classique) pour enrichir gratuitement le CODEX. En parallèle, NOO procède au **rachat et à la numérisation destructive d'ouvrages régionaux rares et d'archives wallonnes** (détruisant les originaux physiques pour s'assurer l'exclusivité du double numérique).
+> - **Enjeux réels :** Comment les plateformes « gratuites » transforment-elles les usagers en producteurs gratuits de données d'entraînement (*digital labor*, Antonio Casilli) ? Jusqu'où une entreprise privée peut-elle s'approprier des œuvres indisponibles ou du patrimoine culturel — à l'opposé de la **numérisation patrimoniale publique** (*Neptun UNamur*, *Numériques.be*, *BelgicaPress*) ?
 
 > [!EMI] 3. Consentement éclairé des mineurs & Gouvernance scolaire de l'EdTech
 > - **Dans DREAMER :** L'école déploie `n00bi` sans audit éthique préalable ni recueil rigoureux du consentement éclairé des mineurs et des parents, laissant la classe vulnérable aux intérêts commerciaux de NOO et au piratage du Kernel.
