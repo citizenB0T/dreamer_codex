@@ -3,7 +3,7 @@
 Avant de placer la première affiche dans votre local ou d'ouvrir `n00bi` avec votre groupe (classe de secondaire, maison de jeunesse ou atelier), il est essentiel de comprendre la mécanique singulière d'un **Alternate Reality Game (ARG)** et le rôle très particulier que vous allez endosser : celui de **Maître du Jeu** (*Puppet Master*), sans jamais vous présenter comme tel.
 
 > [!IMPORTANT] Pourquoi une Expérience DIRIGÉE plutôt que la seule Expérience SOLO ?
-> Alors que l'**Expérience SOLO** (accessible en continu sur le Web via la vitrine fictive de NOO et sa page de révélation [`/menterie/`](./menterie/)) se limite volontairement au questionnement d'un faux site et de sa collecte cavalière de données, l'**Expérience DIRIGÉE** mobilise des mécanismes plus poussés de guerre d'information et de rumeurs. C'est par **prudence déontologique** — pour ne jamais risquer de diffuser de la désinformation sans garde-fou ni devenir un vecteur de propagande — que l'équipe réserve ce parcours en 4 étapes à un cadre accompagné par un éducateur-MJ.
+> Alors que l'**Expérience SOLO** (accessible en continu sur le Web via la vitrine fictive de NOO et sa page de révélation [`/menterie/`](../menterie/)) se limite volontairement au questionnement d'un faux site et de sa collecte cavalière de données, l'**Expérience DIRIGÉE** mobilise des mécanismes plus poussés de guerre d'information et de rumeurs. C'est par **prudence déontologique** — pour ne jamais risquer de diffuser de la désinformation sans garde-fou ni devenir un vecteur de propagande — que l'équipe réserve ce parcours en 4 étapes à un cadre accompagné par un éducateur-MJ.
 
 ---
 

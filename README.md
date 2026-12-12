@@ -12,16 +12,29 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 - **Encadrés Markdown enrichis** (`[!MJ]`, `[!INGAME]`, `[!HORSJEU]`, `[!EMI]`, `[!SCRIPT]` avec bouton *Copier*, `[!NOO]`, `[!KERNEL]`).
 - **Bouton « Modifier cette page sur GitHub »** activable en une ligne dans `config.js`.
 
+## Points d'entrée du site
+
+- **`/` ([index.html](index.html) & [404.html](404.html))** : fausse page d'erreur 404 dans la charte visuelle de `www.noo.be`, renvoyant vers `https://www.noo.be`, indiquant le contact `snail.info@unamur.be` et offrant aux membres du CSEM / éducateurs DREAMER un lien vers `/restricted/`.
+- **`/restricted/` ([restricted/index.html](restricted/index.html))** : portail complet **CODEX** (écran d'entrée à deux cartes : Espace Éducateur/MJ protégé par code + accès libre sans code aux 10 Fiches Élèves EMI, Manuel MJ, Modules EMI et Encyclopédie du folklore).
+- **`/menterie/` ([menterie/index.html](menterie/index.html) & [content/solo/menterie.md](content/solo/menterie.md))** : page autonome de révélation de l'**Expérience SOLO** (clin d'œil aux 40 Molons de Namur).
+
 ## Structure du projet
 
 ```text
 .
-├── index.html                  # Point d'entrée unique (SPA statique)
+├── index.html                  # Fausse page 404 (charte www.noo.be) → redirige vers www.noo.be / /restricted/
+├── 404.html                    # Page 404 personnalisée GitHub Pages (même charte NOO)
+├── restricted/
+│   └── index.html              # Portail CODEX complet (Éducateurs MJ + Fiches Élèves libres)
+├── menterie/
+│   └── index.html              # Page de révélation Expérience SOLO
 ├── config.js                   # Code d'accès MJ, URL GitHub, titre
 ├── robots.txt                  # Anti-indexation moteurs de recherche
 ├── .nojekyll                   # Désactive Jekyll sur GitHub Pages
 ├── assets/
 │   ├── css/styles.css          # Thème clair/sombre, projection classe, @media print
+│   ├── img/dreamer-banner.jpg  # Bannière crépusculaire Namur
+│   ├── logos/                  # Logos CSEM, digifactory (transparent), NADI
 │   └── js/
 │       ├── markdown.js         # Parseur Markdown autonome (0 dépendance externe)
 │       └── app.js              # Routeur, recherche, checklists, garde MJ, projection
@@ -29,9 +42,11 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 │   ├── manifest.json           # Sommaire centralisé des fiches .md
 │   ├── 00-accueil.md
 │   ├── guide-edition.md
+│   ├── solo/menterie.md        # Contenu éditable de /menterie/
 │   ├── mj/                     # Manuel du Maître du Jeu (ARG, Lore, Étapes 1 à 4, Crise/Éthique)
 │   ├── emi/                    # Étape 5 (Débriefing) + 4 modules de 50 min + Matrice & Biblio
-│   └── fiches/                 # 3 fiches projetables élèves (sans spoiler MJ)
+│   ├── folklore/               # Encyclopédie du folklore namurois & wallon (21 sources)
+│   └── fiches/                 # 12 fiches projetables élèves (10 sans spoiler + 2 post-jeu)
 └── references/                 # Documents sources d'origine (archive non liée sur le site)
 ```
 

@@ -5,6 +5,8 @@
 (function () {
   "use strict";
 
+  const BASE_PATH = String(window.DREAMER_BASE_PATH || ".").replace(/\/+$/, "");
+
   const CONFIG = Object.assign(
     {
       siteTitle: "Projet DREAMER",
@@ -234,7 +236,7 @@
 
     els.studentMarkdownBody.innerHTML = '<p class="loading-state">Chargement de la fiche élève...</p>';
     try {
-      const res = await fetch("./" + page.file, { cache: "no-cache" });
+      const res = await fetch(BASE_PATH + "/" + page.file, { cache: "no-cache" });
       if (!res.ok) throw new Error("Impossible de charger la fiche (" + res.status + ")");
       const rawMd = await res.text();
       const rendered = window.DreamerMarkdown.render(rawMd, { pageId: page.id });
@@ -283,7 +285,7 @@
 
   async function loadManifest() {
     try {
-      const res = await fetch("./content/manifest.json", { cache: "no-cache" });
+      const res = await fetch(BASE_PATH + "/content/manifest.json", { cache: "no-cache" });
       if (!res.ok) throw new Error("Impossible de charger content/manifest.json (" + res.status + ")");
       const manifest = await res.json();
       state.manifest = manifest;
@@ -500,7 +502,7 @@
     els.markdownBody.innerHTML = '<p class="loading-state">Chargement de la fiche...</p>';
 
     try {
-      const res = await fetch("./" + page.file, { cache: "no-cache" });
+      const res = await fetch(BASE_PATH + "/" + page.file, { cache: "no-cache" });
       if (!res.ok) throw new Error("Fichier introuvable : " + page.file);
       const rawMd = await res.text();
       const rendered = window.DreamerMarkdown.render(rawMd, { pageId: page.id });
@@ -751,7 +753,7 @@
     const docs = await Promise.all(
       state.pagesFlat.map(async (page) => {
         try {
-          const res = await fetch("./" + page.file);
+          const res = await fetch(BASE_PATH + "/" + page.file);
           const raw = res.ok ? await res.text() : "";
           const plain = window.DreamerMarkdown.stripMarkdown(raw);
           return {

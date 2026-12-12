@@ -35,12 +35,12 @@ Si vous avez tiqué en parcourant le site de NOO — ou si vous vous êtes laiss
 
 Le **CODEX** (*COntenu Descriptif et Éducatif lié à l'eXpérience*) met gratuitement à votre disposition des fiches courtes et pratiques (sans spoiler et imprimables en PDF) pour décoder les IA, protéger vos données et vérifier l'information :
 
-- **[Décoder le discours Tech & IA](../#/fiche-tech-ia)** — Repérer l'anthropomorphisme, le *greenwashing*, l'*ethics-washing* et le solutionnisme technologique.
-- **[Les 3 verrous de vérification](../#/fiche-3-verrous)** — La méthode express (*Qui parle ? Où sont les preuves ? Que disent les autres ?*) face aux rumeurs virales.
-- **[Vie privée, Digital Labor & EdTech](../#/fiche-vie-privee-edtech)** — Comprendre ce que cache la gratuité des plateformes et vos droits face à la collecte de données.
-- **[Profilage prédictif, Nudging & Bulles de filtre](../#/fiche-profilage-bulles)** — Comment les algorithmes orientent l'attention et comment reprendre la main.
-- **[Patrimoine culturel, Numérisation destructive & Folklore](../#/fiche-patrimoine-folklore)** — Pourquoi la mémoire collective et les savoirs locaux sont devenus un enjeu majeur de l'IA.
-- **[Mémento : vos droits numériques en Belgique & en Europe](../#/fiche-memento-droits)** — L'essentiel du **RGPD** (APD), de l'**AI Act**, du **DSA** et de la protection des lanceurs d'alerte.
+- **[Décoder le discours Tech & IA](../restricted/#/fiche-tech-ia)** — Repérer l'anthropomorphisme, le *greenwashing*, l'*ethics-washing* et le solutionnisme technologique.
+- **[Les 3 verrous de vérification](../restricted/#/fiche-3-verrous)** — La méthode express (*Qui parle ? Où sont les preuves ? Que disent les autres ?*) face aux rumeurs virales.
+- **[Vie privée, Digital Labor & EdTech](../restricted/#/fiche-vie-privee-edtech)** — Comprendre ce que cache la gratuité des plateformes et vos droits face à la collecte de données.
+- **[Profilage prédictif, Nudging & Bulles de filtre](../restricted/#/fiche-profilage-bulles)** — Comment les algorithmes orientent l'attention et comment reprendre la main.
+- **[Patrimoine culturel, Numérisation destructive & Folklore](../restricted/#/fiche-patrimoine-folklore)** — Pourquoi la mémoire collective et les savoirs locaux sont devenus un enjeu majeur de l'IA.
+- **[Mémento : vos droits numériques en Belgique & en Europe](../restricted/#/fiche-memento-droits)** — L'essentiel du **RGPD** (APD), de l'**AI Act**, du **DSA** et de la protection des lanceurs d'alerte.
 
 ---
 
@@ -48,4 +48,4 @@ Le **CODEX** (*COntenu Descriptif et Éducatif lié à l'eXpérience*) met gratu
 
 Vous souhaitez mener l'**Expérience DIRIGÉE** du Projet DREAMER dans votre école secondaire, votre **maison de jeunesse**, votre bibliothèque ou votre atelier d'éducation aux médias ?
 
-Le portail **[CODEX — Espace Éducateur / Maître du Jeu](../)** rassemble le manuel complet d'animation, les conduites de séances, la gestion des imprévus, l'encyclopédie du folklore namurois et les modules pédagogiques clés en main (accès protégé par code pour éviter de dévoiler le scénario aux participants).
+Le portail **[CODEX — Espace Éducateur / Maître du Jeu](../restricted/)** rassemble le manuel complet d'animation, les conduites de séances, la gestion des imprévus, l'encyclopédie du folklore namurois et les modules pédagogiques clés en main (accès protégé par code pour éviter de dévoiler le scénario aux participants).
