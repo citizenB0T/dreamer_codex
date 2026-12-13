@@ -1,6 +1,6 @@
 # Patrimoine wallon, numérisation ouverte & répertoire des sources
 
-Dans la révision **v5.7** du Projet DREAMER, le programme **CHIMERA** de NOO illustre une dérive bien réelle : la course des acteurs privés de l'IA aux **archives rares non indexées**, allant dans la fiction jusqu'à la **numérisation destructive** d'ouvrages régionaux anciens.
+Dans le **Nooiverse (v6.0)**, le programme **CHIMERA** de NOO illustre une dérive bien réelle : la course des acteurs privés de l'IA aux **archives rares non indexées**, allant dans la fiction jusqu'à la **numérisation destructive** du *Fonds Delbrouck* (42 carnets manuscrits wallons) et d'ouvrages régionaux anciens — pour combler son retard linguistique et tenter de casser la clé wallonne du ransomware `bout-a-tot.bin` *(voir [Bienvenue dans le Nooiverse](#/nooiverse-bible))*.
 
 À l'exact opposé de cette privatisation destructrice, de nombreuses **institutions publiques, universités, musées et bibliothèques belges** mènent depuis des décennies un travail exemplaire de **numérisation patrimoniale ouverte**, préservant les originaux tout en partageant la mémoire collective en bien commun.
 
@@ -37,9 +37,9 @@ Dans la révision **v5.7** du Projet DREAMER, le programme **CHIMERA** de NOO il
 
 ### 3. Revues savantes numérisées et fonds d'archives (Namur)
 - **Neptun — Bibliothèque Numérique de l'Université de Namur** — [neptun.unamur.be](https://neptun.unamur.be)  
-  Ressource académique majeure contenant la numérisation intégrale et indexée de la revue ***Le Guetteur Wallon*** (fondée en 1924 par la Société royale Sambre et Meuse) et des ***Cahiers de Sambre et Meuse*** : centaines d'articles PDF sur l'ethnologie namuroise, contes, légendes, chansons, croyances, toponymie et métiers anciens.
+  Ressource académique majeure contenant la numérisation intégrale et indexée de la revue ***Le Guetteur Wallon*** (fondée en 1924 par la Société royale Sambre et Meuse — qui inspire directement le nom de code **`Guetteur`** de Sara Bellarbi dans le Nooiverse) et des ***Cahiers de Sambre et Meuse*** : centaines d'articles PDF sur l'ethnologie namuroise, contes, légendes, chansons, croyances, toponymie et métiers anciens.
 - **La Société Archéologique de Namur (SAN)** — [lasan.be](https://www.lasan.be)  
-  Inventaires des collections et bibliothèques (notamment au Pôle Muséal Les Bateliers) : imprimés anciens, placards, ordonnances réglementant les fêtes publiques sous l'Ancien Régime et journaux namurois anciens.
+  Inventaires des collections et bibliothèques (notamment au Pôle Muséal Les Bateliers — clin d'œil au coffre d'archives **`vault-bateliers`** du Kernel et au fonds des *Bateliers de Sambre-et-Meuse* dans CHIMERA) : imprimés anciens, placards, ordonnances réglementant les fêtes publiques sous l'Ancien Régime et journaux namurois anciens.
 - **Archives de l'État en Belgique — Dépôt de Namur (Agatha)** — [agatha.arch.be](https://agatha.arch.be)  
   Moteur de recherche dans les inventaires des fonds conservés à Namur (archives communales, ecclésiastiques, fonds de sociétés locales et d'érudits du folklore).
 

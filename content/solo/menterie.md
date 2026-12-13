@@ -6,14 +6,14 @@ C'est exactement l'esprit dans lequel a été imaginé le faux site de **NOO** q
 
 ---
 
-## Ce que vous venez d'expérimenter : l'Expérience SOLO
+## Ce que vous venez d'expérimenter : l'Expérience SOLO (*huis clos numérique*)
 
-L'ARG **DREAMER** existe sous **deux formes complémentaires** :
+L'ARG **DREAMER** existe sous **deux formes articulées** :
 
 | Mode | Public & accès | Comment ça fonctionne ? |
 | :--- | :--- | :--- |
-| **Expérience SOLO** *(ce que vous venez de parcourir)* | **Grand public**, accessible librement en ligne en continu. | Vous explorez en autonomie la vitrine fictive de **NOO**, qui promet une « IA locale bienveillante » tout en vous soumettant à une **collecte de données pour le moins cavalière**. L'objectif est de déclencher le doute, la vérification et le recul critique. |
-| **Expérience DIRIGÉE** | **Classes de secondaire, maisons de jeunesse, ateliers** ou tout cadre disposant d'un temps long et d'un éducateur-Maître du Jeu. | Encadrée de bout en bout par un éducateur afin d'aborder la désinformation de manière **responsable et prudente** (sans risquer de devenir soi-même un vecteur de propagande), elle se déploie en **4 étapes immersives** (incluant une expérience sur le terrain à Namur colocalisée avec le **Printemps des Sciences**), suivies d'un débriefing complet hors-jeu. |
+| **Expérience SOLO** *(ce que vous venez de parcourir)* | **Grand public**, accessible librement en ligne en continu. | Conçue comme un **dispositif de *huis clos numérique*** (qui sert aussi de **préquelle** à l'univers DREAMER), elle vous plonge en autonomie dans la vitrine fictive de **NOO** (`www.noo.be`) — promesse d'« IA locale bienveillante », collecte cavalière de données et engrenage interactif simulé — pour déclencher le doute, la vérification et le recul critique. |
+| **Expérience DIRIGÉE** | **Classes de secondaire, maisons de jeunesse, ateliers** ou tout cadre disposant d'un temps long et d'un éducateur-Maître du Jeu. | Prend la suite de cette expérience avec l'accompagnement d'un éducateur afin d'aborder la désinformation de manière **responsable et prudente** (sans risquer de devenir soi-même un vecteur de propagande). Elle se déploie en **4 étapes immersives** (incluant une expérience sur le terrain à Namur colocalisée avec le **Printemps des Sciences**), suivies d'un débriefing complet hors-jeu. |
 
 ---
 
@@ -24,7 +24,8 @@ Si vous avez tiqué en parcourant le site de NOO — ou si vous vous êtes laiss
 1. **Un discours Tech trop lisse et anthropomorphique :** attribuer des qualités humaines à une IA (*« comprend »*, *« bienveillante »*, *« proche de vous »*) vise à abaisser votre vigilance. Une IA calcule des probabilités statistiques ; elle n'a ni conscience ni intention.
 2. **Une collecte de données disproportionnée :** demander beaucoup plus d'informations que nécessaire pour un service « gratuit » viole le principe fondamental de **minimisation des données** garanti par le **RGPD**.
 3. **Des interfaces persuasives (*dark patterns*) :** boutons d'acceptation rapide, promesses de privilèges ou d'accès bêta exclusif sont des leviers classiques pour court-circuiter la lecture des conditions réelles.
-4. **L'épreuve de la lecture latérale :** quitter le site pour chercher le nom de l'entreprise, de ses fondateurs ou de ses financeurs dans un nouvel onglet (`nom + enquête / vérification / Wikipédia`) reste le réflexe n° 1 face à tout nouvel acteur numérique.
+4. **L'ingénierie sociale et le sentiment d'urgence :** un appel pressant à « cliquer », « aider » ou « débloquer » une situation en coulisses est un ressort classique de manipulation en ligne — toujours prendre 10 secondes de recul avant d'exécuter une action demandée par un inconnu.
+5. **L'épreuve de la lecture latérale :** quitter le site pour chercher le nom de l'entreprise, de ses fondateurs ou de ses financeurs dans un nouvel onglet (`nom + enquête / vérification / Wikipédia`) reste le réflexe n° 1 face à tout nouvel acteur numérique.
 
 > [!TIP] Aucun jugement si vous avez « marché » !
 > Des adultes, des professionnels et même des spécialistes du numérique cliquent chaque jour sur « Tout accepter » face à des interfaces conçues pour inspirer confiance. L'intérêt d'une menterie pédagogique est précisément d'entraîner ce réflexe **sans aucune conséquence réelle**.

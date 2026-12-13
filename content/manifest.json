@@ -20,6 +20,46 @@
       ]
     },
     {
+      "id": "nooiverse",
+      "title": "Bienvenue dans le Nooiverse",
+      "icon": "globe",
+      "items": [
+        {
+          "id": "nooiverse-bible",
+          "title": "Bienvenue dans le Nooiverse : Lore, Chronologie & CHIMERA",
+          "shortTitle": "Lore, Chronologie & CHIMERA",
+          "file": "content/nooiverse/01-bienvenue-nooiverse.md",
+          "badge": "Nooiverse",
+          "badgeType": "nooiverse",
+          "duration": "Référence",
+          "projectable": false,
+          "tags": ["nooiverse", "lore", "solo", "huis clos numerique", "bout-a-tot", "codex-0", "chimera", "dubbelboos", "argus", "mnemosyne", "namur", "printemps des sciences", "fonds delbrouck", "n00bi", "noo", "kernel"]
+        },
+        {
+          "id": "nooiverse-personnages",
+          "title": "Galerie des 8 Personnages & Dossier des 4 Leaks",
+          "shortTitle": "Personnages & 4 Leaks NOO",
+          "file": "content/nooiverse/02-personnages-et-leaks.md",
+          "badge": "Nooiverse",
+          "badgeType": "nooiverse",
+          "duration": "8 profils · 4 leaks",
+          "projectable": false,
+          "tags": ["personnages", "adrien delvaux", "dad", "claire vandenberghe", "thomas lemaire", "eleanor vance", "whitefield", "sara bellarbi", "guetteur", "damien delcourt", "sapeur", "julien pirotte", "fifre", "helene marchal", "voltigeur", "molon", "leaks", "dubbelboos", "radicalisation"]
+        },
+        {
+          "id": "nooiverse-code-opsec-folklore",
+          "title": "Code secret OPSEC, Culture numérique, Folklore & EMI",
+          "shortTitle": "Code OPSEC, Culture num. & EMI",
+          "file": "content/nooiverse/03-code-secret-culture-numerique-folklore.md",
+          "badge": "Pont",
+          "badgeType": "nooiverse",
+          "duration": "Glossaire & Pont",
+          "projectable": false,
+          "tags": ["opsec", "dlp", "ransomware", "supply chain", "proxy", "passphrase", "data poisoning", "backdoor", "data moat", "edge", "culture numerique", "cybersecurite", "code secret", "gw-chiripe", "relay-chwan", "node-chinel", "vault-bateliers", "edge-herbatte", "bout-a-tot.bin", "matelote.sync", "passe-pied.sh", "aredje.py", "menterie-seed", "dubbelboos", "folklore", "emi"]
+        }
+      ]
+    },
+    {
       "id": "mj",
       "title": "Manuel Maître du Jeu (ARG)",
       "icon": "shield",
@@ -34,17 +74,6 @@
           "duration": "Lecture 15 min",
           "projectable": false,
           "tags": ["arg", "tinag", "rabbit hole", "puppet mastering", "posture", "bibliographie"]
-        },
-        {
-          "id": "mj-bible-lore",
-          "title": "Bible du Lore : NOO, n00bi & Le Kernel",
-          "shortTitle": "Bible du Lore & Factions",
-          "file": "content/mj/02-bible-lore-factions.md",
-          "badge": "Lore",
-          "badgeType": "mj",
-          "duration": "Référence",
-          "projectable": false,
-          "tags": ["lore", "noo", "adrien delvaux", "dad", "whitefield", "kernel", "sara bellarbi", "codex", "argus", "mnemosyne", "chimera", "janus", "n00bi"]
         },
         {
           "id": "mj-etape-1",

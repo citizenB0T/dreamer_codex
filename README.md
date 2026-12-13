@@ -6,7 +6,7 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 
 - **Zéro compilation / Édition Markdown directe** : tous les contenus résident en fichiers `.md` dans `content/` et sont lus directement par le navigateur. Modifier un `.md` sur GitHub met à jour le site instantanément.
 - **Protection anti-spoiler (TINAG)** : `robots.txt` + balises `noindex`, écran d'accès enseignant configurable (`config.js`, code par défaut `DREAMER-MJ`), bouton de verrouillage rapide (`Alt+L`) et **Mode Projection Classe** sécurisé (avec garde-fou si vous tentez de projeter une page MJ).
-- **Recherche plein texte instantanée** (`Ctrl+K` ou `/`) avec filtres par section (Maître du Jeu / EMI / Fiches Élèves).
+- **Recherche plein texte instantanée** (`Ctrl+K` ou `/`) avec filtres par section (Nooiverse / Maître du Jeu / EMI / Folklore / Fiches Élèves).
 - **Checklists interactives** sauvegardées localement (`localStorage`) pour suivre la préparation de chaque étape.
 - **Impression / Export PDF optimisé** (`@media print`) sur toutes les fiches et supports élèves.
 - **Encadrés Markdown enrichis** (`[!MJ]`, `[!INGAME]`, `[!HORSJEU]`, `[!EMI]`, `[!SCRIPT]` avec bouton *Copier*, `[!NOO]`, `[!KERNEL]`).
@@ -15,8 +15,8 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 ## Points d'entrée du site
 
 - **`/` ([index.html](index.html) & [404.html](404.html))** : fausse page d'erreur 404 dans la charte visuelle de `www.noo.be`, renvoyant vers `https://www.noo.be`, indiquant le contact `snail.info@unamur.be` et offrant aux membres du CSEM / éducateurs DREAMER un lien vers `/restricted/`.
-- **`/restricted/` ([restricted/index.html](restricted/index.html))** : portail complet **CODEX** (écran d'entrée à deux cartes : Espace Éducateur/MJ protégé par code + accès libre sans code aux 10 Fiches Élèves EMI, Manuel MJ, Modules EMI et Encyclopédie du folklore).
-- **`/menterie/` ([menterie/index.html](menterie/index.html) & [content/solo/menterie.md](content/solo/menterie.md))** : page autonome de révélation de l'**Expérience SOLO** (clin d'œil aux 40 Molons de Namur).
+- **`/restricted/` ([restricted/index.html](restricted/index.html))** : portail complet **CODEX** (écran d'entrée à deux cartes : Espace Éducateur/MJ protégé par code + accès libre sans code aux 10 Fiches Élèves EMI ; section centrale **Bienvenue dans le Nooiverse**, Manuel MJ, Modules EMI et Encyclopédie du folklore).
+- **`/menterie/` ([menterie/index.html](menterie/index.html) & [content/solo/menterie.md](content/solo/menterie.md))** : page autonome de révélation de l'**Expérience SOLO** (*dispositif de huis clos numérique*, préquelle v6.0 — clin d'œil aux 40 Molons de Namur).
 
 ## Structure du projet
 
@@ -42,8 +42,9 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 │   ├── manifest.json           # Sommaire centralisé des fiches .md
 │   ├── 00-accueil.md
 │   ├── guide-edition.md
-│   ├── solo/menterie.md        # Contenu éditable de /menterie/
-│   ├── mj/                     # Manuel du Maître du Jeu (ARG, Lore, Étapes 1 à 4, Crise/Éthique)
+│   ├── solo/menterie.md        # Contenu éditable de /menterie/ (Expérience SOLO / huis clos numérique)
+│   ├── nooiverse/              # Section centrale « Bienvenue dans le Nooiverse » (Lore v6.0, 8 personnages, 4 Leaks, Code OPSEC / Culture num. / Folklore / EMI)
+│   ├── mj/                     # Manuel du Maître du Jeu (ARG/TINAG, Étapes 1 à 4, Crise/Éthique)
 │   ├── emi/                    # Étape 5 (Débriefing) + 4 modules de 50 min + Matrice & Biblio
 │   ├── folklore/               # Encyclopédie du folklore namurois & wallon (21 sources)
 │   └── fiches/                 # 12 fiches projetables élèves (10 sans spoiler + 2 post-jeu)

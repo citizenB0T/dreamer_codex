@@ -1,11 +1,11 @@
 # Les 40 Molons, la Société Royale Moncrabeau, les Chwans & l'esprit satirique namurois
 
-Cette première notice de l'**Encyclopédie du folklore régional mobilisé** documente les figures satiriques, mystificatrices et linguistiques de Namur placées au cœur de la révision **v5.7** du Projet DREAMER — en particulier les **40 Molons de Moncrabeau** et **les chwans**.
+Cette première notice de l'**Encyclopédie du folklore régional mobilisé** documente les figures satiriques, mystificatrices et linguistiques de Namur placées au cœur du **Nooiverse (v6.0)** — en particulier les **40 Molons de Moncrabeau** et **les chwans**.
 
 > [!IMPORTANT] Pourquoi ce folklore est-il central dans le scénario ?
-> Dans DREAMER, la mémoire orale et l'esprit moqueur namurois deviennent un **double champ de bataille** :
-> - **NOO (programme CHIMERA)** convoite ces traditions vivantes, dialectales et souvent absentes des corpus Web standards (jusqu'à racheter et numériser de manière destructive des ouvrages rares).
-> - **Le Kernel (Opération Janus)** détourne l'esprit facétieux et mystificateur des **Molons** et des **chwans** pour diffuser des énigmes culturelles cryptées à travers `n00bi` et débloquer des documents internes sur NOO.
+> Dans DREAMER, la mémoire orale et l'esprit moqueur namurois deviennent à la fois un **trésor convoité** et un **code secret opérationnel** :
+> - **NOO (programme CHIMERA)** convoite ces traditions vivantes, dialectales et souvent absentes des corpus Web standards (allant jusqu'à la numérisation destructive du *Fonds Delbrouck*) — et accélère d'autant plus sa collecte que `n00bi` ne comprend pas le wallon qui a servi à chiffrer CODEX-0.
+> - **Le Kernel (Opération *Dubbelboos*)** emploie ce vocabulaire vernaculaire comme **jargon OPSEC** pour échapper aux filtres automatisés de Whitefield (serveurs `gw-chiripe`, `relay-chwan`, paquet `menterie-seed`, opérateurs `Molon-01/02`) avant que son aile radicale ne le détourne sur le terrain pour guider les élèves vers des *Leaks* internes *(voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))*.
 
 ---
 
@@ -31,14 +31,19 @@ Chaque année, la Société Royale Moncrabeau organise le célèbre **concours a
 
 - **Source officielle :** [La Société Royale Moncrabeau (Les 40 Molons)](https://www.royalemoncrabeau.be)
 
+> [!KERNEL] Dans le code secret OPSEC du Nooiverse
+> - **`gw-chiripe`** : passerelle d'ingestion anonymisée du Kernel (clin d'œil à la *chiripe* qui « récolte » sans bruit) ; *« passer la chiripe »* signifie exfiltrer un document interne de NOO.
+> - **`menterie-seed`** : le paquet de *data poisoning* (fausses données) préparé pour l'Option B (*Poison Pill*), nommé d'après le concours de menteries de Moncrabeau.
+> - **`Molon-01` / `Molon-02`** : opérateurs clandestins chargés des opérations d'humour subversif et d'affichage terrain. *(Voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore)).*
+
 ---
 
 ## 2. Les Chwans et l'imaginaire dialectal namurois
 
 Dans le patrimoine oral, les récits satiriques et les expressions populaires mobilisés autour de Namur, la figure des **chwans** renvoie à l'univers des récits nocturnes, des surnoms facétieux et du bestiaire/folklore vernaculaire wallon — ce vocabulaire **endogène** immédiatement reconnaissable pour les initiés locaux, mais opaque pour un algorithme générique entraîné uniquement sur du français standard !
 
-> [!MJ] Usage dans les énigmes de terrain (Étape 4)
-> En s'appuyant sur des figures comme les **Molons** et les **chwans**, les énigmes du Kernel obligent les élèves à mobiliser une **culture locale vivante** (demander à un passant, lire une plaque, interroger la mémoire familiale ou une ressource régionale fiable) — illustrant en acte la différence entre un savoir ancré dans un territoire et une donnée abstraite aspirée par un modèle d'IA.
+> [!MJ] Usage OPSEC et terrain (Étape 4)
+> Dans le réseau du Kernel, **`relay-chwan`** désigne le serveur relais nocturne utilisé pour synchroniser les balises mobiles à l'abri des filtres de surveillance. En s'appuyant sur des figures comme les **Molons** et les **chwans**, l'enquête oblige les élèves à mobiliser une **culture locale vivante** (demander à un passant, lire une plaque, interroger la mémoire familiale ou une ressource régionale fiable) — illustrant en acte l'angle mort linguistique des grands modèles d'IA.
 
 ---
 

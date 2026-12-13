@@ -6,7 +6,7 @@ Ce site a été conçu pour être **100 % statique et sans étape de compilation
 
 ## 1. Modifier une fiche existante
 
-1. Ouvrez le fichier `.md` correspondant dans `content/` (le chemin exact est indiqué en bas de chaque fiche, ex. `content/mj/04-etape-2-beta-test-classe.md`). Notez que la page autonome de révélation de l'Expérience SOLO ([`/menterie/`](../menterie/)) lit directement son contenu dans `content/solo/menterie.md`, éditable exactement de la même manière !
+1. Ouvrez le fichier `.md` correspondant dans `content/` (le chemin exact est indiqué en bas de chaque fiche, ex. `content/nooiverse/01-bienvenue-nooiverse.md` ou `content/mj/04-etape-2-beta-test-classe.md`). Notez que la page autonome de révélation de l'Expérience SOLO — le dispositif de *huis clos numérique* — ([`/menterie/`](../menterie/)) lit directement son contenu dans `content/solo/menterie.md`, éditable exactement de la même manière !
 2. Modifiez le texte en Markdown classique (titres `#`, gras `**texte**`, listes `-`, tableaux `| ... |`).
 3. Enregistrez (ou cliquez sur **Commit changes** directement dans l'interface web de GitHub).
 
@@ -22,7 +22,7 @@ Ce site a été conçu pour être **100 % statique et sans étape de compilation
 
 ## 2. Ajouter une nouvelle fiche `.md`
 
-1. Créez votre nouveau fichier dans le sous-dossier approprié (`content/mj/`, `content/emi/` ou `content/fiches/`), par exemple `content/emi/07-mon-atelier.md`.
+1. Créez votre nouveau fichier dans le sous-dossier approprié (`content/nooiverse/`, `content/mj/`, `content/emi/`, `content/folklore/` ou `content/fiches/`), par exemple `content/emi/07-mon-atelier.md`.
 2. Ouvrez `content/manifest.json` et ajoutez un bloc dans la section souhaitée :
 
 ```json
@@ -41,7 +41,7 @@ Ce site a été conçu pour être **100 % statique et sans étape de compilation
 
 - Passez `"projectable": true` si (et **seulement si**) la fiche ne contient aucun spoiler MJ et peut être projetée directement aux élèves.
 - Ajoutez `"publicStudent": true` si vous souhaitez que cette fiche élève apparaisse également en **accès libre sans code dès l'écran d'accueil** (utile par exemple pour rendre la fiche de débriefing « Drapeaux rouges » accessible aux élèves une fois le jeu terminé).
-- Valeurs possibles pour `badgeType` : `editorial`, `mj`, `ingame`, `horsjeu`, `emi`, `student`.
+- Valeurs possibles pour `badgeType` : `editorial`, `nooiverse`, `mj`, `ingame`, `horsjeu`, `emi`, `folklore`, `student`.
 - La nouvelle page est automatiquement ajoutée au menu latéral, à la navigation Précédent/Suivant et à la recherche plein texte !
 
 ---

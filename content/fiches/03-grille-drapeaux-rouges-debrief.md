@@ -10,10 +10,10 @@ En petits groupes ou en classe entière, retracez les 4 étapes vécues et ident
 
 | Étape de l'expérience | Ce que nous avons vu / vécu | Les « drapeaux rouges » repérés (ou manqués) | Quel réflexe citoyen adopter dans la vie réelle ? |
 | :--- | :--- | :--- | :--- |
-| **1. Les flyers & affiches en classe** | Messages anonymes alarmistes sur NOO et « DAD ». | *(Ex. pas de signature, ton paniquant, aucune source vérifiable...)* | |
-| **2. Le bêta-test de `n00bi` en classe** | Formulaire intrusif, collecte de récits locaux rares (CHIMERA), promesse d'un concours. | *(Ex. questions sans rapport avec les devoirs, clic rapide sur « Accepter », appétit pour des récits absents du Web...)* | |
+| **1. Les flyers & affiches en classe** | Messages anonymes alarmistes sur NOO et « DAD » (*Opération Dubbelboos*). | *(Ex. pas de signature, ton paniquant, aucune source vérifiable...)* | |
+| **2. Le bêta-test de `n00bi` en classe** | Formulaire intrusif, collecte de récits locaux rares (CHIMERA / *Fonds Delbrouck*), promesse d'un concours. | *(Ex. questions sans rapport avec les devoirs, clic rapide sur « Accepter », appétit pour des récits absents du Web...)* | |
 | **3. L'annonce de la sélection (Namur)** | Victoire au concours et validation de la sortie scolaire. | *(Ex. sentiment d'être privilégié, confiance aveugle dans le cadre...)* | |
-| **4. La sortie terrain à Namur** | Collecte de patrimoine local (NOO) vs énigmes des **Molons** et des **chwans** libérant des documents internes (Kernel), pression pour choisir. | *(Ex. urgence artificielle, gamification jouant sur la fierté culturelle, 2 camps opaques...)* | |
+| **4. La sortie terrain à Namur** | Collecte de patrimoine local (NOO) vs **code secret folklorique** des Molons, chwans et Chinels libérant 4 *Leaks* internes (Kernel), paquet `menterie-seed`, pression pour choisir. | *(Ex. urgence artificielle, gamification jouant sur la fierté culturelle, glissement vers la radicalisation, 2 camps opaques...)* | |
 
 ---
 

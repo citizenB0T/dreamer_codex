@@ -1,12 +1,13 @@
 Bienvenue sur le **CODEX** (*COntenu Descriptif et Éducatif lié à l'eXpérience*), le portail de support pédagogique du projet **DREAMER** (*Digital Readiness Enablers in ARGs as Media Education Reinforcement*) : un dispositif ludopédagogique en **réalité alternée (ARG — *Alternate Reality Game*)** mobilisable en **enseignement secondaire supérieur** (FWB, 4e–6e, périodes de 50 min), mais également en **maison de jeunesse**, en **atelier** ou dans tout cadre disposant d'un temps long et d'un éducateur pouvant endosser le rôle de **Maître du Jeu**.
 
-> [!IMPORTANT] Deux modalités complémentaires : Expérience SOLO vs Expérience DIRIGÉE
-> - **Expérience SOLO (autonome, en ligne en continu) :** destinée au grand public, elle s'articule autour du faux site vitrine de la firme **NOO** (promettant une IA locale tout en menant une tentative de collecte de données cavalière) afin d'amener l'internaute à douter et vérifier. Elle dispose d'une page dédiée de révélation sans code : **[La Menterie (`/menterie/`)](../menterie/)** *(clin d'œil au concours de menteries des 40 Molons de Namur)*.
-> - **Expérience DIRIGÉE (encadrée — objet principal de ce CODEX) :** ajoute à l'expérience SOLO un accompagnement par un éducateur-MJ afin de pousser la réflexion plus loin **tout en restant prudent face à la désinformation** (ne jamais risquer de devenir soi-même un vecteur de propagande sans médiation). Elle se déploie en **4 étapes immersives** — dont une séance de terrain à Namur **colocalisée avec le Printemps des Sciences (mars 2027)** — suivies d'un débriefing complet hors-jeu.
+> [!IMPORTANT] Deux modalités articulées : Expérience SOLO (préquelle) & Expérience DIRIGÉE
+> - **Expérience SOLO (autonome, dispositif de *huis clos numérique* — préquelle, déc. 2026) :** accessible en continu sur le Web via le site vitrine de **NOO** (`www.noo.be`), elle amène tout public à questionner une promesse d'IA locale et sa collecte cavalière de données — et raconte en réalité le moment où **Le Kernel manipule le joueur solo pour déclencher `bout-a-tot.bin`**, le ransomware qui chiffre le dataset **CODEX-0**. Elle dispose d'une page dédiée de révélation sans code : **[La Menterie (`/menterie/`)](../menterie/)**.
+> - **Expérience DIRIGÉE (encadrée — objet principal de ce CODEX) :** prend la suite directe de cette préquelle avec l'accompagnement d'un éducateur-MJ afin de pousser la réflexion plus loin **tout en restant prudent face à la désinformation**. Elle se déploie en **4 étapes immersives** — dont la séance de terrain à Namur **colocalisée avec le Printemps des Sciences (mars 2027)** — suivies d'un débriefing complet hors-jeu.
 
-> [!NOTE] Double vocation du CODEX
-> 1. **Manuel du Maître du Jeu (MJ)** : vous accompagner pas à pas pour animer l'expérience DIRIGÉE (posture *TINAG*, lore de NOO et du Kernel, conduites de séances, gestion des doutes et des imprévus).
-> 2. **Kit d'Éducation aux Médias et à la Citoyenneté numérique (EMI)** : transformer le vécu du groupe en un puissant catalyseur pédagogique lors du débriefing hors-jeu et des séquences qui suivent.
+> [!NOTE] Triple vocation du CODEX
+> 1. **[Bienvenue dans le Nooiverse](#/nooiverse-bible)** *(pilier central)* : maîtriser le lore complet v6.0 (chronologie SOLO → CHIMERA → Namur, 8 personnages, 4 *Leaks*) et faire le pont entre **récit, culture numérique (OPSEC, DLP, ransomware, *data poisoning*), folklore régional et EMI**.
+> 2. **Manuel du Maître du Jeu (MJ)** : vous accompagner pas à pas pour animer l'expérience DIRIGÉE (posture *TINAG*, conduites de séances, gestion des doutes et des imprévus).
+> 3. **Kit d'Éducation aux Médias et à la Citoyenneté numérique (EMI)** : transformer le vécu du groupe en un catalyseur pédagogique durable lors du débriefing hors-jeu et des 4 modules qui suivent.
 
 ---
 
@@ -14,15 +15,20 @@ Bienvenue sur le **CODEX** (*COntenu Descriptif et Éducatif lié à l'eXpérien
 
 Vos élèves pensent participer au bêta-test scolaire de **n00bi**, un assistant pédagogique d'intelligence artificielle développé par la firme européenne **NOO**. Mais très vite, des rumeurs, des affiches anonymes et des anomalies viennent fissurer la promesse marketing.
 
-En coulisses, deux acteurs aux méthodes tout aussi contestables se livrent une guerre d'influence autour du patrimoine culturel et des données locales :
+En coulisses, deux acteurs aux méthodes tout aussi contestables se livrent une guerre asymétrique autour du patrimoine culturel et des données locales :
 
-- **NOO** (dirigée par Adrien Delvaux, dit « DAD », et financée par le géant financier Whitefield Incorporated) utilise gratuitement les élèves pour capter des données locales **non indexées sur le Web** (mémoire orale, dialectes, traditions régionales) et procède même à la **numérisation destructive** d'ouvrages et d'archives wallonnes rares pour son programme **CHIMERA** et le **CODEX**.
-- **Le Kernel** (collectif hacktiviste fondé par Sara Bellarbi, ex-ingénieure licenciée de NOO) a chiffré le CODEX par ransomware et exploite une porte dérobée dans `n00bi` pour détourner les élèves via des **énigmes ancrées dans le folklore namurois** (les **40 Molons de Moncrabeau**, les **chwans**, les traditions wallonnes) mêlées à des rumeurs complotistes et des deepfakes.
+- **NOO** (fondée par Adrien Delvaux, dit « DAD », et financée par le fonds américain Whitefield Incorporated) parle le langage de la mythologie gréco-romaine légitime (`ARGUS`, `MNEMOSYNE`, `CHIMERA`). Après le chiffrement de son dataset **CODEX-0** dans l'Expérience SOLO, ses filtres IA ne comprennent pas le jargon wallon du Kernel : NOO accélère donc en urgence **CHIMERA** (numérisation destructive du *Fonds Delbrouck* et d'archives rares + bêta-test mobile à Namur) pour reconstituer ses corpus et casser la clé du ransomware.
+- **Le Kernel** (collectif hacktiviste structuré autour de **`Guetteur`** / Sara Bellarbi, **`Sapeur`** / Damien Delcourt et **`Fifre`** / Julien Pirotte) utilise le **folklore namurois et le wallon technique comme véritable code secret OPSEC** (serveurs `gw-chiripe`, `relay-chwan`, `node-chinel`, outils `bout-a-tot.bin`, `aredje.py`, `menterie-seed`). Né d'une volonté noble et d'une culture *troll* facétieuse (**Opération *Dubbelboos***), le collectif glisse progressivement vers la radicalisation et tente de manipuler les élèves à Namur pour injecter un dataset empoisonné.
 
-**L'objectif pédagogique final** n'est pas de piéger les élèves, mais de leur faire **éprouver de l'intérieur** les mécanismes de persuasion des géants de la Tech, la captation privée du patrimoine et des données, la désinformation et l'instrumentalisation culturelle — afin de les outiller durablement à l'esprit critique.
+**L'objectif pédagogique final** n'est pas de piéger les élèves, mais de leur faire **éprouver de l'intérieur** les mécanismes de persuasion des géants de la Tech, la captation privée du patrimoine et des données, les angles morts linguistiques des IA, la désinformation et la dérive radicale d'une cause juste — afin de les outiller durablement à l'esprit critique.
 
-> [!TIP] Nouveau : Encyclopédie du folklore régional mobilisé
-> Pour préparer vos séances et ancrer l'enquête dans le patrimoine local, explorez la section dédiée : [Les 40 Molons, Moncrabeau & l'esprit satirique](#/folklore-molons), [Traditions vivantes de Namur](#/folklore-namur) et [Archives wallonnes & répertoire des sources](#/folklore-sources).
+> [!TIP] Nouveau pilier central : Bienvenue dans le Nooiverse (v6.0)
+> Explorez le cœur narratif et conceptuel du site en trois fiches :
+> 1. [Bienvenue dans le Nooiverse : Lore, Chronologie & CHIMERA](#/nooiverse-bible)
+> 2. [Galerie des 8 Personnages & Dossier des 4 Leaks](#/nooiverse-personnages)
+> 3. [Code secret OPSEC, Culture numérique, Folklore & EMI](#/nooiverse-code-opsec-folklore)
+>
+> Et pour approfondir les traditions réelles mobilisées, consultez l'[Encyclopédie du folklore régional](#/folklore-molons).
 
 ---
 
@@ -61,8 +67,8 @@ Toutes ces fiches sont conçues pour être projetées au tableau (bouton **Proje
 
 ## Par où commencer avant de lancer le projet ?
 
+- [ ] Découvrir le cœur du récit et ses passerelles pédagogiques dans **[Bienvenue dans le Nooiverse](#/nooiverse-bible)**, la [Galerie des 8 Personnages & 4 Leaks](#/nooiverse-personnages) et le [Pont Culture numérique / OPSEC / Folklore / EMI](#/nooiverse-code-opsec-folklore).
 - [ ] Lire les fondamentaux de l'animation ARG dans [Comprendre l'ARG & la posture TINAG](#/mj-comprendre-arg).
-- [ ] Parcourir la [Bible du Lore : NOO, n00bi & Le Kernel](#/mj-bible-lore) pour répondre naturellement aux questions des élèves sans vous contredire.
 - [ ] Prévenir confidentiellement votre direction et consulter le cadre éthique/RGPD dans [Doutes, Crises & Éthique](#/mj-crise-ethique).
 - [ ] Repérer vos outils pratiques : le bouton **Verrouiller** (`Alt+L`) en haut à droite si un élève passe derrière votre écran, et le bouton **Projeter** qui sécurise l'affichage des [Fiches Projetables Élèves](#/fiche-tech-ia).
 

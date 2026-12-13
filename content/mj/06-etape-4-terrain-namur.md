@@ -4,7 +4,7 @@
 > - **Statut :** In-Game (TINAG actif jusqu'à la fin de l'activité sur le terrain).
 > - **Date & Lieu :** **Mars 2027** (colocalisée avec le **Printemps des Sciences**), dans les rues de Namur (avec point de convergence final / Citadelle selon votre itinéraire).
 > - **Format :** Demi-journée de sortie pédagogique par petits groupes (3 à 5 élèves).
-> - **Objectif narratif :** Les élèves testent `n00bi` en version mobile dans les rues de Namur pour collecter des savoirs locaux rares, mais le collectif hacktiviste **Le Kernel** intervient via la porte dérobée pour tenter de les détourner du test officiel (énigmes ancrées dans le folklore namurois — Molons, chwans — qui libèrent des documents internes compromettants sur NOO), jusqu'au **Dilemme du Conseil Numérique**.
+> - **Objectif narratif :** Les élèves testent `n00bi` en version mobile dans les rues de Namur pour collecter des savoirs locaux rares (et permettre à NOO de casser la clé wallonne de `bout-a-tot.bin`), mais le collectif hacktiviste **Le Kernel** intervient via sa porte dérobée (`matelote.sync`, `aredje.py`) pour les détourner du test officiel et leur livrer des *Leaks* internes sur NOO, jusqu'au **Dilemme du Conseil Numérique**.
 
 ---
 
@@ -24,14 +24,14 @@
 Pendant le parcours dans Namur, les élèves vivent en temps réel la **bataille du bêta-test** :
 
 ### Phase A — Le test mobile officiel (NOO & CHIMERA)
-Les élèves utilisent `n00bi` sur mobile/tablette pour accomplir des missions urbaines ciblant des **savoirs locaux hautement spécifiques et non indexés sur le Web** : mémoire orale, toponymie vernaculaire, expressions wallonnes, traditions namuroises. En coulisses, NOO alimente **CHIMERA** et cherche à utiliser la convergence des terminaux pour restaurer l'accès au **CODEX** chiffré par le ransomware du Kernel.
+Les élèves utilisent `n00bi` sur mobile/tablette pour accomplir des missions urbaines ciblant des **savoirs locaux hautement spécifiques et non indexés sur le Web** : mémoire orale, toponymie vernaculaire, expressions wallonnes, traditions namuroises. En coulisses, NOO alimente **CHIMERA** en urgence : depuis le ransomware `bout-a-tot.bin` déclenché dans l'Expérience SOLO, ses modèles échouent à décoder le jargon wallon du Kernel et doivent reconstituer le dictionnaire lexical de la clé de déchiffrement de **CODEX-0** *(voir [Bienvenue dans le Nooiverse](#/nooiverse-bible))*.
 
-### Phase B — L'interférence et le détournement par le folklore (Le Kernel)
-Progressivement, le parcours est perturbé par **l'Opération Janus** du Kernel :
-- Apparition de **messages parasites** et d'**énigmes culturelles cryptées** sur l'interface de `n00bi` (grâce à la porte dérobée *supply chain*).
-- Détournement de figures emblématiques du **folklore namurois et wallon** — en particulier l'esprit mystificateur et satirique des **40 Molons de la Société Royale Moncrabeau** (*hurluberluche*, concours de menteries) et **les chwans** (consultez l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons) pour maîtriser chaque référence !).
-- Chaque énigme folklorique résolue sur le terrain débloque des **documents internes compromettants** révélant les dérives de NOO (collecte de données sensibles MNEMOSYNE, **numérisation destructive** d'ouvrages wallons rares), renforcés par des rumeurs virales et des deepfakes d'Adrien Delvaux.
-- **Le piège caché :** en résolvant les énigmes et en pensant démasquer NOO grâce à leur patrimoine local, les élèves sont incités par gamification à valider des clés locales permettant au Kernel d'injecter un **dataset altéré**.
+### Phase B — L'interférence et l'Opération *Dubbelboos* (Le Kernel)
+Progressivement, le parcours est perturbé par **l'Opération *Dubbelboos*** du Kernel *(jeu de mots bilingue entre « Double-Bosse » du Chinel — double visage — et le néerlandais « doublement fâché » ; voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))* :
+- Apparition de **messages parasites** et de **balises locales** (`edge-herbatte`, `matelote.sync`, `aredje.py`) sur l'interface de `n00bi` grâce à la porte dérobée *supply chain* (`passe-pied.sh`).
+- Mobilisation du **code secret OPSEC folklorique** conçu par `Fifre` (Julien Pirotte) — invisible aux filtres DLP de Whitefield et à `n00bi` — puis détourné par l'aile radicale (`Sapeur` / Damien Delcourt) en pistes d'enquête ancrées dans le patrimoine namurois (consultez l'[Encyclopédie du folklore régional](#/folklore-molons) et le [Glossaire OPSEC](#/nooiverse-code-opsec-folklore) !).
+- Chaque piste résolue sur le terrain débloque les **[4 Leaks internes compromettants](#/nooiverse-personnages#2-dossier-des-4-leaks-internes-de-noo-artefacts-jouables)** révélant les dérives de NOO (notes Whitefield, *Fonds Delbrouck* destructivement numérisé, échec de `n00bi` face au wallon), mais `Sapeur` y mêle aussi des rumeurs virales et des deepfakes d'Adrien Delvaux.
+- **Le piège caché :** en validant les balises et en pensant simplement démasquer NOO, les élèves sont incités par gamification à injecter le paquet **`menterie-seed`** (dataset empoisonné) au sein de `n00bi`.
 
 ### Phase C — Convergence & Dilemme du Conseil Numérique
 Lorsque tous les groupes se rejoignent au point final, les deux camps exercent une pression contradictoire pour obtenir la validation des terminaux. La classe (ou chaque groupe) doit trancher face au **Dilemme du Conseil Numérique** :

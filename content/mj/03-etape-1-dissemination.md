@@ -18,7 +18,7 @@
 
 ## 2. Ce que contiennent les supports disséminés
 
-Les flyers et affiches reproduisent la **guerre d'information du Kernel** : des messages alarmistes, anonymes, mêlant un fond plausible (l'arrivée imminente de NOO dans les écoles) et des affirmations exagérées ou conspirationnistes :
+Les flyers et affiches matérialisent le premier volet de l'**Opération *Dubbelboos*** pilotée par la cellule radicalisée du Kernel (**`Sapeur`** / Damien Delcourt et son relais terrain **`Voltigeur`**) : des messages alarmistes, anonymes, mêlant un fond plausible (l'arrivée imminente de NOO dans les écoles, les archives CHIMERA) et des affirmations exagérées ou conspirationnistes *(voir [Bienvenue dans le Nooiverse](#/nooiverse-bible) et [Personnages & 4 Leaks](#/nooiverse-personnages))* :
 
 - Mise en garde contre **NOO** et son fondateur « DAD » (Adrien Delvaux), accusé de vouloir « cartographier l'esprit des jeunes ».
 - Références cryptiques à **Whitefield**, à une « moissonneuse d'âmes » ou au programme **CHIMERA**.

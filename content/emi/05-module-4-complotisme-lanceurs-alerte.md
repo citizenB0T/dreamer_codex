@@ -10,22 +10,22 @@
 
 ## 1. Pont entre le jeu DREAMER et les enjeux réels
 
-Ce module s'attaque au cœur de l'**Opération Janus** menée par Le Kernel (Étapes 1 et 4) et à la figure ambiguë de **Sara Bellarbi** :
+Ce module s'attaque au cœur de l'**Opération *Dubbelboos*** menée par Le Kernel (Étapes 1 et 4), à la trajectoire de dérive qui fait glisser un collectif d'une **intention noble et facétieuse** vers la **radicalisation**, et aux figures contrastées de **`Guetteur`** (Sara Bellarbi), **`Sapeur`** (Damien Delcourt) et **`Fifre`** (Julien Pirotte) *(voir [Personnages & 4 Leaks](#/nooiverse-personnages))* :
 
 > [!EMI] 1. Anatomie des théories du complot & mouvances hybrides (type QAnon)
 > - **Dans DREAMER :** Le Kernel s'appuie sur un **noyau de faits vrais** (thèse de DAD à Pékin, fonds Whitefield, rachats de spin-offs) pour fabriquer des rumeurs virales (« gourou télépathique », « moissonneuse d'âmes », « capture des rêves ») et gamifier l'enquête des jeunes.
 > - **Enjeux réels :** Comment les récits complotistes instrumentalisent-ils le doute légitime et la gamification (*« faites vos propres recherches »*, phénomène QAnon) ? Quels biais cognitifs (biais de confirmation, illusion de corrélation, effet de dévoilement) exploitent-ils ?
 
-> [!EMI] 2. Vrai lanceur d'alerte (*whistleblower*) vs collectif clandestin
-> - **Dans DREAMER :** Au départ, Sara Bellarbi dénonce des dérives réelles chez NOO et se fait licencier — comme de vrais lanceurs d'alerte de la Tech (ex. **Frances Haugen**, **Timnit Gebru**). Mais au lieu d'utiliser les canaux légaux ou le journalisme d'enquête, elle bascule dans l'anonymat, le ransomware et la désinformation.
-> - **Enjeux réels :** Qu'est-ce qui distingue **juridiquement et méthodologiquement** un véritable lanceur d'alerte (protégé par la **Directive UE 2019/1937** et les lois belges 2022–2023) d'un compte anonyme qui diffuse des rumeurs en ligne ?
+> [!EMI] 2. Vrai lanceur d'alerte (*whistleblower*) vs radicalisation clandestine
+> - **Dans DREAMER :** Au départ, **`Guetteur`** (Sara Bellarbi) dénonce des dérives réelles chez NOO (*Fonds Delbrouck*, collecte MNEMOSYNE) — comme de vrais lanceurs d'alerte de la Tech (ex. **Frances Haugen**, **Timnit Gebru**). Le nom même d'**Opération *Dubbelboos*** (jeu de mots potache entre « Double-Bosse » et « doublement fâché ») prouve que Le Kernel démarre avec une **volonté noble et une posture *troll***. Mais faute de garde-fous, l'aile radicale (**`Sapeur`** / Damien Delcourt) prend le dessus et fait basculer le collectif dans le ransomware (`bout-a-tot.bin`), la manipulation du joueur solo, les deepfakes et la désinformation.
+> - **Enjeux réels :** Qu'est-ce qui distingue **juridiquement et méthodologiquement** un véritable lanceur d'alerte (protégé par la **Directive UE 2019/1937** et les lois belges 2022–2023) d'un collectif clandestin qui se radicalise ? Comment une cause légitime peut-elle dériver lorsqu'elle abandonne la transparence et le droit ?
 
 > [!EMI] 3. Fatigue informationnelle & cynisme numérique
 > - **Dans DREAMER :** Pris entre les mensonges marketing de NOO et les manipulations du Kernel, certains élèves concluent : *« De toute façon tout est faux, on ne peut plus croire personne ! »*
 > - **Enjeux réels :** Comment éviter que l'esprit critique ne glisse vers la **fatigue informationnelle**, le relativisme généralisé ou le cynisme désabusé envers tous les médias et les institutions ?
 
-> [!EMI] 4. Instrumentalisation du folklore, mémoire collective & guerre informationnelle
-> - **Dans DREAMER :** À Namur, Le Kernel détourne les figures folkloriques namuroises — en particulier **les 40 Molons de la Société Royale Moncrabeau** (menteries, *hurluberluche*) et **les chwans** — pour concevoir des énigmes ludiques qui éveillent l'empathie culturelle des jeunes et les amènent à libérer des documents compromettants et valider une porte dérobée à leur insu (voir l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons)).
+> [!EMI] 4. Code OPSEC, instrumentalisation du folklore & guerre informationnelle
+> - **Dans DREAMER :** À l'origine, `Fifre` (Julien Pirotte) emploie le wallon technique et les références namuroises (Molons, chwans, Échasseurs, Chinels, Marches) comme **code secret OPSEC** pour déjouer les filtres DLP de Whitefield et les angles morts de `n00bi`. Mais sur le terrain à Namur, `Sapeur` transforme ce code en levier de gamification pour éveiller l'empathie culturelle des jeunes, leur faire libérer les 4 *Leaks* internes et injecter le paquet **`menterie-seed`** à leur insu (voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore) et l'[Encyclopédie du folklore régional](#/folklore-molons)).
 > - **Enjeux réels :** Comment les mythes, récits locaux et traditions populaires peuvent-ils être réappropriés à des fins de guerre d'information et d'influence ? Comment préserver l'intégrité du patrimoine culturel face aux stratégies de gamification et d'influence numérique ?
 
 ---

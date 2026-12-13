@@ -24,9 +24,9 @@ Ce module démonte les **mécanismes algorithmiques et techniques** à l'œuvre 
 > - **Dans DREAMER :** Double dérive — NOO rachète, numérise de façon **destructive** et aspire le folklore wallon et des œuvres rares via **CHIMERA** sans consentement d'auteur, tandis que Le Kernel diffuse de **faux enregistrements audio et deepfakes vidéo** d'Adrien Delvaux pour déstabiliser l'opinion.
 > - **Enjeux réels :** Comment protéger les auteurs et le patrimoine culturel face au moissonnage massif (*scraping*) et à la privatisation d'œuvres indisponibles pour l'entraînement des IA ? Quels défis juridiques et démocratiques posent les deepfakes (droit à l'image, diffamation, obligation de marquage dans l'AI Act) ?
 
-> [!EMI] 4. Injection de portes dérobées (*Backdoors*) et empoisonnement de données (*Data Poisoning*)
-> - **Dans DREAMER :** L'**Option B (*Poison Pill*)** du Kernel consiste à réinjecter un dataset altéré contenant une porte dérobée pour que NOO devienne incapable de distinguer faits, croyances et fictions.
-> - **Enjeux réels :** Qu'est-ce qu'une attaque par *data poisoning* ou *backdoor* dans un modèle d'apprentissage automatique ? Pourquoi la fiabilité d'une IA dépend-elle directement de la qualité et de la sécurité de sa **chaîne d'approvisionnement en données** (*data supply chain*) ?
+> [!EMI] 4. Injection de portes dérobées (*Backdoors*), *Data Poisoning* & angles morts linguistiques des IA
+> - **Dans DREAMER :** L'**Option B (*Poison Pill*)** pilotée par l'aile radicale du Kernel (`Sapeur`) consiste à injecter le paquet **`menterie-seed`** via la porte dérobée *supply chain* (`passe-pied.sh`) pour que NOO devienne incapable de distinguer faits, croyances et fictions. En parallèle, l'échec des filtres DLP de Whitefield et de `n00bi` face au code OPSEC wallon du Kernel illustre un **biais de couverture linguistique** majeur *(voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))*.
+> - **Enjeux réels :** Qu'est-ce qu'une attaque par *data poisoning* ou *backdoor* dans un modèle d'apprentissage automatique ? Pourquoi les LLM dominants sur-représentent-ils l'anglais et les cultures dominantes tout en présentant des angles morts sur les langues minoritaires et savoirs locaux ? Pourquoi la fiabilité d'une IA dépend-elle directement de sa **chaîne d'approvisionnement en données** (*data supply chain*) ?
 
 ---
 
@@ -37,7 +37,7 @@ Posez cette question simple au tableau : **« Si on met les mêmes données dans
 
 Rappelez deux scènes de DREAMER :
 - Côté NOO : `n00bi` flatte et s'adapte à chaque profil (biais de sycophantie / bulle de filtre).
-- Côté Kernel : Sara Bellarbi veut saboter NOO en injectant des fictions dans le CODEX (*data poisoning*).
+- Côté Kernel : l'aile radicale (`Sapeur` / Damien Delcourt, contre l'avis plus prudent de `Guetteur` / Sara Bellarbi) veut saboter NOO en injectant des fictions (`menterie-seed`) dans le CODEX (*data poisoning*).
 
 **Idée clé à retenir :** *« Garbage in, garbage out »* (et *« Bias in, bias out »*). Un modèle d'IA reflète les biais, les choix commerciaux et parfois les falsifications de ses données d'entraînement.
 
