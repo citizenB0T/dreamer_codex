@@ -1,8 +1,8 @@
-# Étape 4 — Séance de terrain à Namur (Mars 2027)
+# Étape 4 — Séance de terrain à Namur (Printemps des Sciences)
 
 > [!INGAME] Phase 4 : L'affrontement en direct & le Dilemme final
 > - **Statut :** In-Game (TINAG actif jusqu'à la fin de l'activité sur le terrain).
-> - **Date & Lieu :** **Mars 2027** (colocalisée avec le **Printemps des Sciences**), dans les rues de Namur (avec point de convergence final / Citadelle selon votre itinéraire).
+> - **Période & Lieu :** **Printemps** (colocalisée chaque année avec le **Printemps des Sciences**), dans les rues de Namur (avec point de convergence final / Citadelle selon votre itinéraire).
 > - **Format :** Demi-journée de sortie pédagogique par petits groupes (3 à 5 élèves).
 > - **Objectif narratif :** Les élèves testent `n00bi` en version mobile dans les rues de Namur pour collecter des savoirs locaux rares (et permettre à NOO de casser la clé wallonne de `bout-a-tot.bin`), mais le collectif hacktiviste **Le Kernel** intervient via sa porte dérobée (`matelote.sync`, `aredje.py`) pour les détourner du test officiel et leur livrer des *Leaks* internes sur NOO, jusqu'au **Dilemme du Conseil Numérique**.
 
@@ -30,7 +30,7 @@ Les élèves utilisent `n00bi` sur mobile/tablette pour accomplir des missions u
 Progressivement, le parcours est perturbé par **l'Opération *Dubbelboos*** du Kernel *(jeu de mots bilingue entre « Double-Bosse » du Chinel — double visage — et le néerlandais « doublement fâché » ; voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))* :
 - Apparition de **messages parasites** et de **balises locales** (`edge-herbatte`, `matelote.sync`, `aredje.py`) sur l'interface de `n00bi` grâce à la porte dérobée *supply chain* (`passe-pied.sh`).
 - Mobilisation du **code secret OPSEC folklorique** conçu par `Fifre` (Julien Pirotte) — invisible aux filtres DLP de Whitefield et à `n00bi` — puis détourné par l'aile radicale (`Sapeur` / Damien Delcourt) en pistes d'enquête ancrées dans le patrimoine namurois (consultez l'[Encyclopédie du folklore régional](#/folklore-molons) et le [Glossaire OPSEC](#/nooiverse-code-opsec-folklore) !).
-- Chaque piste résolue sur le terrain débloque les **[4 Leaks internes compromettants](#/nooiverse-personnages#2-dossier-des-4-leaks-internes-de-noo-artefacts-jouables)** révélant les dérives de NOO (notes Whitefield, *Fonds Delbrouck* destructivement numérisé, échec de `n00bi` face au wallon), mais `Sapeur` y mêle aussi des rumeurs virales et des deepfakes d'Adrien Delvaux.
+- Chaque piste résolue sur le terrain débloque les **[4 Leaks internes compromettants](#/nooiverse-personnages#2-dossier-des-4-leaks-internes-de-noo-artefacts-jouables)** révélant les dérives de NOO (notes Whitefield, *Fonds Delbrouck* destructivement numérisé, bascule vers les jeunes & projet **`NOO²` / « nounou »**, échec de `n00bi` face au wallon), mais `Sapeur` y mêle aussi des rumeurs virales et des deepfakes d'Adrien Delvaux.
 - **Le piège caché :** en validant les balises et en pensant simplement démasquer NOO, les élèves sont incités par gamification à injecter le paquet **`menterie-seed`** (dataset empoisonné) au sein de `n00bi`.
 
 ### Phase C — Convergence & Dilemme du Conseil Numérique

@@ -16,7 +16,7 @@ Attestés dans les archives dès **1411** (plus de six siècles d'histoire !), l
 - **Source officielle :** [Les Échasseurs Namurois](https://www.echasseurs.org) • [Patrimoine Culturel FWB](https://patrimoineculturel.cfwb.be)
 
 > [!KERNEL] Dans le code secret OPSEC du Nooiverse
-> - **`bout-a-tot.bin`** : nom exact du ransomware déclenché par erreur par le joueur solo (Expérience SOLO, déc. 2026) pour chiffrer **CODEX-0** — allusion directe à la mêlée finale des Échasseurs où tout se fige et bascule d'un seul coup (*« faire un bout-à-tot »* = verrouiller un serveur).
+> - **`bout-a-tot.bin`** : nom exact du ransomware déclenché par erreur par le joueur solo (Expérience SOLO) pour chiffrer **CODEX-0** — allusion directe à la mêlée finale des Échasseurs où tout se fige et bascule d'un seul coup (*« faire un bout-à-tot »* = verrouiller un serveur).
 > - *« Changer d'échasse »* : basculer en urgence vers un canal chiffré de secours *(voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))*.
 
 ---

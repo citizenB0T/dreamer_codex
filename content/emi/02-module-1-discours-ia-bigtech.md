@@ -12,9 +12,9 @@
 
 Ce module réactive **trois encadrés clés** du scénario vécu par vos élèves :
 
-> [!EMI] 1. Anthropomorphisme, effet ELIZA & discours promotionnel de l'IA
-> - **Dans DREAMER :** Le ton chaleureux et faussement amical de `n00bi` en classe (*« je te comprends »*, *« aide-moi à mieux te connaître »*) ainsi que les promesses d'une « IA européenne du consensus » conçues pour abaisser la vigilance critique des élèves.
-> - **Enjeux réels :** Pourquoi le cerveau humain attribue-t-il spontanément des intentions ou de l'empathie à un agent conversationnel (**effet ELIZA**, Joseph Weizenbaum) ? Comment distinguer une **simulation statistique de langage** d'une compréhension réelle dans la communication des géants de la Tech ?
+> [!EMI] 1. Anthropomorphisme, effet ELIZA & délégation du *care* auprès des jeunes
+> - **Dans DREAMER :** Le ton chaleureux et faussement amical de `n00bi` en classe (*« je te comprends »*, *« aide-moi à mieux te connaître »*) ainsi que les plans discrets du projet **`NOO²` (« nounou »)** — un compagnon IA de garde d'enfants en bas âge entrevu dans le **[Leak #03](#/nooiverse-personnages#leak-03-note-confidentielle-du-board-whitefield-inc-dad)** — conçus pour abaisser la vigilance critique des jeunes et des familles.
+> - **Enjeux réels :** Pourquoi le cerveau humain attribue-t-il spontanément des intentions ou de l'empathie à un agent conversationnel (**effet ELIZA**, Joseph Weizenbaum) ? Jusqu'où est-il risqué de déléguer l'accompagnement éducatif ou la vigilance domestique à un avatar IA dépourvu de conscience et de sens du danger réel (à illustrer avec le test viral relaté par [LADbible](https://www.ladbible.com/technology/ai-chatbot-house-fire-test-youtube-273499-20261216) où des chatbots vidéo chargés de « surveiller » une pièce restent passifs face à un incendie simulé) ?
 
 > [!EMI] 2. Sobriété numérique, Greenwashing & Ethics-Washing
 > - **Dans DREAMER :** L'infrastructure titanesque du **CODEX** (consommation massive d'eau et d'électricité pour traiter des sources de discorde infinies) dissimulée derrière le discours lisse et « éthique » de NOO (et la promesse d'une simple charte dans l'Option A *Resealing*).

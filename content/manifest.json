@@ -26,14 +26,14 @@
       "items": [
         {
           "id": "nooiverse-bible",
-          "title": "Bienvenue dans le Nooiverse : Lore, Chronologie & CHIMERA",
+          "title": "Bienvenue dans le Nooiverse : Lore, Chronologie & CHIMERA (v6.1)",
           "shortTitle": "Lore, Chronologie & CHIMERA",
           "file": "content/nooiverse/01-bienvenue-nooiverse.md",
           "badge": "Nooiverse",
           "badgeType": "nooiverse",
           "duration": "Référence",
           "projectable": false,
-          "tags": ["nooiverse", "lore", "solo", "huis clos numerique", "bout-a-tot", "codex-0", "chimera", "dubbelboos", "argus", "mnemosyne", "namur", "printemps des sciences", "fonds delbrouck", "n00bi", "noo", "kernel"]
+          "tags": ["nooiverse", "lore", "solo", "huis clos numerique", "bout-a-tot", "codex-0", "chimera", "dubbelboos", "argus", "mnemosyne", "namur", "printemps des sciences", "fonds delbrouck", "n00bi", "noo2", "nounou", "jeunes", "mineurs", "noo", "kernel"]
         },
         {
           "id": "nooiverse-personnages",
@@ -106,7 +106,7 @@
           "badgeType": "ingame",
           "duration": "15–20 min",
           "projectable": false,
-          "tags": ["etape 3", "annonce", "concours", "mars 2027", "namur", "autorisations", "in-game"]
+          "tags": ["etape 3", "annonce", "concours", "printemps des sciences", "namur", "autorisations", "in-game"]
         },
         {
           "id": "mj-etape-4",
@@ -115,7 +115,7 @@
           "file": "content/mj/06-etape-4-terrain-namur.md",
           "badge": "In-Game",
           "badgeType": "ingame",
-          "duration": "Demi-journée (Mars 2027)",
+          "duration": "Demi-journée (Printemps)",
           "projectable": false,
           "tags": ["etape 4", "namur", "citadelle", "mobile", "hacktivistes", "kernel", "dilemme", "resealing", "poison pill", "open codex", "in-game"]
         },

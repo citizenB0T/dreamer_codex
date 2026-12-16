@@ -1,6 +1,6 @@
 # Les 40 Molons, la Société Royale Moncrabeau, les Chwans & l'esprit satirique namurois
 
-Cette première notice de l'**Encyclopédie du folklore régional mobilisé** documente les figures satiriques, mystificatrices et linguistiques de Namur placées au cœur du **Nooiverse (v6.0)** — en particulier les **40 Molons de Moncrabeau** et **les chwans**.
+Cette première notice de l'**Encyclopédie du folklore régional mobilisé** documente les figures satiriques, mystificatrices et linguistiques de Namur placées au cœur du **Nooiverse (v6.1)** — en particulier les **40 Molons de Moncrabeau** et **les chwans**.
 
 > [!IMPORTANT] Pourquoi ce folklore est-il central dans le scénario ?
 > Dans DREAMER, la mémoire orale et l'esprit moqueur namurois deviennent à la fois un **trésor convoité** et un **code secret opérationnel** :

@@ -3,7 +3,7 @@
 > [!INGAME] Phase 3 : L'accélération & la légitimation institutionnelle
 > - **Statut :** In-Game (TINAG actif).
 > - **Durée :** Séance courte (**15 à 20 minutes**, en début ou en fin d'un cours habituel).
-> - **Objectif narratif :** Annoncer officiellement que le groupe/la classe a **remporté le concours** de l'Étape 2 et fait partie des groupes sélectionnés pour le **bêta-test de terrain en version mobile dans les rues de Namur en mars 2027** (colocalisé avec le **Printemps des Sciences**).
+> - **Objectif narratif :** Annoncer officiellement que le groupe/la classe a **remporté le concours** de l'Étape 2 et fait partie des groupes sélectionnés pour le **bêta-test de terrain en version mobile dans les rues de Namur** (colocalisé chaque année avec le **Printemps des Sciences**).
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Timing | Moment | Action de l'enseignant-MJ |
 | :--- | :--- | :--- |
-| **00–05 min** | **Annonce de la victoire** | Vous ouvrez la parenthèse en annonçant la bonne nouvelle : grâce à son implication lors du test de `n00bi`, la classe a été retenue parmi les finalistes belges pour tester la **version mobile de terrain à Namur en mars 2027**. |
+| **00–05 min** | **Annonce de la victoire** | Vous ouvrez la parenthèse en annonçant la bonne nouvelle : grâce à son implication lors du test de `n00bi`, la classe a été retenue parmi les finalistes belges pour tester la **version mobile de terrain à Namur** lors du **Printemps des Sciences**. |
 | **05–10 min** | **Présentation du cadre pratique** | Vous expliquez le principe (parcours urbain par petits groupes dans Namur avec `n00bi` sur mobile/tablette pour tester la géolocalisation et la collecte de patrimoine local) et distribuez les documents de sortie. |
 | **10–15 min** | **Accueil des réactions & micro-tensions** | Certains élèves se réjouissent d'une sortie hors de l'école ; d'autres peuvent commencer à exprimer des soupçons (« c'est bizarre qu'on ait gagné si facilement », « et les affiches ? »). Accueillez les deux réactions avec naturel. |
 | **15–20 min** | **Clôture & rappel des consignes** | Rappel des délais pour rendre les autorisations et des consignes de sécurité pour la sortie. Reprise normale de votre cours habituel ! |
@@ -30,7 +30,7 @@
 ## 3. Éléments de langage copiables
 
 > [!SCRIPT] Annonce en classe (ton enthousiaste mais mesuré)
-> « Avant de commencer le cours, j'ai reçu un mail ce matin concernant le bêta-test de `n00bi` qu'on a fait récemment. Bonne nouvelle : notre classe fait partie des groupes sélectionnés pour la phase suivante ! NOO nous invite à participer au bêta-test de la version mobile sur le terrain, dans les rues de Namur, en mars 2027. La direction a validé la sortie pédagogique. Je vous distribue tout de suite les infos pratiques et le mot d'autorisation à faire signer. »
+> « Avant de commencer le cours, j'ai reçu un mail ce matin concernant le bêta-test de `n00bi` qu'on a fait récemment. Bonne nouvelle : notre classe fait partie des groupes sélectionnés pour la phase suivante ! NOO nous invite à participer au bêta-test de la version mobile sur le terrain, dans les rues de Namur, à l'occasion du Printemps des Sciences. La direction a validé la sortie pédagogique. Je vous distribue tout de suite les infos pratiques et le mot d'autorisation à faire signer. »
 
 > [!MJ] Pourquoi cette séance doit-elle rester courte et sobre ?
 > Le réalisme d'un ARG tient souvent à sa **banalité administrative**. Le fait que vous annonciez la sélection en 15 minutes avant d'enchaîner sur votre matière habituelle (français, histoire, sciences sociales, informatique...) rend l'événement infiniment plus crédible qu'une mise en scène solennelle.

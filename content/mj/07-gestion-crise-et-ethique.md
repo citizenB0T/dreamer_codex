@@ -93,12 +93,12 @@ Un ARG sur la protection des données doit lui-même être **irréprochable** su
 >
 > Bonjour [Nom du/de la directeur·rice],
 >
-> Dans le cadre de l'éducation aux médias et à la citoyenneté numérique (référentiels FWB / CSEM), je souhaite mener avec la classe de [Classe] le dispositif pédagogique « Projet DREAMER » entre [Mois] et mars 2027.
+> Dans le cadre de l'éducation aux médias et à la citoyenneté numérique (référentiels FWB / CSEM), je souhaite mener avec la classe de [Classe] le dispositif pédagogique « Projet DREAMER » entre [Mois de début] et le Printemps des Sciences.
 >
 > Il s'agit d'une simulation immersive en réalité alternée (ARG) en 5 étapes permettant aux élèves d'éprouver concrètement les enjeux liés à l'intelligence artificielle, à la collecte de données personnelles (EdTech/RGPD) et à la désinformation :
 > 1. Affichage discret de faux tracts/affiches critiques autour d'une entreprise fictive (« NOO ») dans le local ;
 > 2. Séance de 50 min de test d'un assistant fictif (« n00bi ») ;
-> 3. Annonce courte de sélection pour une sortie pédagogique à Namur en mars 2027 ;
+> 3. Annonce courte de sélection pour une sortie pédagogique à Namur au printemps ;
 > 4. Activité mobile encadrée dans les rues de Namur ;
 > 5. Débriefing complet hors-jeu et séquences d'éducation aux médias.
 >

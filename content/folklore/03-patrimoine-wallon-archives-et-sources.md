@@ -1,6 +1,6 @@
 # Patrimoine wallon, numérisation ouverte & répertoire des sources
 
-Dans le **Nooiverse (v6.0)**, le programme **CHIMERA** de NOO illustre une dérive bien réelle : la course des acteurs privés de l'IA aux **archives rares non indexées**, allant dans la fiction jusqu'à la **numérisation destructive** du *Fonds Delbrouck* (42 carnets manuscrits wallons) et d'ouvrages régionaux anciens — pour combler son retard linguistique et tenter de casser la clé wallonne du ransomware `bout-a-tot.bin` *(voir [Bienvenue dans le Nooiverse](#/nooiverse-bible))*.
+Dans le **Nooiverse (v6.1)**, le programme **CHIMERA** de NOO illustre une dérive bien réelle : la course des acteurs privés de l'IA aux **archives rares non indexées**, allant dans la fiction jusqu'à la **numérisation destructive** du *Fonds Delbrouck* (42 carnets manuscrits wallons) et d'ouvrages régionaux anciens — pour combler son retard linguistique et tenter de casser la clé wallonne du ransomware `bout-a-tot.bin` *(voir [Bienvenue dans le Nooiverse](#/nooiverse-bible))*.
 
 À l'exact opposé de cette privatisation destructrice, de nombreuses **institutions publiques, universités, musées et bibliothèques belges** mènent depuis des décennies un travail exemplaire de **numérisation patrimoniale ouverte**, préservant les originaux tout en partageant la mémoire collective en bien commun.
 

@@ -16,7 +16,7 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 
 - **`/` ([index.html](index.html) & [404.html](404.html))** : fausse page d'erreur 404 dans la charte visuelle de `www.noo.be`, renvoyant vers `https://www.noo.be`, indiquant le contact `snail.info@unamur.be` et offrant aux membres du CSEM / éducateurs DREAMER un lien vers `/restricted/`.
 - **`/restricted/` ([restricted/index.html](restricted/index.html))** : portail complet **CODEX** (écran d'entrée à deux cartes : Espace Éducateur/MJ protégé par code + accès libre sans code aux 10 Fiches Élèves EMI ; section centrale **Bienvenue dans le Nooiverse**, Manuel MJ, Modules EMI et Encyclopédie du folklore).
-- **`/menterie/` ([menterie/index.html](menterie/index.html) & [content/solo/menterie.md](content/solo/menterie.md))** : page autonome de révélation de l'**Expérience SOLO** (*dispositif de huis clos numérique*, préquelle v6.0 — clin d'œil aux 40 Molons de Namur).
+- **`/menterie/` ([menterie/index.html](menterie/index.html) & [content/solo/menterie.md](content/solo/menterie.md))** : page autonome de révélation de l'**Expérience SOLO** (*dispositif de huis clos numérique*, préquelle v6.1 — clin d'œil aux 40 Molons de Namur).
 
 ## Structure du projet
 
@@ -43,7 +43,7 @@ Site web statique (zéro build, 100 % hébergeable sur **GitHub Pages**) servant
 │   ├── 00-accueil.md
 │   ├── guide-edition.md
 │   ├── solo/menterie.md        # Contenu éditable de /menterie/ (Expérience SOLO / huis clos numérique)
-│   ├── nooiverse/              # Section centrale « Bienvenue dans le Nooiverse » (Lore v6.0, 8 personnages, 4 Leaks, Code OPSEC / Culture num. / Folklore / EMI)
+│   ├── nooiverse/              # Section centrale « Bienvenue dans le Nooiverse » (Lore v6.1 cyclique, SOLO & DIRIGÉE, 8 personnages, 4 Leaks, Code OPSEC / Culture num. / Folklore / EMI)
 │   ├── mj/                     # Manuel du Maître du Jeu (ARG/TINAG, Étapes 1 à 4, Crise/Éthique)
 │   ├── emi/                    # Étape 5 (Débriefing) + 4 modules de 50 min + Matrice & Biblio
 │   ├── folklore/               # Encyclopédie du folklore namurois & wallon (21 sources)

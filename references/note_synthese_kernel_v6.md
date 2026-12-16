@@ -1,4 +1,4 @@
-# Note de synthèse — Le Nouveau Kernel : Approche Cyber-Folklorique & Stratégie (Nooverse v6.0)
+# Note de synthèse — Le Nouveau Kernel : Approche Cyber-Folklorique & Stratégie (Nooiverse v6.1)
 
 *Document de présentation pour l'équipe projet DREAMER — lecture 4 minutes.*
 
@@ -6,7 +6,7 @@
 
 ## 1. L'idée directrice : un choc d'imaginaires (et un nouveau nom pour l'opération)
 
-Pour renforcer la cohérence territoriale namuroise et l'efficacité pédagogique du scénario, la version **v6.0** crée une opposition culturelle nette entre les deux camps :
+Pour renforcer la cohérence territoriale namuroise, l'ancrage rejouable chaque année et l'efficacité pédagogique du scénario, la version **v6.1** crée une opposition culturelle nette entre les deux camps :
 
 - **NOO** mobilise la **culture « légitime », académique et gréco-romaine** (*Noosphère*, **ARGUS**, **MNEMOSYNE**, **CHIMERA**, *Eidolon*) — le vocabulaire surplombant des élites technologiques et des fonds d'investissement (Whitefield).
 - **Le Kernel** répond par une **contre-culture locale, populaire et dialectale** (Namur & Wallonie) — **non pas comme un habillage touristique**, mais comme **une véritable arme de discrétion opérationnelle (OPSEC)** face aux algorithmes de NOO.
@@ -25,19 +25,19 @@ Pour renforcer la cohérence territoriale namuroise et l'efficacité pédagogiqu
 
 ## 2. La boucle causale : comment le SOLO, le code secret et CHIMERA s'emboîtent
 
-La grande force de la v6.0 est de relier organiquement l'**Expérience SOLO**, le **code secret du Kernel** et l'**Expérience DIRIGÉE** (jusqu'au Printemps des Sciences à Namur) en une seule chaîne logique :
+La grande force de la v6.1 est de relier organiquement l'**Expérience SOLO**, le **code secret du Kernel**, la **bascule de NOO vers les jeunes** (`n00bi` & l'horizon `NOO²` / « nounou ») et l'**Expérience DIRIGÉE** (jusqu'au Printemps des Sciences à Namur) sur un **cycle narratif annuel sans millésime figé** :
 
 ```mermaid
 flowchart LR
-    A["1. Expérience SOLO (Déc. 2026)<br/>Huis clos numérique sur www.noo.be<br/>Le Kernel fait déclencher bout-a-tot.bin<br/>par le joueur → CODEX-0 chiffré"]
+    A["1. Expérience SOLO (Fin d'automne)<br/>Huis clos numérique sur www.noo.be<br/>Le Kernel fait déclencher bout-a-tot.bin<br/>par le joueur → CODEX-0 chiffré"]
     --> B["2. Angle mort de NOO<br/>La clé et le jargon du Kernel utilisent<br/>un lexique wallon & folklorique rare<br/>que n00bi ne comprend pas"]
-    --> C["3. Accélération de CHIMERA<br/>NOO lance numérisation destructive<br/>+ bêta-test scolaire n00bi & terrain<br/>à Namur (Printemps des Sciences)"]
-    --> D["4. Contre-attaque Kernel (Mars 2027)<br/>Via matelote.sync, le Kernel transforme<br/>les terminaux en proxys et tente<br/>d'injecter menterie-seed"]
+    --> C["3. Accélération CHIMERA & Pivot Jeunes<br/>NOO lance numérisation destructive<br/>+ bêta-test scolaire n00bi (vers NOO²)<br/>& terrain au Printemps des Sciences"]
+    --> D["4. Contre-attaque Kernel (Printemps)<br/>Via matelote.sync, le Kernel transforme<br/>les terminaux en proxys et tente<br/>d'injecter menterie-seed"]
 ```
 
-1. **Préquelle — Expérience SOLO (huis clos numérique, déc. 2026) :** Accessible en continu à tout public via la vitrine `www.noo.be`, le joueur solo est amené à son insu par Le Kernel à déclencher le ransomware **`bout-a-tot.bin`** sur le dataset **CODEX-0** (avant levée du rideau sur `/menterie/`).
+1. **Préquelle — Expérience SOLO (huis clos numérique, en ligne toute l'année) :** Accessible en continu à tout public via la vitrine `www.noo.be`, le joueur solo est amené à son insu par Le Kernel à déclencher le ransomware **`bout-a-tot.bin`** sur le dataset **CODEX-0** (avant levée du rideau sur `/menterie/`).
 2. **Le blocage technique de NOO :** Les analystes de NOO et de Whitefield constatent que la **clé de chiffrement de `bout-a-tot.bin`** et les échanges interceptés du Kernel reposent sur un **jargon dialectal et folklorique namurois non indexé sur le Web** que `n00bi` échoue à décoder.
-3. **L'urgence CHIMERA (Expérience DIRIGÉE, janv.–mars 2027) :** Pour craquer ce langage et reconstituer un avantage exclusif (*unindexed regional moat*), NOO accélère brutalement **CHIMERA** : rachat et **numérisation destructive** d'ouvrages wallons rares (*Fonds Delbrouck*, bandes des Bateliers de Sambre-et-Meuse) + déploiement de `n00bi` dans les écoles et sortie terrain à Namur (**Printemps des Sciences**, mars 2027) pour capter gratuitement la mémoire orale des jeunes (*digital labor*).
+3. **L'urgence CHIMERA & la bascule vers les jeunes (Expérience DIRIGÉE, Hiver → Printemps) :** Pour craquer ce langage, reconstituer un avantage exclusif (*unindexed regional moat*) et capter le marché jeunesse (`n00bi` en secondaire et, en filigrane dans les plans R&D, **`NOO²` / « nounou »** pour la petite enfance), NOO accélère brutalement **CHIMERA** : rachat et **numérisation destructive** d'ouvrages wallons rares (*Fonds Delbrouck*, bandes des Bateliers de Sambre-et-Meuse) + déploiement de `n00bi` dans les écoles et sortie terrain à Namur (**Printemps des Sciences**) pour capter gratuitement la mémoire orale des jeunes (*digital labor*).
 4. **La contre-offensive du Kernel à Namur :** Profitant de la porte dérobée glissée dans `n00bi`, Le Kernel détourne le rassemblement des terminaux à Namur pour exposer les dérives de NOO… tout en essayant d'injecter un dataset empoisonné.
 
 ---

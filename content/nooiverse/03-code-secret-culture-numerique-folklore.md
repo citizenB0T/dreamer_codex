@@ -15,7 +15,7 @@ Vous n'avez besoin d'aucun prérequis informatique pour animer DREAMER : voici e
 | :--- | :--- | :--- | :--- |
 | **OPSEC** *(Operational Security)* | Ensemble des pratiques visant à protéger la discrétion d'une opération (cacher qui agit, quels outils tournent et ce que disent les échanges). | Usage de grades discrets (`Guetteur`, `Sapeur`, `Fifre`), d'un argot wallon et de noms de serveurs locaux pour ne pas alerter NOO. | Comprendre que la sécurité est autant **linguistique et humaine** que technique. |
 | **DLP & filtrage sémantique** *(Data Loss Prevention)* | Logiciels d'entreprise scannant automatiquement e-mails et réseaux pour repérer des mots-clés suspects (*ransomware, fuite, proxy*). | Les filtres de NOO laissent passer « batterie aux champs » ou « passer la chiripe » car `n00bi` ignore ce jargon dialectal (**Leak #04**). | **Biais culturels et angles morts des IA** : un modèle n'est jamais omniscient ([Module 3](#/emi-module-3)). |
-| **Ransomware** *(Rançongiciel)* | Logiciel malveillant qui chiffre (verrouille mathématiquement) les fichiers d'une organisation et réclame une rançon ou un levier de négociation pour fournir la clé. | **`bout-a-tot.bin`**, déclenché à l'insu du joueur lors du huis clos SOLO (déc. 2026) pour verrouiller CODEX-0. | Distinction entre **lanceur d'alerte légal** et **cybercriminalité** ([Module 4](#/emi-module-4)). |
+| **Ransomware** *(Rançongiciel)* | Logiciel malveillant qui chiffre (verrouille mathématiquement) les fichiers d'une organisation et réclame une rançon ou un levier de négociation pour fournir la clé. | **`bout-a-tot.bin`**, déclenché à l'insu du joueur lors du huis clos SOLO pour verrouiller CODEX-0. | Distinction entre **lanceur d'alerte légal** et **cybercriminalité** ([Module 4](#/emi-module-4)). |
 | **Faille *supply chain*** *(Chaîne d'approvisionnement)* | Intrusion glissée en amont dans un logiciel légitime ou sa mise à jour, de sorte que tous les utilisateurs installent la porte dérobée à leur insu. | **`matelote.sync`**, caché dans `n00bi` avant sa sortie scolaire pour détourner les appareils des élèves. | Sécurité logicielle & responsabilité d'audit de l'école ([Module 2](#/emi-module-2), [Module 3](#/emi-module-3)). |
 | **Proxy local & Tunnel furtif** | Faire transiter un trafic réseau par l'appareil d'un tiers (tablette, smartphone) afin de contourner un pare-feu ou masquer l'origine réelle d'une connexion. | `matelote.sync` + `passe-pied.sh` transforment les mobiles des élèves en passerelles vers `gw-chiripe` et `relay-chwan`. | Protection des terminaux personnels et vigilance face aux autorisations d'apps. |
 | **Dérivation de clé / *Passphrase*** | Méthode transformant une phrase secrète longue en clé cryptographique robuste : impossible à deviner par force brute si la source n'existe pas dans les dictionnaires publics. | La clé de `bout-a-tot.bin` repose sur des textes wallons **non indexés sur le Web** (*Fonds Delbrouck*, *Guetteur Wallon*). | Valeur stratégique des **savoirs rares non numérisés** ([Fiche 09](#/fiche-patrimoine-folklore)). |
@@ -51,7 +51,7 @@ Vous n'avez besoin d'aucun prérequis informatique pour animer DREAMER : voici e
 
 | Élément technique | Fonction dans le scénario | Racine folklorique & intérêt OPSEC |
 | :--- | :--- | :--- |
-| **`bout-a-tot.bin`** | Ransomware déclenché lors du huis clos SOLO (déc. 2026) chiffrant CODEX-0. | *Bout-à-tot* (Échasseurs Namurois) — sonne comme un binaire système anodin (`all-out`). |
+| **`bout-a-tot.bin`** | Ransomware déclenché lors du huis clos SOLO chiffrant CODEX-0. | *Bout-à-tot* (Échasseurs Namurois) — sonne comme un binaire système anodin (`all-out`). |
 | **`matelote.sync`** | Porte dérobée *supply chain* dans `n00bi`. | *Matelote* (danse wallonne des Masuis / batellerie de Meuse) — se fond dans les logs de synchronisation. |
 | **`passe-pied.sh`** | Routage bas-bruit traversant les pare-feu de NOO. | *Passe-pieds* de Jambes — pas glissé agile qui passe entre les mailles. |
 | **`aredje.py`** | Diversion réseau & poussée des énigmes culturelles dans `n00bi`. | *L'arèdje* (danse rapide et désorientante des Masuis). |
@@ -60,7 +60,7 @@ Vous n'avez besoin d'aucun prérequis informatique pour animer DREAMER : voici e
 | **`relay-chwan`** | Relais de veille nocturne vers les clients `n00bi`. | Wallon dialectal ***chwan*** (figure nocturne discrète). |
 | **`node-chinel`** | Nœud offensif isolé de `Sapeur` (`menterie-seed`). | **Chinel de Fosses-la-Ville** (figure facétieuse et disruptive de Laetare). |
 | **`vault-bateliers`** | Coffre chiffré des archives wallonnes sauvegardées par Le Kernel. | **Pôle Muséal Les Bateliers** (Namur, siège des archives de la SAN) — sonne comme un vrai datacenter local. |
-| **`edge-herbatte`** | Balise réseau locale de convergence à Namur (mars 2027). | **Herbatte** (quartier et foire historique de Namur) — crédible comme nom de point de présence télécom. |
+| **`edge-herbatte`** | Balise réseau locale de convergence à Namur (Printemps des Sciences). | **Herbatte** (quartier et foire historique de Namur) — crédible comme nom de point de présence télécom. |
 
 ---
 
@@ -70,7 +70,7 @@ Utilisez ce tableau pour choisir quel module EMI activer en fonction de ce qui a
 
 | Ce qui a marqué le groupe dans le Nooiverse | Notion numérique & culturelle à relier | Atelier & Fiche projetable prêts à l'emploi |
 | :--- | :--- | :--- |
-| L'écart entre `www.noo.be` (*Claire*) et la réalité de NOO (*Whitefield*) | *Ethics-washing*, souveraineté numérique, anthropomorphisme | [Module 1](#/emi-module-1) • [Fiches 01](#/fiche-tech-ia) & [04](#/fiche-ecologie-souverainete) |
+| L'écart entre `www.noo.be` (*Claire*), le ciblage des mineurs (`n00bi` / projet **`NOO²`**) et les exigences de *Whitefield* | *Ethics-washing*, souveraineté numérique, anthropomorphisme & limites de la délégation du *care* aux IA | [Module 1](#/emi-module-1) • [Fiches 01](#/fiche-tech-ia), [03](#/fiche-anthropomorphisme) & [04](#/fiche-ecologie-souverainete) |
 | La destruction du *Fonds Delbrouck* & la collecte orale via `n00bi` | Numérisation destructive, *data moat*, *digital labor*, RGPD | [Module 2](#/emi-module-2) • [Fiches 05](#/fiche-vie-privee-edtech) & [09](#/fiche-patrimoine-folklore) |
 | Le code secret wallon qui trompe `n00bi` & l'attaque `menterie-seed` | OPSEC, biais linguistiques des IA, *data poisoning*, *supply chain* | [Module 3](#/emi-module-3) • [Fiches 06](#/fiche-profilage-bulles) & [07](#/fiche-deepfakes-securite) |
 | La dérive d'**Opération *Dubbelboos*** (du *troll* noble à la radicalisation de `Sapeur`) | Lanceurs d'alerte (Directive UE 2019/1937) vs hacktivisme, complotisme, 3 verrous | [Module 4](#/emi-module-4) • [Fiches 02](#/fiche-3-verrous) & [08](#/fiche-complotisme-fatigue-opensource) |

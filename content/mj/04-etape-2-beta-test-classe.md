@@ -42,7 +42,7 @@ Ne les signalez **pas** aux élèves aujourd'hui : observez simplement combien d
 ## 4. Éléments de langage & gestion des réactions en direct
 
 > [!SCRIPT] Introduction en début d'heure (à adapter à votre ton habituel)
-> « Aujourd'hui, on fait une séance un peu spéciale. L'école a été contactée pour tester en avant-première la version bêta d'un nouvel assistant scolaire européen, `n00bi`, conçu par une jeune entreprise bruxelloise, NOO. L'idée, c'est d'évaluer si ce genre d'outil est vraiment utile pour les devoirs et l'orientation en secondaire. En plus, NOO organise un petit challenge entre classes pilotes : les groupes les plus actifs seront sélectionnés pour tester la version mobile sur le terrain en mars. Allez-y, connectez-vous et testez-le comme vous le feriez normalement. »
+> « Aujourd'hui, on fait une séance un peu spéciale. L'école a été contactée pour tester en avant-première la version bêta d'un nouvel assistant scolaire européen, `n00bi`, conçu par une jeune entreprise bruxelloise, NOO. L'idée, c'est d'évaluer si ce genre d'outil est vraiment utile pour les devoirs et l'orientation en secondaire. En plus, NOO organise un petit challenge entre classes pilotes : les groupes les plus actifs seront sélectionnés pour tester la version mobile sur le terrain au printemps. Allez-y, connectez-vous et testez-le comme vous le feriez normalement. »
 
 ### Comment réagir si un élève tique sur les données demandées ?
 
