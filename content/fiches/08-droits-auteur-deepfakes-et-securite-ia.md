@@ -1,6 +1,6 @@
 # Droits d'auteur, Deepfakes & Sécurité des IA (Backdoors & Data Poisoning)
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -47,4 +47,4 @@ Par groupes de 3, imaginez qu'une vidéo virale circule sur les réseaux sociaux
 
 1. Listez **5 étapes précises** (dans l'ordre) que votre groupe appliquerait en moins de 3 minutes pour vérifier si la vidéo est authentique ou truquée.
 2. Expliquez en 2 phrases pourquoi **« je l'ai vu de mes propres yeux en vidéo »** n'est plus une preuve suffisante aujourd'hui.
-3. Débat rapide : *Si une IA peut être trompée par du data poisoning ou produire des hallucinations, quels domaines sensibles (justice, santé, information, école) doivent absolument garder un contrôle humain ?*
+3. Débat rapide : *Si une IA peut être trompée par du data poisoning ou produire des hallucinations, quels domaines sensibles (justice, santé, information, accompagnement des jeunes) doivent absolument garder un contrôle humain ?*

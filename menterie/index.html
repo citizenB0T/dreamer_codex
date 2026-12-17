@@ -72,17 +72,18 @@
 
     .menterie-hero-stage {
       padding: clamp(1.6rem, 3.5vw, 2.5rem);
-      border-radius: var(--radius-lg);
+      border-radius: 5px;
       background: linear-gradient(
         118deg,
-        rgba(10, 18, 32, 0.78) 0%,
-        rgba(10, 18, 32, 0.56) 60%,
-        rgba(10, 18, 32, 0.3) 100%
+        rgba(10, 18, 32, 0.84) 0%,
+        rgba(10, 18, 32, 0.68) 60%,
+        rgba(10, 18, 32, 0.42) 100%
       );
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      box-shadow: 0 20px 50px rgba(6, 12, 24, 0.34);
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      border-left: 5px solid #f59e0b;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 9px 9px 0 rgba(6, 12, 24, 0.48);
       color: #f8fafc;
     }
 
@@ -90,21 +91,23 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      font-size: 0.74rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      padding: 0.3rem 0.8rem;
-      border-radius: 999px;
+      letter-spacing: 0.1em;
+      padding: 0.28rem 0.75rem;
+      border-radius: 3px;
       background: rgba(217, 119, 6, 0.28);
-      border: 1px solid rgba(251, 191, 36, 0.48);
+      border: 1px solid rgba(251, 191, 36, 0.65);
       color: #fef3c7;
       margin-bottom: 0.9rem;
     }
 
     .menterie-title {
       margin: 0 0 0.65rem;
-      font-size: clamp(1.85rem, 3.8vw, 2.6rem);
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.9vw, 2.65rem);
       line-height: 1.15;
       letter-spacing: -0.02em;
       color: #ffffff;
@@ -123,10 +126,11 @@
       display: flex;
       align-items: flex-start;
       gap: 0.75rem;
-      padding: 0.9rem 1.1rem;
-      border-radius: var(--radius-md);
-      background: rgba(21, 128, 61, 0.24);
-      border: 1px solid rgba(74, 222, 128, 0.45);
+      padding: 0.95rem 1.15rem;
+      border-radius: 4px;
+      background: rgba(21, 128, 61, 0.28);
+      border: 1.5px solid rgba(74, 222, 128, 0.58);
+      border-left: 4px solid #4ade80;
       color: #ecfdf5;
       font-size: 0.94rem;
       line-height: 1.5;
@@ -141,11 +145,19 @@
 
     .menterie-card {
       max-width: none;
-      background: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+      margin-top: 2.35rem;
+      background: color-mix(in srgb, var(--mood-surface) 96%, transparent);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-color: rgba(255, 255, 255, 0.3);
-      box-shadow: 0 22px 58px rgba(6, 12, 24, 0.32);
+      border: 1.5px solid #1e293b;
+      border-top: 4px solid #b45309;
+      border-radius: 0 5px 5px 5px;
+      box-shadow: 8px 8px 0 rgba(6, 12, 24, 0.45);
+    }
+
+    [data-theme="dark"] .menterie-card {
+      border-color: #3d4f6e;
+      border-top-color: #fbbf24;
     }
 
     .menterie-footer {
@@ -210,7 +222,7 @@
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
       </button>
-      <a href="../restricted/" class="btn btn-sm btn-outline">🔒 Espace Éducateur / MJ</a>
+      <a href="../restricted/" class="btn btn-sm btn-outline">🔒 Espace Maître du Jeu</a>
     </div>
   </header>
 
@@ -243,12 +255,12 @@
 
         <div class="home-hero-actions">
           <a href="../restricted/#/fiche-tech-ia" class="btn btn-hero-primary">Explorer les fiches d'esprit critique →</a>
-          <a href="../restricted/" class="btn btn-hero-secondary">Portail Éducateurs &amp; CODEX</a>
+          <a href="../restricted/" class="btn btn-hero-secondary">Portail Maître du Jeu &amp; CODEX</a>
         </div>
       </div>
     </section>
 
-    <article class="article-container menterie-card">
+    <article class="article-container menterie-card" data-dossier-code="DOSSIER // MENTERIE-SOLO">
       <div id="menterie-markdown-body" class="markdown-body">
         <p class="loading-state">Chargement des explications...</p>
       </div>

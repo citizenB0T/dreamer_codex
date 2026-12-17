@@ -65,4 +65,4 @@ Célèbre figure bossue (une bosse devant, une bosse derrière), bariolée et da
 
 > [!EMI] Patrimoine vivant vs patrimoine « aspiré »
 > Toutes ces traditions ont un point commun : elles reposent sur une **transmission humaine, collective et vivante** (corps, oralité, bénévolat, fêtes de quartier) reconnue comme **bien commun** (inventaires FWB et UNESCO).  
-> Lors du débriefing (Étape 5) et de la [Fiche élève 09 — Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore), cette réalité permet d'interroger les élèves : *que devient un patrimoine immatériel lorsqu'une entreprise privée le capte pour entraîner un modèle commercial propriétaire, ou lorsqu'un collectif clandestin le détourne à des fins de propagande ?*
+> Lors du débriefing (Étape 5) et de la [Fiche outil 09 — Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore), cette réalité permet d'interroger le groupe : *que devient un patrimoine immatériel lorsqu'une entreprise privée le capte pour entraîner un modèle commercial propriétaire, ou lorsqu'un collectif clandestin le détourne à des fins de propagande ?*

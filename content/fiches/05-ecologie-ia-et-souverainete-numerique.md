@@ -1,6 +1,6 @@
 # Écologie de l'IA & Souveraineté numérique
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -24,15 +24,15 @@ On parle souvent du numérique comme d'un monde « immatériel » ou « dans les
 L'intelligence artificielle n'est pas seulement un sujet technique : c'est un enjeu **géopolitique, économique et démocratique**.
 
 - **Vitrine locale vs capitaux mondiaux** : un outil présenté comme « européen » ou « au service de l'intérêt général » peut dépendre en réalité d'investisseurs étrangers, de serveurs cloud non européens ou de licences propriétaires révocables.
-- **Risque de dépendance stratégique** : si les écoles, les hôpitaux ou les administrations dépendent d'une poignée de géants privés hors Europe, qui contrôle les prix, les règles éthiques, l'accès aux données et la continuité du service ?
+- **Risque de dépendance stratégique** : si les structures publiques, les hôpitaux ou les administrations dépendent d'une poignée de géants privés hors Europe, qui contrôle les prix, les règles éthiques, l'accès aux données et la continuité du service ?
 
 ---
 
-## 3. Activité en classe (30 min) : « Bilan caché d'un outil IA »
+## 3. Activité en atelier (30 min) : « Bilan caché d'un outil IA »
 
 ### Consignes par groupes de 3–4
 
-Choisissez une application ou un assistant d'IA que vous utilisez (ou connaissez) et remplissez cette **fiche d'enquête critique** (à l'aide de recherches latérales si vous avez accès à Internet, ou à partir des documents fournis par l'enseignant) :
+Choisissez une application ou un assistant d'IA que vous utilisez (ou connaissez) et remplissez cette **fiche d'enquête critique** (à l'aide de recherches latérales si vous avez accès à Internet, ou à partir des documents fournis par l'animateur·rice) :
 
 | Question d'enquête | Ce que dit la page d'accueil / la pub | Ce que disent les enquêtes indépendantes |
 | :--- | :--- | :--- |

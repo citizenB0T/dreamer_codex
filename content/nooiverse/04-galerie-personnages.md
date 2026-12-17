@@ -27,7 +27,7 @@ Pour éviter tout manichéisme (« gentils hackers contre méchante firme »), *
 | Nom de code & Identité | Rôle | Profil & tension interne |
 | :--- | :--- | :--- |
 | **`Guetteur`** (`@sara_b`) — **Sara Bellarbi** *(début de trentaine)* | Fondatrice *(ex-CHIMERA, Charleroi)* | Licenciée à l'automne après son refus de valider la destruction du *Fonds Delbrouck* et la collecte sur mineurs. Défend les communs par la preuve vérifiable, mais **perd peu à peu la main face à l'aile radicale**. |
-| **`Sapeur`** — **Damien Delcourt** *(début de trentaine)* | Architecte offensif *(aile radicale)* | Auteur du ransomware `bout-a-tot.bin`, de la faille `matelote.sync`, des deepfakes de DAD et du pipeline `menterie-seed`. Galvanisé par la bascule de NOO vers les jeunes et `NOO²`, il accepte de manipuler les élèves sans scrupules. |
+| **`Sapeur`** — **Damien Delcourt** *(début de trentaine)* | Architecte offensif *(aile radicale)* | Auteur du ransomware `bout-a-tot.bin`, de la faille `matelote.sync`, des deepfakes de DAD et du pipeline `menterie-seed`. Galvanisé par la bascule de NOO vers les jeunes et `NOO²`, il accepte de manipuler les participant·e·s sans scrupules. |
 | **`Fifre`** — **Julien Pirotte** *(mi-trentaine)* | Architecte du code secret & patrimoine | Ex-collaborateur dialectologie de CHIMERA. Conçoit le **code secret OPSEC** wallon/folklorique, les clés dérivées d'archives rares et les énigmes de terrain. |
 
 > [!KERNEL] Les voix du « Cercle des Quarante » dans les logs SOLO

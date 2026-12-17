@@ -1,6 +1,6 @@
 # Complotisme, Fatigue informationnelle, Lanceurs d'alerte & Open Source
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -39,7 +39,7 @@ Pour lutter contre les monopoles privés de la Tech, de nombreux citoyens défen
 
 ---
 
-## 4. Débat structuré en classe (25–30 min) : « Comment agir sans devenir cynique ? »
+## 4. Débat structuré en atelier (25–30 min) : « Comment agir sans devenir cynique ? »
 
 Répartissez-vous en 3 groupes ; chaque groupe prépare 3 arguments sur sa question avant une mise en commun :
 

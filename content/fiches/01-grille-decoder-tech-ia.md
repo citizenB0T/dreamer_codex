@@ -1,6 +1,6 @@
 # Décoder le discours Tech & IA
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -12,11 +12,11 @@
 | :--- | :--- | :--- |
 | **« Notre IA comprend, réfléchit et crée. »**<br>*(Anthropomorphisme)* | Une machine calcule des probabilités statistiques ; elle n'a ni conscience, ni émotions, ni intention. | Surligner dans un communiqué de presse tous les **verbes humains** attribués au logiciel et les remplacer par *« calcule »* ou *« génère statistiquement »*. |
 | **« Une solution écologique et éthique. »**<br>*(Green & Ethics Washing)* | Quel est le coût réel en eau et en électricité des centres de données ? Qui a étiqueté les données ? S'agit-il d'une charte volontaire ou d'une loi contraignante ? | Comparer une publicité d'une grande entreprise tech avec un chiffre sourcé sur la consommation des data centers ou sur les travailleurs du clic. |
-| **« L'IA est inévitable, adaptez-vous. »**<br>*(Solutionnisme technologique)* | Qui décide de l'usage de cet outil ? Répond-il à un vrai besoin social ou à un intérêt commercial ? Qui finance le projet ? | Débat mouvant : *« Faut-il automatiser l'évaluation des copies scolaires ? »* (Identifier les gagnants et les perdants). |
+| **« L'IA est inévitable, adaptez-vous. »**<br>*(Solutionnisme technologique)* | Qui décide de l'usage de cet outil ? Répond-il à un vrai besoin social ou à un intérêt commercial ? Qui finance le projet ? | Débat mouvant : *« Faut-il déléguer l'accompagnement des jeunes ou le tri de candidatures à une IA ? »* (Identifier les gagnants et les perdants). |
 
 ---
 
-## 2. Atelier : « Rédacteur en chef » (50 minutes)
+## 2. Atelier : « Rédacteur en chef » (45–60 minutes)
 
 **Objectif :** Comprendre la différence entre **communication marketing** et **réalité technique, humaine et juridique**.
 

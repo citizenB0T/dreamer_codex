@@ -1,6 +1,6 @@
 # Profilage prédictif, Nudging & Bulles de filtre
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -26,7 +26,7 @@ Choisissez votre plateforme préférée (TikTok, Instagram, YouTube, Spotify ou 
 - **1 sujet important d'actualité** que votre fil ne vous a *jamais* montré.
 
 ### Étape 2 — Mise en commun & stratégies de reprise de contrôle (15 min)
-En petits groupes, comparez vos fils (sans jugement) : deux élèves de la même classe voient-ils la même réalité numérique ?  
+En petits groupes, comparez vos fils (sans jugement) : deux personnes d'un même groupe voient-elles la même réalité numérique ?  
 Puis listez **4 gestes concrets** pour « dérégler » sa bulle de filtre :
 
 1. Activer l'option de **fil chronologique / non profilé** (désormais exigée sur les très grandes plateformes par le **Digital Services Act — DSA européen**).
@@ -38,4 +38,4 @@ Puis listez **4 gestes concrets** pour « dérégler » sa bulle de filtre :
 
 ## 3. Question de débat citoyen (10 min)
 
-> *Où placer la limite entre une **personnalisation utile** (ex. adapter un exercice scolaire à son niveau) et une **manipulation du libre arbitre** (profilage psychologique et nudging) ?*
+> *Où placer la limite entre une **personnalisation utile** (ex. adapter un contenu à son niveau ou à ses centres d'intérêt) et une **manipulation du libre arbitre** (profilage psychologique et nudging) ?*

@@ -165,12 +165,12 @@
         },
         {
           "id": "mj-etape-2",
-          "title": "Étape 2 — Test bêta de n00bi en classe",
+          "title": "Étape 2 — Test bêta de n00bi en atelier",
           "shortTitle": "Étape 2 : Test bêta n00bi",
           "file": "content/mj/04-etape-2-beta-test-classe.md",
           "badge": "In-Game",
           "badgeType": "ingame",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
           "tags": ["etape 2", "n00bi", "beta test", "donnees personnelles", "concours", "edtech", "in-game"]
         },
@@ -205,7 +205,7 @@
           "badgeType": "mj",
           "duration": "Boîte à outils",
           "projectable": false,
-          "tags": ["doutes", "spoil", "panique", "crise", "direction", "parents", "rgpd", "ethique", "faq"]
+          "tags": ["doutes", "spoil", "panique", "crise", "coordination", "responsables legaux", "rgpd", "ethique", "faq"]
         }
       ]
     },
@@ -221,7 +221,7 @@
           "file": "content/emi/01-etape-5-debriefing-hors-jeu.md",
           "badge": "Hors-Jeu",
           "badgeType": "horsjeu",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
           "tags": ["etape 5", "debriefing", "hors-jeu", "drapeaux rouges", "decompression", "revelation"]
         },
@@ -232,7 +232,7 @@
           "file": "content/emi/02-module-1-discours-ia-bigtech.md",
           "badge": "EMI",
           "badgeType": "emi",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
           "tags": ["anthropomorphisme", "eliza", "ethics washing", "greenwashing", "ecologie", "souverainete", "redacteur en chef"]
         },
@@ -243,9 +243,9 @@
           "file": "content/emi/03-module-2-donnees-edtech-digital-labor.md",
           "badge": "EMI",
           "badgeType": "emi",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
-          "tags": ["vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "open source", "gouvernance scolaire"]
+          "tags": ["vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "open source", "gouvernance"]
         },
         {
           "id": "emi-module-3",
@@ -254,7 +254,7 @@
           "file": "content/emi/04-module-3-algorithmes-profilage-biais.md",
           "badge": "EMI",
           "badgeType": "emi",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
           "tags": ["profilage", "nudging", "libre arbitre", "bulles de filtre", "biais", "backdoor", "data poisoning", "deepfakes", "droits d'auteur"]
         },
@@ -265,7 +265,7 @@
           "file": "content/emi/05-module-4-complotisme-lanceurs-alerte.md",
           "badge": "EMI",
           "badgeType": "emi",
-          "duration": "50 min",
+          "duration": "45–60 min",
           "projectable": false,
           "tags": ["complotisme", "qanon", "lanceur d'alerte", "whistleblower", "3 verrous", "lecture laterale", "fatigue informationnelle", "fabrique du doute"]
         },
@@ -324,132 +324,132 @@
     },
     {
       "id": "fiches",
-      "title": "Fiches Projetables Élèves",
+      "title": "Fiches Outils EMI (Projetables)",
       "icon": "projector",
       "items": [
         {
           "id": "fiche-tech-ia",
-          "title": "Fiche élève — Décoder le discours Tech & IA",
+          "title": "Fiche outil — Décoder le discours Tech & IA",
           "shortTitle": "01. Discours Tech & IA",
           "file": "content/fiches/01-grille-decoder-tech-ia.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
-          "duration": "Projetable (50 min)",
+          "duration": "Projetable (45–60 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "grille", "tech", "ia", "ethics washing", "greenwashing", "redacteur en chef"]
+          "tags": ["fiche outil", "projetable", "grille", "tech", "ia", "ethics washing", "greenwashing", "redacteur en chef"]
         },
         {
           "id": "fiche-3-verrous",
-          "title": "Fiche élève — 3 verrous de vérification & Fabrique du doute",
+          "title": "Fiche outil — 3 verrous de vérification & Fabrique du doute",
           "shortTitle": "02. 3 Verrous & Fabrique du doute",
           "file": "content/fiches/02-fiche-3-verrous-verification.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
-          "duration": "Projetable (50 min)",
+          "duration": "Projetable (45–60 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "3 verrous", "lecture laterale", "lanceur d'alerte", "complotisme", "fabrique du doute"]
+          "tags": ["fiche outil", "projetable", "3 verrous", "lecture laterale", "lanceur d'alerte", "complotisme", "fabrique du doute"]
         },
         {
           "id": "fiche-anthropomorphisme",
-          "title": "Fiche élève — Anthropomorphisme & effet ELIZA",
+          "title": "Fiche outil — Anthropomorphisme & effet ELIZA",
           "shortTitle": "03. Anthropomorphisme & ELIZA",
           "file": "content/fiches/04-anthropomorphisme-et-effet-eliza.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (30 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "anthropomorphisme", "eliza", "conscience", "manipulation affective", "chatbots"]
+          "tags": ["fiche outil", "projetable", "anthropomorphisme", "eliza", "conscience", "manipulation affective", "chatbots"]
         },
         {
           "id": "fiche-ecologie-souverainete",
-          "title": "Fiche élève — Écologie de l'IA & Souveraineté numérique",
+          "title": "Fiche outil — Écologie de l'IA & Souveraineté numérique",
           "shortTitle": "04. Écologie IA & Souveraineté",
           "file": "content/fiches/05-ecologie-ia-et-souverainete-numerique.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (30 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "sobriete", "ecologie", "eau", "energie", "greenwashing", "souverainete", "autonomie"]
+          "tags": ["fiche outil", "projetable", "sobriete", "ecologie", "eau", "energie", "greenwashing", "souverainete", "autonomie"]
         },
         {
           "id": "fiche-vie-privee-edtech",
-          "title": "Fiche élève — Vie privée, Digital Labor & EdTech",
+          "title": "Fiche outil — Vie privée, Digital Labor & EdTech",
           "shortTitle": "05. Vie privée, Digital Labor & EdTech",
           "file": "content/fiches/06-vie-privee-digital-labor-et-edtech.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (45 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "gouvernance scolaire"]
+          "tags": ["fiche outil", "projetable", "vie privee", "rgpd", "digital labor", "travail du clic", "consentement", "mineurs", "edtech", "gouvernance"]
         },
         {
           "id": "fiche-profilage-bulles",
-          "title": "Fiche élève — Profilage prédictif, Nudging & Bulles de filtre",
+          "title": "Fiche outil — Profilage prédictif, Nudging & Bulles de filtre",
           "shortTitle": "06. Profilage, Nudging & Bulles",
           "file": "content/fiches/07-profilage-nudging-et-bulles-de-filtre.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (35 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "profilage", "nudging", "libre arbitre", "bulles de filtre", "chambres d'echo", "biais", "dsa"]
+          "tags": ["fiche outil", "projetable", "profilage", "nudging", "libre arbitre", "bulles de filtre", "chambres d'echo", "biais", "dsa"]
         },
         {
           "id": "fiche-deepfakes-securite",
-          "title": "Fiche élève — Droits d'auteur, Deepfakes & Sécurité des IA",
+          "title": "Fiche outil — Droits d'auteur, Deepfakes & Sécurité des IA",
           "shortTitle": "07. Deepfakes, Auteurs & Backdoors",
           "file": "content/fiches/08-droits-auteur-deepfakes-et-securite-ia.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (30 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "droits d'auteur", "scraping", "deepfakes", "backdoor", "data poisoning", "hallucinations", "securite ia"]
+          "tags": ["fiche outil", "projetable", "droits d'auteur", "scraping", "deepfakes", "backdoor", "data poisoning", "hallucinations", "securite ia"]
         },
         {
           "id": "fiche-complotisme-fatigue-opensource",
-          "title": "Fiche élève — Complotisme, Fatigue info, Alerte & Open Source",
+          "title": "Fiche outil — Complotisme, Fatigue info, Alerte & Open Source",
           "shortTitle": "08. Complotisme, Alerte & Open Source",
           "file": "content/fiches/09-complotisme-fatigue-info-et-lanceurs-alerte.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (30 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "complotisme", "accelerationnisme", "fatigue informationnelle", "cynisme", "lanceur d'alerte", "whistleblower", "open source", "rgpd"]
+          "tags": ["fiche outil", "projetable", "complotisme", "accelerationnisme", "fatigue informationnelle", "cynisme", "lanceur d'alerte", "whistleblower", "open source", "rgpd"]
         },
         {
           "id": "fiche-patrimoine-folklore",
-          "title": "Fiche élève — Patrimoine, Numérisation destructive & Folklore",
+          "title": "Fiche outil — Patrimoine, Numérisation destructive & Folklore",
           "shortTitle": "09. Patrimoine & Folklore",
           "file": "content/fiches/12-patrimoine-numerisation-destructive-et-folklore.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Projetable (40 min)",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "patrimoine", "numerisation destructive", "archives", "oeuvres indisponibles", "folklore", "memoire collective", "guerre informationnelle"]
+          "tags": ["fiche outil", "projetable", "patrimoine", "numerisation destructive", "archives", "oeuvres indisponibles", "folklore", "memoire collective", "guerre informationnelle"]
         },
         {
           "id": "fiche-memento-droits",
-          "title": "Fiche élève — Mémento : Droits citoyens numériques (BE / UE)",
+          "title": "Fiche outil — Mémento : Droits citoyens numériques (BE / UE)",
           "shortTitle": "10. Mémento Droits (RGPD, AI Act, DSA)",
           "file": "content/fiches/10-memento-droits-citoyens-numeriques.md",
-          "badge": "Élèves",
+          "badge": "Outil",
           "badgeType": "student",
           "duration": "Aide-mémoire",
           "projectable": true,
           "publicStudent": true,
-          "tags": ["fiche eleve", "projetable", "memento", "rgpd", "ai act", "dsa", "directive", "lanceurs d'alerte", "citoyens numeriques", "apd"]
+          "tags": ["fiche outil", "projetable", "memento", "rgpd", "ai act", "dsa", "directive", "lanceurs d'alerte", "citoyens numeriques", "apd"]
         },
         {
           "id": "fiche-drapeaux-rouges",
-          "title": "Fiche élève — Débriefing : Drapeaux rouges & Conseil Numérique",
+          "title": "Fiche outil — Débriefing : Drapeaux rouges & Conseil Numérique",
           "shortTitle": "11. Débrief : Drapeaux rouges",
           "file": "content/fiches/03-grille-drapeaux-rouges-debrief.md",
           "badge": "Post-Jeu",
@@ -457,11 +457,11 @@
           "duration": "Projetable (Post-jeu)",
           "projectable": true,
           "publicStudent": false,
-          "tags": ["fiche eleve", "projetable", "debriefing", "drapeaux rouges", "conseil numerique", "post-jeu"]
+          "tags": ["fiche outil", "projetable", "debriefing", "drapeaux rouges", "conseil numerique", "post-jeu"]
         },
         {
           "id": "fiche-4-responsabilites",
-          "title": "Fiche élève — Débriefing : Le procès des 4 responsabilités",
+          "title": "Fiche outil — Débriefing : Le procès des 4 responsabilités",
           "shortTitle": "12. Débrief : 4 Responsabilités",
           "file": "content/fiches/11-proces-des-4-responsabilites-debrief.md",
           "badge": "Post-Jeu",
@@ -469,25 +469,7 @@
           "duration": "Projetable (Post-jeu)",
           "projectable": true,
           "publicStudent": false,
-          "tags": ["fiche eleve", "projetable", "debriefing", "4 responsabilites", "tribunal", "4e voie", "noo", "kernel", "ecole", "post-jeu"]
-        }
-      ]
-    },
-    {
-      "id": "edition",
-      "title": "Administration du site",
-      "icon": "settings",
-      "items": [
-        {
-          "id": "guide-edition",
-          "title": "Éditer les fichiers Markdown & publier",
-          "shortTitle": "Éditer les .md & GitHub Pages",
-          "file": "content/guide-edition.md",
-          "badge": "Docs",
-          "badgeType": "editorial",
-          "duration": "Guide rapide",
-          "projectable": false,
-          "tags": ["markdown", "edition", "github pages", "config", "manifest"]
+          "tags": ["fiche outil", "projetable", "debriefing", "4 responsabilites", "tribunal", "4e voie", "noo", "kernel", "structures", "post-jeu"]
         }
       ]
     }

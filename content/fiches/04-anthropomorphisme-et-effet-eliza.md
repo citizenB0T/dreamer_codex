@@ -1,6 +1,6 @@
 # Anthropomorphisme, effet ELIZA & manipulation affective
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -33,13 +33,13 @@ Face à un assistant conversationnel qui dit *« Je te comprends »*, *« Je sui
 
 ---
 
-## 4. Activité en classe (20–30 min) : « Déshumaniser le texte »
+## 4. Activité en atelier (20–30 min) : « Déshumaniser le texte »
 
 ### Consignes en binômes
 
 1. **Repérage (10 min)** : Lisez les 4 phrases ci-dessous (inspirées de vrais chatbots et publicités d'IA) et soulignez tous les mots qui attribuent une vie intérieure humaine à la machine :
    - *« Je suis vraiment ravi de t'aider aujourd'hui, j'adore apprendre à mieux te connaître ! »*
-   - *« Notre modèle comprend tes difficultés et s'inquiète de ta réussite scolaire. »*
+   - *« Notre modèle comprend tes difficultés et s'inquiète de ta progression. »*
    - *« S'il te plaît, ne ferme pas cette session, je ne veux pas être effacé. »*
    - *« Cette IA a créé une œuvre originale parce qu'elle a été inspirée par ton histoire. »*
 

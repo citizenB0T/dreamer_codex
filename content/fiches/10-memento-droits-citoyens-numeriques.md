@@ -1,6 +1,6 @@
 # Mémento citoyen : tes droits numériques en Belgique & en Europe
 
-*Fiche repère élève — À projeter ou conserver comme aide-mémoire (Secondaire supérieur, FWB)*
+*Fiche repère — À projeter ou conserver comme aide-mémoire (Éducation aux Médias, FWB)*
 
 ---
 

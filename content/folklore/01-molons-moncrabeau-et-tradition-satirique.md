@@ -5,7 +5,7 @@ Cette première notice de l'**Encyclopédie du folklore régional mobilisé** do
 > [!IMPORTANT] Pourquoi ce folklore est-il central dans le scénario ?
 > Dans DREAMER, la mémoire orale et l'esprit moqueur namurois deviennent à la fois un **trésor convoité** et un **code secret opérationnel** :
 > - **NOO (programme CHIMERA)** convoite ces traditions vivantes, dialectales et souvent absentes des corpus Web standards (allant jusqu'à la numérisation destructive du *Fonds Delbrouck*) — et accélère d'autant plus sa collecte que `n00bi` ne comprend pas le wallon qui a servi à chiffrer CODEX-0.
-> - **Le Kernel (Opération *Dubbelboos*)** emploie ce vocabulaire vernaculaire comme **jargon OPSEC** pour échapper aux filtres automatisés de Whitefield (serveurs `gw-chiripe`, `relay-chwan`, paquet `menterie-seed`, opérateurs `Molon-01/02`) avant que son aile radicale ne le détourne sur le terrain pour guider les élèves vers des *Leaks* internes *(voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))*.
+> - **Le Kernel (Opération *Dubbelboos*)** emploie ce vocabulaire vernaculaire comme **jargon OPSEC** pour échapper aux filtres automatisés de Whitefield (serveurs `gw-chiripe`, `relay-chwan`, paquet `menterie-seed`, opérateurs `Molon-01/02`) avant que son aile radicale ne le détourne sur le terrain pour guider les participant·e·s vers des *Leaks* internes *(voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore))*.
 
 ---
 
@@ -43,7 +43,7 @@ Chaque année, la Société Royale Moncrabeau organise le célèbre **concours a
 Dans le patrimoine oral, les récits satiriques et les expressions populaires mobilisés autour de Namur, la figure des **chwans** renvoie à l'univers des récits nocturnes, des surnoms facétieux et du bestiaire/folklore vernaculaire wallon — ce vocabulaire **endogène** immédiatement reconnaissable pour les initiés locaux, mais opaque pour un algorithme générique entraîné uniquement sur du français standard !
 
 > [!MJ] Usage OPSEC et terrain (Étape 4)
-> Dans le réseau du Kernel, **`relay-chwan`** désigne le serveur relais nocturne utilisé pour synchroniser les balises mobiles à l'abri des filtres de surveillance. En s'appuyant sur des figures comme les **Molons** et les **chwans**, l'enquête oblige les élèves à mobiliser une **culture locale vivante** (demander à un passant, lire une plaque, interroger la mémoire familiale ou une ressource régionale fiable) — illustrant en acte l'angle mort linguistique des grands modèles d'IA.
+> Dans le réseau du Kernel, **`relay-chwan`** désigne le serveur relais nocturne utilisé pour synchroniser les balises mobiles à l'abri des filtres de surveillance. En s'appuyant sur des figures comme les **Molons** et les **chwans**, l'enquête oblige les participant·e·s à mobiliser une **culture locale vivante** (demander à un passant, lire une plaque, interroger la mémoire familiale ou une ressource régionale fiable) — illustrant en acte l'angle mort linguistique des grands modèles d'IA.
 
 ---
 
@@ -60,7 +60,7 @@ Société royale littéraire fondée en **1909** pour la défense et l'illustrat
 
 ---
 
-## 4. Pistes d'exploitation en classe (MJ & EMI)
+## 4. Pistes d'exploitation en atelier (MJ & EMI)
 
 | Point d'ancrage folklorique | Usage narratif dans DREAMER | Question de réflexion à poser au débriefing |
 | :--- | :--- | :--- |

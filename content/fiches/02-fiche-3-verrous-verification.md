@@ -1,6 +1,6 @@
 # Lanceur d'alerte ou récit complotiste ?
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -21,7 +21,7 @@ Face à une vidéo virale, un tract anonyme, un fil sur les réseaux sociaux ou 
 
 ---
 
-## 2. Atelier : « La fabrique du doute » (50 minutes)
+## 2. Atelier : « La fabrique du doute » (45–60 minutes)
 
 **Objectif :** Repérer les mécanismes rhétoriques des récits complotistes et les distinguer du rôle légal d'un lanceur d'alerte.
 

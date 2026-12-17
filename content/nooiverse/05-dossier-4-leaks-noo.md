@@ -3,7 +3,7 @@
 Ces **4 documents diégétiques** (volontairement datés au **jour/mois sans année** pour rester rejouables chaque année) sont débloqués sur le terrain à Namur (Étape 4) ou analysés lors du débriefing (Étape 5).
 
 > [!MJ] Clé pédagogique de lecture
-> **Les 3 premiers documents accablent NOO et Whitefield** (numérisation destructive, collecte intrusive sur mineurs, projet discret **`NOO²` / « nounou »**), tandis que **le 4e révèle aux élèves attentifs que Le Kernel aussi** détourne leurs téléphones comme chevaux de Troie.
+> **Les 3 premiers documents accablent NOO et Whitefield** (numérisation destructive, collecte intrusive sur mineurs, projet discret **`NOO²` / « nounou »**), tandis que **le 4e révèle aux participant·e·s attentifs que Le Kernel aussi** détourne leurs téléphones comme chevaux de Troie.
 
 ---
 

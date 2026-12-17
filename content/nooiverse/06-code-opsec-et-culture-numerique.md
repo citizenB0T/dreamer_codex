@@ -17,7 +17,7 @@ Dans le Nooiverse, le recours des `m0l0ns` (Le Kernel) au folklore wallon **n'es
 | **OPSEC** | Pratiques protégeant la discrétion d'une opération (identité, outils, langage). | Grades discrets (`Guetteur`, `Sapeur`, `Fifre`), *cant* wallon et serveurs locaux. | La sécurité est autant **linguistique et humaine** que technique. |
 | **DLP & filtrage sémantique** | Logiciels scannant mails et réseaux pour repérer des mots suspects. | Laisse passer *batterie aux champs* ou *crahia* car `n00bi` ignore ce dialecte ([Leak #04](#/nooiverse-leaks#leak-04-rapport-dincident-technique-thomas-lemaire)). | **Angles morts culturels et linguistiques des IA** ([Module 3](#/emi-module-3)). |
 | **Ransomware** | Logiciel chiffrant les fichiers d'une organisation pour obtenir un levier de pression. | **`bout-a-tot.bin`**, déclenché via le tunnel VPN du huis clos SOLO sur CODEX-0. | **Lanceur d'alerte légal** vs **cybercriminalité** ([Module 4](#/emi-module-4)). |
-| **Faille *supply chain*** | Intrusion glissée en amont dans un logiciel légitime ou sa mise à jour. | **`matelote.sync`**, caché dans `n00bi` pour détourner les appareils scolaires. | Responsabilité d'audit de l'école ([Module 2](#/emi-module-2), [Module 3](#/emi-module-3)). |
+| **Faille *supply chain*** | Intrusion glissée en amont dans un logiciel légitime ou sa mise à jour. | **`matelote.sync`**, caché dans `n00bi` pour détourner les appareils des testeurs. | Responsabilité d'audit des structures d'accueil ([Module 2](#/emi-module-2), [Module 3](#/emi-module-3)). |
 | **Proxy / VPN** | Faire transiter un trafic par un appareil tiers ou un tunnel chiffré pour contourner un pare-feu. | `VPN NOO-TEST` (SOLO) et `passe-pied.sh` vers `gw-chiripe` / `relay-chwan` (DIRIGÉE). | Vigilance face aux autorisations d'apps et de sessions. |
 | **Dérivation de *passphrase*** | Transformer une phrase longue en clé cryptographique robuste (incassable si absente du Web). | Clé de `bout-a-tot.bin` tirée de textes wallons non indexés (*Fonds Delbrouck*, *Guetteur Wallon*). | Valeur des **savoirs rares non numérisés** ([Fiche 09](#/fiche-patrimoine-folklore)). |
 | ***Data Poisoning* & *Backdoor*** | Injecter de fausses données dans l'entraînement d'une IA pour fausser ses réponses. | **`menterie-seed`** (Option B *Poison Pill*) mêlant vraies archives et fictions. | Intégrité de la *data supply chain* ([Fiche 07](#/fiche-deepfakes-securite)). |
@@ -37,7 +37,7 @@ Dans le Nooiverse, le recours des `m0l0ns` (Le Kernel) au folklore wallon **n'es
 
 ## 3. Pont rapide vers les ateliers EMI
 
-| Ce qui a marqué le groupe | Atelier & Fiche élève prêts à l'emploi |
+| Ce qui a marqué le groupe | Atelier & Fiche outil prêts à l'emploi |
 | :--- | :--- |
 | Écart entre `www.noo.be`, le pivot jeunes (`n00bi` / `NOO²`) et Whitefield | [Module 1](#/emi-module-1) • [Fiches 01](#/fiche-tech-ia), [03](#/fiche-anthropomorphisme) & [04](#/fiche-ecologie-souverainete) |
 | Destruction du *Fonds Delbrouck* & collecte orale gratuite | [Module 2](#/emi-module-2) • [Fiches 05](#/fiche-vie-privee-edtech) & [09](#/fiche-patrimoine-folklore) |

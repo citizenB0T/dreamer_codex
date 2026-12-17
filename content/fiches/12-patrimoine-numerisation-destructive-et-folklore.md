@@ -1,6 +1,6 @@
 # Patrimoine culturel, Numérisation destructive & Instrumentalisation du folklore
 
-*Fiche outil élève — Éducation aux Médias et Citoyenneté numérique (Secondaire supérieur)*
+*Fiche outil — Éducation aux Médias et Citoyenneté numérique (FWB)*
 
 ---
 
@@ -13,7 +13,7 @@ La **numérisation destructive** consiste à découper ou détruire l'exemplaire
 | Critère | Numérisation patrimoniale publique *(ex. Neptun UNamur, Numériques.be, KBR Belgica)* | Numérisation extractive / destructive privée |
 | :--- | :--- | :--- |
 | **Sort du document original** | Préservé, restauré et conservé dans un dépôt d'archives ou un musée. | Risque de détérioration, de découpe ou de destruction de l'original physique. |
-| **Accès au savoir** | Ouvert au public, aux chercheurs et aux écoles comme **bien commun**. | Capté en exclusivité dans un dataset propriétaire pour entraîner une IA commerciale. |
+| **Accès au savoir** | Ouvert au public, aux chercheurs et aux associations comme **bien commun**. | Capté en exclusivité dans un dataset propriétaire pour entraîner une IA commerciale. |
 | **Respect des auteurs & sources** | Traçabilité, citation des auteurs et respect du cadre légal du patrimoine. | Moissonnage opaque sans consentement ni attribution des communautés locales. |
 
 ---
@@ -28,7 +28,7 @@ Le folklore local (légendes, personnages satiriques, fêtes, expressions en lan
 
 ---
 
-## 3. Atelier en classe (30–40 min) : « Protéger notre mémoire collective »
+## 3. Atelier en groupe (30–40 min) : « Protéger notre mémoire collective »
 
 ### Étape 1 — Étude de cas en petits groupes (20 min)
 Imaginez qu'une entreprise privée propose gratuitement à votre commune de **numériser toutes les archives locales** (journaux anciens, chansons en wallon, photos des fêtes et récits des aînés) en échange d'un accès exclusif de 10 ans pour entraîner son modèle d'IA.

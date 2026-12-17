@@ -1,19 +1,19 @@
-# Module 1 — Décoder le discours Tech & IA (50 min)
+# Module 1 — Décoder le discours Tech & IA (45–60 min)
 
-> [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
-> - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans) — sans prérequis technique.
-> - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [01. Grille « Décoder le discours Tech & IA »](#/fiche-tech-ia), [03. Anthropomorphisme & effet ELIZA](#/fiche-anthropomorphisme) et [04. Écologie de l'IA & Souveraineté numérique](#/fiche-ecologie-souverainete).
+> [!HORSJEU] Séquence EMI (Hors-Jeu)
+> - **Public :** Jeunes (15–18 ans) & tout public (FWB) — sans prérequis technique.
+> - **Durée :** 1 atelier (**45 à 60 minutes**).
+> - **Fiches outils projetables :** [01. Grille « Décoder le discours Tech & IA »](#/fiche-tech-ia), [03. Anthropomorphisme & effet ELIZA](#/fiche-anthropomorphisme) et [04. Écologie de l'IA & Souveraineté numérique](#/fiche-ecologie-souverainete).
 > - **Référentiels mobilisés :** CSEM (*L'éducation aux médias et l'IA*), Média Animation ASBL (2026), UNESCO (*Compétences en IA pour les apprenants*), Conseil de l'Europe (domaine Éducation aux médias).
 
 ---
 
 ## 1. Pont entre le jeu DREAMER et les enjeux réels
 
-Ce module réactive **trois encadrés clés** du scénario vécu par vos élèves :
+Ce module réactive **trois encadrés clés** du scénario vécu par votre groupe :
 
 > [!EMI] 1. Anthropomorphisme, effet ELIZA & délégation du *care* auprès des jeunes
-> - **Dans DREAMER :** Le ton chaleureux et faussement amical de `n00bi` en classe (*« je te comprends »*, *« aide-moi à mieux te connaître »*) ainsi que les plans discrets du projet **`NOO²` (« nounou »)** — un compagnon IA de garde d'enfants en bas âge entrevu dans le **[Leak #03](#/nooiverse-leaks#leak-03-note-confidentielle-du-board-whitefield-inc-dad)** — conçus pour abaisser la vigilance critique des jeunes et des familles.
+> - **Dans DREAMER :** Le ton chaleureux et faussement amical de `n00bi` en séance (*« je te comprends »*, *« aide-moi à mieux te connaître »*) ainsi que les plans discrets du projet **`NOO²` (« nounou »)** — un compagnon IA de garde d'enfants en bas âge entrevu dans le **[Leak #03](#/nooiverse-leaks#leak-03-note-confidentielle-du-board-whitefield-inc-dad)** — conçus pour abaisser la vigilance critique des jeunes et des familles.
 > - **Enjeux réels :** Pourquoi le cerveau humain attribue-t-il spontanément des intentions ou de l'empathie à un agent conversationnel (**effet ELIZA**, Joseph Weizenbaum) ? Jusqu'où est-il risqué de déléguer l'accompagnement éducatif ou la vigilance domestique à un avatar IA dépourvu de conscience et de sens du danger réel (à illustrer avec le test viral relaté par [LADbible](https://www.ladbible.com/technology/ai-chatbot-house-fire-test-youtube-273499-20261216) où des chatbots vidéo chargés de « surveiller » une pièce restent passifs face à un incendie simulé) ?
 
 > [!EMI] 2. Sobriété numérique, Greenwashing & Ethics-Washing
@@ -28,19 +28,19 @@ Ce module réactive **trois encadrés clés** du scénario vécu par vos élève
 
 ## 2. Outil de référence : Grille « Décoder le discours Tech & IA »
 
-Projetez la [Fiche élève — Grille « Décoder le discours Tech & IA »](#/fiche-tech-ia) pour analyser collectivement le langage utilisé par NOO (et par les vraies entreprises d'IA) :
+Projetez la [Fiche outil — Grille « Décoder le discours Tech & IA »](#/fiche-tech-ia) pour analyser collectivement le langage utilisé par NOO (et par les vraies entreprises d'IA) :
 
-| Ce que l'entreprise dit (Discours) | Ce qu'il faut questionner (Esprit critique) | Activité éclair en classe (10 min) |
+| Ce que l'entreprise dit (Discours) | Ce qu'il faut questionner (Esprit critique) | Activité éclair en atelier (10 min) |
 | :--- | :--- | :--- |
 | **« Notre IA comprend, réfléchit et crée. »** *(Anthropomorphisme)* | Une machine calcule des probabilités statistiques ; elle n'a ni conscience ni intention. | Surligner dans un communiqué de presse (ou un texte de `n00bi`) tous les verbes humains attribués au logiciel et les remplacer par *« calcule »* ou *« génère statistiquement »*. |
 | **« Une solution écologique et éthique. »** *(Green & Ethics-Washing)* | Quel est le coût réel en eau et en électricité des centres de données ? Qui a étiqueté les données ? Quelle loi contraignante s'applique vraiment ? | Comparer une publicité d'une grande entreprise tech avec un chiffre clé sur la consommation des data centers ou sur les travailleurs du clic. |
-| **« L'IA est inévitable, adaptez-vous. »** *(Solutionnisme technologique)* | Qui décide de l'usage de cet outil ? Répond-il à un vrai besoin social/scolaire ou à un intérêt commercial ? Qui finance derrière la vitrine ? | Débat mouvant : *« Faut-il automatiser l'évaluation des copies scolaires ? »* (Identifier les gagnants et les perdants). |
+| **« L'IA est inévitable, adaptez-vous. »** *(Solutionnisme technologique)* | Qui décide de l'usage de cet outil ? Répond-il à un vrai besoin social ou à un intérêt commercial ? Qui finance derrière la vitrine ? | Débat mouvant : *« Faut-il déléguer l'accompagnement des jeunes ou la sélection de candidatures à une IA ? »* (Identifier les gagnants et les perdants). |
 
 ---
 
-## 3. Scénario clé en main (50 minutes) : L'atelier « Rédacteur en chef »
+## 3. Scénario clé en main (45–60 minutes) : L'atelier « Rédacteur en chef »
 
-Directement issu du *Kit pédagogique EMI & Citoyenneté numérique*, cet atelier permet aux élèves de passer du cas fictif de NOO à la presse et à la communication réelle des Big Tech.
+Directement issu du *Kit EMI & Citoyenneté numérique*, cet atelier permet aux participant·e·s de passer du cas fictif de NOO à la presse et à la communication réelle des Big Tech.
 
 ### Objectif
 Comprendre concrètement l'écart entre **communication marketing** (communiqués de lancement, conférences) et **réalité technique, environnementale et juridique** (*System Cards*, enquêtes journalistiques).

@@ -3,7 +3,7 @@
 Un **ARG** (*Alternate Reality Game*, ou **jeu en réalité alternée**) est une **fiction interactive et transmédia qui utilise le monde réel comme plateau de jeu**.
 
 À la différence d'un jeu vidéo classique :
-- le participant **ne contrôle pas un avatar** : il joue son propre rôle de citoyen ou d'élève ;
+- le participant **ne contrôle pas un avatar** : il joue son propre rôle de citoyen ou de jeune participant·e ;
 - le récit se déploie sur des supports ordinaires du quotidien (site web d'entreprise, assistant IA, flyers papier, courriels, parcours mobile dans les rues de Namur) ;
 - l'immersion reste réaliste pendant le jeu avant une **levée explicite et bienveillante du rideau** au moment du débriefing.
 
@@ -17,8 +17,8 @@ Un **ARG** (*Alternate Reality Game*, ou **jeu en réalité alternée**) est une
 | :--- | :--- | :--- |
 | **Transmédia** | Récit distribué sur plusieurs supports complémentaires (web, papier, mobile, espace public). | Le site `www.noo.be`, l'assistant `n00bi`, les flyers, les rues de Namur et ce portail **CODEX**. |
 | **Unfiction** | Fiction présentée avec les codes du réel sur des médias ordinaires ; l'ARG en est la forme participative. | Les mentions légales, articles de presse, bilans RSE et rapports d'incident internes de NOO. |
-| **TINAG** *(This Is Not A Game)* | Règle historique : tant que le jeu dure, il ne clame pas « ceci est un jeu » afin de préserver la vraisemblance. | En classe, l'éducateur présente sobrement `n00bi` comme un pilote EdTech à tester. |
-| **Suspension consentie de l'incrédulité** | Posture où même un participant qui devine la mise en scène choisit de « jouer le jeu » jusqu'au bout. | Permet à l'expérience de rester pleinement efficace même si un élève repère vite que NOO est fictif. |
+| **TINAG** *(This Is Not A Game)* | Règle historique : tant que le jeu dure, il ne clame pas « ceci est un jeu » afin de préserver la vraisemblance. | En séance, l'animateur·rice présente sobrement `n00bi` comme un pilote EdTech à tester. |
+| **Suspension consentie de l'incrédulité** | Posture où même un participant qui devine la mise en scène choisit de « jouer le jeu » jusqu'au bout. | Permet à l'expérience de rester pleinement efficace même si un·e participant·e repère vite que NOO est fictif. |
 
 ### 2. Entrée, indices & enquête
 
@@ -35,8 +35,8 @@ Un **ARG** (*Alternate Reality Game*, ou **jeu en réalité alternée**) est une
 
 | Terme | Signification simple | Exemple concret dans DREAMER |
 | :--- | :--- | :--- |
-| **Puppet Master** *(Maître du Jeu / MJ)* | Personne qui orchestre le rythme en coulisses et veille à la sécurité émotionnelle du groupe. | L'enseignant ou l'animateur jeunesse, outillé pas à pas dans le [Manuel MJ](#/mj-comprendre-arg). |
-| **Intelligence collective** *(Hive Mind)* | Capacité d'un groupe à croiser ses trouvailles et résoudre ensemble un problème complexe. | Mise en commun des captures en classe, débats à Namur et échanges intergénérationnels. |
+| **Puppet Master** *(Maître du Jeu / MJ)* | Personne qui orchestre le rythme en coulisses et veille à la sécurité émotionnelle du groupe. | L'animateur·rice jeunesse ou médiateur·rice, outillé·e pas à pas dans le [Manuel MJ](#/mj-comprendre-arg). |
+| **Intelligence collective** *(Hive Mind)* | Capacité d'un groupe à croiser ses trouvailles et résoudre ensemble un problème complexe. | Mise en commun des captures en atelier, débats à Namur et échanges intergénérationnels. |
 | **In-Game / Hors-Jeu** *(IG / OOG)* | Frontière nette entre les phases immergées (*In-Game*) et les séances d'analyse explicite (*Hors-Jeu*). | Étapes 1 à 4 en *In-Game* → Étape 5 et 4 modules EMI 100 % *Hors-Jeu*. |
 | **Briser le quatrième mur** | Moment assumé où le rideau tombe pour rassurer les participants et ancrer les apprentissages. | La page autonome **[La Menterie (`/menterie/`)](../menterie/)** (SOLO) ou le débriefing complet de l'[Étape 5](#/emi-etape-5-debrief). |
 

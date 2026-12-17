@@ -13,7 +13,7 @@ L'ARG **DREAMER** existe sous **deux formes articulées** :
 | Mode | Public & accès | Comment ça fonctionne ? |
 | :--- | :--- | :--- |
 | **Expérience SOLO** *(ce que vous venez de parcourir)* | **Grand public**, accessible librement en ligne en continu. | Conçue comme un **dispositif de *huis clos numérique*** (qui sert aussi de **préquelle** à l'univers DREAMER), elle vous plonge en autonomie dans la vitrine fictive de **NOO** (`www.noo.be`) — promesse d'« IA locale bienveillante », collecte cavalière de données et engrenage interactif simulé — pour déclencher le doute, la vérification et le recul critique. |
-| **Expérience DIRIGÉE** | **Classes de secondaire, maisons de jeunesse, ateliers** ou tout cadre disposant d'un temps long et d'un éducateur-Maître du Jeu. | Prend la suite de cette expérience avec l'accompagnement d'un éducateur afin d'aborder la désinformation de manière **responsable et prudente** (sans risquer de devenir soi-même un vecteur de propagande). Elle se déploie en **4 étapes immersives** (incluant une expérience sur le terrain à Namur colocalisée avec le **Printemps des Sciences**), suivies d'un débriefing complet hors-jeu. |
+| **Expérience DIRIGÉE** | **Maisons de jeunesse, bibliothèques, centres culturels, associations, ateliers** ou tout cadre disposant d'un temps long et d'un·e animateur·rice-Maître du Jeu. | Prend la suite de cette expérience avec l'accompagnement d'un·e animateur·rice afin d'aborder la désinformation de manière **responsable et prudente** (sans risquer de devenir soi-même un vecteur de propagande). Elle se déploie en **4 étapes immersives** (incluant une expérience sur le terrain à Namur colocalisée avec le **Printemps des Sciences**), suivies d'un débriefing complet hors-jeu. |
 
 ---
 
@@ -45,8 +45,8 @@ Le **CODEX** (*COntenu Descriptif et Éducatif lié à l'eXpérience*) met gratu
 
 ---
 
-## Vous êtes enseignant·e, animateur·rice ou éducateur·rice ?
+## Vous animez un groupe ou une structure d'éducation aux médias ?
 
-Vous souhaitez mener l'**Expérience DIRIGÉE** du Projet DREAMER dans votre école secondaire, votre **maison de jeunesse**, votre bibliothèque ou votre atelier d'éducation aux médias ?
+Vous souhaitez mener l'**Expérience DIRIGÉE** du Projet DREAMER dans votre **maison de jeunesse**, votre bibliothèque, votre centre culturel, votre association ou votre atelier d'éducation aux médias ?
 
-Le portail **[CODEX — Espace Éducateur / Maître du Jeu](../restricted/)** rassemble le manuel complet d'animation, les conduites de séances, la gestion des imprévus, l'encyclopédie du folklore namurois et les modules pédagogiques clés en main (accès protégé par code pour éviter de dévoiler le scénario aux participants).
+Le portail **[CODEX — Espace Maître du Jeu](../restricted/)** rassemble le manuel complet d'animation, les conduites de séances, la gestion des imprévus, l'encyclopédie du folklore namurois et les modules EMI clés en main (accès protégé par code pour éviter de dévoiler le scénario aux participant·e·s).

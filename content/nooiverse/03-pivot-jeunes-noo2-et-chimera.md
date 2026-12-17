@@ -14,7 +14,7 @@ Pourquoi la controverse autour de **NOO** bascule-t-elle d'un simple débat tech
 > [!EMI] Clin d'œil subtil au réel : jusqu'où déléguer le *care* à une IA ?
 > Dans le **Leak #03**, Eleanor Vance demande froidement de « lisser avant la démo investisseurs » des échecs de latence observés lors de **tests caméra d'urgence domestique (scénarios fumée/flamme en pièce sans surveillance)**.  
 > C'est un écho direct au test viral relaté par [LADbible](https://www.ladbible.com/technology/ai-chatbot-house-fire-test-youtube-273499-20261216) (expérience de Goose Wayne), où des chatbots vidéo hyperréalistes censés « garder » une pièce réagissent avec un détachement dystopique face à un incendie simulé.  
-> **En classe ([Module 1](#/emi-module-1) & [Module 2](#/emi-module-2)) :** un levier redoutable pour débattre de l'anthropomorphisme, de la responsabilité humaine et du statut « haut risque » de l'éducation dans l'**AI Act**.
+> **En atelier ([Module 1](#/emi-module-1) & [Module 2](#/emi-module-2)) :** un levier redoutable pour débattre de l'anthropomorphisme, de la responsabilité humaine et du statut « haut risque » de l'éducation dans l'**AI Act**.
 
 ---
 
@@ -27,7 +27,7 @@ Parce que `n00bi` échoue à décoder le jargon wallon des `m0l0ns` (et pour ver
 | **1. Le « Fonds Delbrouck »** *(archives d'après-guerre)* | 42 cahiers manuscrits (proverbes, chansons wallonnes, menteries de Salzinnes, Bomel, Jambes et Saint-Servais). | Rachat discret via la société-écran *Noosphere Heritage BV*, déreliure au massicot et **mise au pilon des originaux** ([Leak #01](#/nooiverse-leaks#leak-01-bordereau-chimera-fonds-delbrouck)). | **Numérisation destructive** & disparition irréversible de sources uniques ([Fiche 09](#/fiche-patrimoine-folklore)). |
 | **2. Bandes des Bateliers de Sambre-et-Meuse** | Cassettes audio d'anciens mariniers et éclusiers (argot fluvial, toponymie des berges, récits de crues). | Offre de « sauvegarde gratuite » assortie d'une clause cachée de cession exclusive des droits d'entraînement. | Captation de la mémoire orale et œuvres indisponibles. |
 | **3. Tirages confidentiels & placards de fêtes** | Livrets rares des **40 Molons**, programmes de l'**Échasse d'Or**, bulletins de l'Entre-Sambre-et-Meuse absents du Web. | Rafle chez les bouquinistes wallons pour retirer les originaux du marché secondaire. | Privatisation commerciale vs portails publics ouverts (*Neptun*, *Numériques.be*, *KBR* — [Sources](#/folklore-sources)). |
-| **4. La « Moisson scolaire » via `n00bi`** | Expressions familiales, légendes de quartier et récits de grands-parents recueillis par les élèves (Étapes 2 & 4). | Gamification par concours scolaire et missions mobiles à Namur sans consentement éclairé ni rémunération. | ***Digital Labor*** de mineurs déguisé en activité EdTech ([Module 2](#/emi-module-2)). |
+| **4. La « Moisson jeunesse » via `n00bi`** | Expressions familiales, légendes de quartier et récits de grands-parents recueillis par les participant·e·s (Étapes 2 & 4). | Gamification par concours et missions mobiles à Namur sans consentement éclairé ni rémunération. | ***Digital Labor*** de mineurs déguisé en activité EdTech ([Module 2](#/emi-module-2)). |
 
 ---
 

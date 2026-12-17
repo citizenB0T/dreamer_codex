@@ -1,9 +1,9 @@
-# Module 4 — Complotisme, mouvances ambiguës & lanceurs d'alerte (50 min)
+# Module 4 — Complotisme, mouvances ambiguës & lanceurs d'alerte (45–60 min)
 
-> [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
-> - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans) — sans prérequis technique.
-> - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [02. 3 Verrous de vérification & Fabrique du doute](#/fiche-3-verrous), [08. Complotisme, Fatigue info, Lanceurs d'alerte & Open Source](#/fiche-complotisme-fatigue-opensource), [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) et [10. Mémento Droits citoyens numériques](#/fiche-memento-droits).
+> [!HORSJEU] Séquence EMI (Hors-Jeu)
+> - **Public :** Jeunes (15–18 ans) & tout public (FWB) — sans prérequis technique.
+> - **Durée :** 1 atelier (**45 à 60 minutes**).
+> - **Fiches outils projetables :** [02. 3 Verrous de vérification & Fabrique du doute](#/fiche-3-verrous), [08. Complotisme, Fatigue info, Lanceurs d'alerte & Open Source](#/fiche-complotisme-fatigue-opensource), [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) et [10. Mémento Droits citoyens numériques](#/fiche-memento-droits).
 > - **Référentiels mobilisés :** CSEM (*theoriesducomplot.be*), Stanford COR (*Lecture latérale*), Directive UE 2019/1937 & FIRM-IFDH (Belgique — lanceurs d'alerte), CLEMI, Académies de Montpellier & Toulouse.
 
 ---
@@ -21,7 +21,7 @@ Ce module s'attaque au cœur de l'**Opération *Dubbelboos*** menée par Le Kern
 > - **Enjeux réels :** Qu'est-ce qui distingue **juridiquement et méthodologiquement** un véritable lanceur d'alerte (protégé par la **Directive UE 2019/1937** et les lois belges 2022–2023) d'un collectif clandestin qui se radicalise ? Comment une cause légitime peut-elle dériver lorsqu'elle abandonne la transparence et le droit ?
 
 > [!EMI] 3. Fatigue informationnelle & cynisme numérique
-> - **Dans DREAMER :** Pris entre les mensonges marketing de NOO et les manipulations du Kernel, certains élèves concluent : *« De toute façon tout est faux, on ne peut plus croire personne ! »*
+> - **Dans DREAMER :** Pris entre les mensonges marketing de NOO et les manipulations du Kernel, certains participant·e·s concluent : *« De toute façon tout est faux, on ne peut plus croire personne ! »*
 > - **Enjeux réels :** Comment éviter que l'esprit critique ne glisse vers la **fatigue informationnelle**, le relativisme généralisé ou le cynisme désabusé envers tous les médias et les institutions ?
 
 > [!EMI] 4. Code OPSEC, instrumentalisation du folklore & guerre informationnelle
@@ -32,7 +32,7 @@ Ce module s'attaque au cœur de l'**Opération *Dubbelboos*** menée par Le Kern
 
 ## 2. Outil réflexe : « Lanceur d'alerte ou récit complotiste ? » (Les 3 verrous)
 
-Projetez la [Fiche élève — 3 Verrous de vérification](#/fiche-3-verrous) pour donner aux élèves une méthode concrète **avant** tout débat stérile sur le fond d'une vidéo virale ou d'un fil « révélation » :
+Projetez la [Fiche outil — 3 Verrous de vérification](#/fiche-3-verrous) pour donner aux participant·e·s une méthode concrète **avant** tout débat stérile sur le fond d'une vidéo virale ou d'un fil « révélation » :
 
 1. **Verrou 1 — L'identité (*Qui parle ?*)**
    - *Feu vert :* La personne est identifiable (ou protégée par une rédaction journalistique reconnue) et assume une responsabilité juridique.
@@ -45,9 +45,9 @@ Projetez la [Fiche élève — 3 Verrous de vérification](#/fiche-3-verrous) po
 
 ---
 
-## 3. Scénario clé en main (50 minutes) : « La fabrique du doute »
+## 3. Scénario clé en main (45–60 minutes) : « La fabrique du doute »
 
-Issu du *Kit pédagogique EMI & Citoyenneté numérique*, cet atelier déconstruit les ressorts rhétoriques du complotisme **par l'humour et la pratique**, sans jamais braquer ni stigmatiser les élèves.
+Issu du *Kit EMI & Citoyenneté numérique*, cet atelier déconstruit les ressorts rhétoriques du complotisme **par l'humour et la pratique**, sans jamais braquer ni stigmatiser les participant·e·s.
 
 ### Objectif
 Repérer soi-même les mécanismes rhétoriques et les biais cognitifs des mouvements complotistes, puis les différencier du cadre légal des lanceurs d'alerte.
@@ -55,15 +55,15 @@ Repérer soi-même les mécanismes rhétoriques et les biais cognitifs des mouve
 ### Déroulé pas à pas
 
 1. **Mise en situation créative (15 min)**
-   - Par groupes de 4, les élèves inventent une **théorie du complot volontairement absurde** (ex. *« Les pigeons sont des drones de surveillance rechargés sur les lignes électriques »* ou *« Les distributeurs de l'école collectent notre ADN »*).
+   - Par équipes de 4, les participant·e·s inventent une **théorie du complot volontairement absurde** (ex. *« Les pigeons sont des drones de surveillance rechargés sur les lignes électriques »* ou *« Les distributeurs de boissons collectent notre ADN »*).
    - **3 ingrédients obligatoires** (identiques à ceux utilisés par Le Kernel dans DREAMER !) :
      1. Un **ennemi caché** (qui s'appuie sur un petit fait réel banal) ;
      2. Une **« preuve » visuelle ou chiffrée détournée** (fausse corrélation) ;
      3. Un **appel émotionnel à « ouvrir les yeux »** ou à « faire ses propres recherches ».
 
 2. **Présentation croisée & décodage des biais (20 min)**
-   - Chaque groupe pitche son argumentaire en 2 minutes avec le plus grand sérieux possible.
-   - Le reste de la classe identifie les **biais cognitifs** activés (biais de confirmation, illusion de corrélation, effet de dévoilement, appel à la peur) et applique les **3 verrous de vérification** pour démonter l'histoire en 30 secondes.
+   - Chaque équipe pitche son argumentaire en 2 minutes avec le plus grand sérieux possible.
+   - Le reste du groupe identifie les **biais cognitifs** activés (biais de confirmation, illusion de corrélation, effet de dévoilement, appel à la peur) et applique les **3 verrous de vérification** pour démonter l'histoire en 30 secondes.
 
 3. **Transfert vers le réel & statut du lanceur d'alerte (15 min)**
    - Faites le lien explicite entre l'exercice, **Le Kernel** dans DREAMER et des phénomènes réels documentés (mouvance **QAnon**, faux lanceurs d'alerte sur TikTok/X, réseaux de désinformation).
@@ -75,9 +75,9 @@ Repérer soi-même les mécanismes rhétoriques et les biais cognitifs des mouve
 
 ---
 
-## 4. Ressources clés pour l'enseignant
+## 4. Ressources clés pour l'animateur·rice
 
-- **CSEM (Belgique)** — Outil interactif [*« Théories du complot, ressorts et mécanismes »* (`theoriesducomplot.be`)](https://www.theoriesducomplot.be) : 14 capsules thématiques, 6 exercices et livret pédagogique conçu pour le secondaire belge.
+- **CSEM (Belgique)** — Outil interactif [*« Théories du complot, ressorts et mécanismes »* (`theoriesducomplot.be`)](https://www.theoriesducomplot.be) : 14 capsules thématiques, 6 exercices et livret d'accompagnement conçu en Belgique francophone.
 - **Institut Fédéral des Droits Humains (FIRM-IFDH — Belgique)** — Dossier *« Législation concernant les lanceurs d'alerte »* : synthèse claire des lois belges transposant la **Directive (UE) 2019/1937**.
 - **Stanford History Education Group / Digital Inquiry Group** — *Civic Online Reasoning (COR)* : référence mondiale sur la **lecture latérale** (*lateral reading*).
 - **Gérald Bronner (2013 & 2021)** — *La Démocratie des crédules* & *Apocalypse cognitive* (PUF) : analyse des biais cognitifs et du coût cognitif de la vérification.

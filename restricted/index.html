@@ -6,12 +6,12 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="googlebot" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>Espace Enseignant — Accès restreint</title>
+  <title>Espace Maître du Jeu (MJ) — Accès restreint</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D3557'/%3E%3Cpath d='M9 10h6.5c3.6 0 6.5 2.6 6.5 6s-2.9 6-6.5 6H9V10zm3.2 2.8v6.4h3.1c2 0 3.4-1.3 3.4-3.2s-1.4-3.2-3.4-3.2h-3.1z' fill='%23FAF9F6'/%3E%3Ccircle cx='24' cy='9' r='2.5' fill='%23D97706'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
 <body data-locked="true">
-  <!-- Écran d'accueil : Accès direct Fiches Élèves + Accès Enseignant (anti-spoiler) -->
+  <!-- Écran d'accueil : Accès direct Fiches Outils EMI + Accès Maître du Jeu (anti-spoiler) -->
   <section id="teacher-gate" class="gate-screen" aria-labelledby="gate-title">
     <header class="gate-masthead">
       <span class="home-hero-pill">Éducation aux Médias &amp; Citoyenneté numérique • FWB</span>
@@ -32,15 +32,15 @@
             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
           </svg>
         </div>
-        <p class="gate-kicker">Accès réservé à l'équipe éducative</p>
-        <h1 id="gate-title" class="gate-title">Espace Enseignant</h1>
+        <p class="gate-kicker">Accès réservé à l'équipe d'animation</p>
+        <h1 id="gate-title" class="gate-title">Espace Maître du Jeu (MJ)</h1>
         <p class="gate-lead">
-          Cette section contient les consignes d'animation et les supports de préparation destinés aux enseignants.
-          Si vous êtes élève, utilisez plutôt l'accès libre aux fiches outils ci-contre.
+          Cette section contient les consignes d'animation, les coulisses du Nooiverse et les supports de préparation destinés aux animateur·rices.
+          Si vous êtes participant·e, utilisez plutôt l'accès libre aux fiches outils ci-contre.
         </p>
 
         <form id="gate-form" class="gate-form" novalidate>
-          <label for="gate-code-input" class="gate-label">Code d'accès enseignant</label>
+          <label for="gate-code-input" class="gate-label">Code d'accès Maître du Jeu</label>
           <div class="gate-input-row">
             <input
               id="gate-code-input"
@@ -54,7 +54,7 @@
           </div>
           <label class="gate-remember">
             <input id="gate-remember-checkbox" type="checkbox">
-            <span>Mémoriser sur cet appareil (déconseillé sur un poste partagé en classe)</span>
+            <span>Mémoriser sur cet appareil (déconseillé sur un poste partagé en atelier)</span>
           </label>
           <p id="gate-error" class="gate-error" role="alert" hidden></p>
         </form>
@@ -70,17 +70,17 @@
           </svg>
         </div>
         <p class="gate-kicker gate-kicker-student">Accès libre sans code</p>
-        <h2 id="gate-student-title" class="gate-title">Fiches Élèves (EMI)</h2>
+        <h2 id="gate-student-title" class="gate-title">Fiches Outils EMI</h2>
         <p class="gate-lead">
-          Ouvrez directement les grilles d'analyse et fiches d'ateliers d'Éducation aux Médias pour travailler en classe ou projeter au tableau.
+          Ouvrez directement les grilles d'analyse et fiches d'ateliers d'Éducation aux Médias pour travailler en groupe ou projeter en séance.
         </p>
 
         <div id="gate-student-sheets" class="gate-student-sheets">
-          <p class="gate-hint">Chargement des fiches élèves...</p>
+          <p class="gate-hint">Chargement des fiches outils...</p>
         </div>
 
         <p class="gate-hint">
-          Ces fiches sont 100 % publiques, imprimables en PDF et adaptées à la projection en classe.
+          Ces fiches sont 100 % publiques, imprimables en PDF et adaptées à la projection en atelier.
         </p>
       </div>
     </div>
@@ -97,37 +97,37 @@
     </div>
   </section>
 
-  <!-- Vue autonome sécurisée pour les Fiches Élèves (sans déverrouiller l'espace MJ) -->
+  <!-- Vue autonome sécurisée pour les Fiches Outils EMI (sans déverrouiller l'espace MJ) -->
   <div id="student-shell" class="student-shell" hidden>
     <header class="student-topbar">
       <div class="student-topbar-left">
         <button type="button" id="student-back-btn" class="btn btn-sm btn-ghost">← Accueil</button>
         <span class="student-topbar-divider" aria-hidden="true"></span>
-        <nav id="student-tabs" class="student-tabs" aria-label="Fiches élèves disponibles"></nav>
+        <nav id="student-tabs" class="student-tabs" aria-label="Fiches outils disponibles"></nav>
       </div>
       <div class="student-topbar-actions">
         <button type="button" id="student-projection-btn" class="btn btn-sm btn-ghost">Projeter</button>
         <button type="button" id="student-print-btn" class="btn btn-sm btn-ghost">Imprimer / PDF</button>
-        <button type="button" id="student-teacher-btn" class="btn btn-sm btn-outline">🔒 Espace Enseignant</button>
+        <button type="button" id="student-teacher-btn" class="btn btn-sm btn-outline">🔒 Espace MJ</button>
       </div>
     </header>
 
     <main class="student-main">
       <div class="print-header" aria-hidden="true">
         <span id="student-print-institution"></span>
-        <span>Fiche Élève — Éducation aux Médias</span>
+        <span>Fiche Outil — Éducation aux Médias</span>
       </div>
       <article class="article-container student-article">
         <div id="student-markdown-body" class="markdown-body">
-          <p class="loading-state">Chargement de la fiche élève...</p>
+          <p class="loading-state">Chargement de la fiche outil...</p>
         </div>
       </article>
     </main>
   </div>
 
-  <!-- Barre flottante visible uniquement en Mode Projection / Classe -->
+  <!-- Barre flottante visible uniquement en Mode Projection Groupe -->
   <div id="projection-bar" class="projection-bar" hidden>
-    <span class="projection-pill">Mode Projection Classe</span>
+    <span class="projection-pill">Mode Projection Groupe</span>
     <div class="projection-bar-actions">
       <button type="button" id="projection-print-btn" class="btn btn-sm btn-ghost">Imprimer / PDF</button>
       <button type="button" id="projection-exit-btn" class="btn btn-sm btn-primary">Quitter (Échap)</button>
@@ -175,7 +175,7 @@
       </div>
 
       <div class="topbar-actions">
-        <button type="button" id="projection-btn" class="btn btn-sm btn-ghost" title="Projeter une fiche en classe sans exposer l'interface MJ">
+        <button type="button" id="projection-btn" class="btn btn-sm btn-ghost" title="Projeter une fiche devant le groupe sans exposer l'interface MJ">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="3" width="20" height="14" rx="2"></rect>
             <line x1="8" y1="21" x2="16" y2="21"></line>
@@ -210,7 +210,7 @@
           </svg>
         </button>
 
-        <button type="button" id="lock-btn" class="icon-btn icon-btn-warn" aria-label="Verrouiller l'espace enseignant (Alt+L)" title="Verrouiller immédiatement (Alt+L)">
+        <button type="button" id="lock-btn" class="icon-btn icon-btn-warn" aria-label="Verrouiller l'espace Maître du Jeu (Alt+L)" title="Verrouiller immédiatement (Alt+L)">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="11" width="18" height="11" rx="2"></rect>
             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
@@ -251,7 +251,7 @@
         <section id="home-hero" class="home-hero" aria-label="Présentation du CODEX — Projet DREAMER" hidden>
           <div class="home-hero-stage">
             <div class="home-hero-content">
-              <span class="home-hero-pill">Portail Maître du Jeu &amp; EMI • Secondaire supérieur (FWB)</span>
+              <span class="home-hero-pill">Portail Maître du Jeu &amp; EMI • Ateliers jeunes &amp; tout public (FWB)</span>
               <h1 class="home-hero-title">
                 <span class="home-hero-codex">CODEX</span>
               </h1>
@@ -264,7 +264,7 @@
               <div class="home-hero-actions">
                 <a href="#/nooiverse-bible" class="btn btn-hero-primary">Bienvenue dans le Nooiverse →</a>
                 <a href="#/mj-comprendre-arg" class="btn btn-hero-secondary">Manuel MJ</a>
-                <a href="#/fiche-tech-ia" class="btn btn-hero-secondary">Fiches Élèves</a>
+                <a href="#/fiche-tech-ia" class="btn btn-hero-secondary">Fiches Outils EMI</a>
               </div>
             </div>
           </div>
@@ -337,7 +337,7 @@
       <button type="button" class="filter-chip" data-filter="mj">Maître du Jeu</button>
       <button type="button" class="filter-chip" data-filter="emi">Pédagogie EMI</button>
       <button type="button" class="filter-chip" data-filter="folklore">Folklore</button>
-      <button type="button" class="filter-chip" data-filter="fiches">Fiches Élèves</button>
+      <button type="button" class="filter-chip" data-filter="fiches">Fiches Outils EMI</button>
     </div>
 
     <div id="search-status" class="search-status"></div>
@@ -348,13 +348,13 @@
   <dialog id="projection-warning-dialog" class="modal-dialog warning-dialog" aria-labelledby="proj-warn-title">
     <div class="modal-body">
       <div class="warning-icon" aria-hidden="true">!</div>
-      <h2 id="proj-warn-title">Attention — Fiche réservée à l'enseignant</h2>
+      <h2 id="proj-warn-title">Attention — Fiche réservée au Maître du Jeu</h2>
       <p>
         La page actuellement ouverte contient des informations <strong>Maître du Jeu</strong> ou des coulisses du scénario.
-        La projeter devant les élèves risquerait de dévoiler l'ARG.
+        La projeter devant les participant·e·s risquerait de dévoiler l'ARG.
       </p>
       <div class="safe-sheets-box">
-        <p class="safe-sheets-title">Ouvrir et projeter une fiche élève sans spoiler :</p>
+        <p class="safe-sheets-title">Ouvrir et projeter une fiche outil sans spoiler :</p>
         <div id="safe-sheets-list" class="safe-sheets-list"></div>
       </div>
       <div class="modal-actions">

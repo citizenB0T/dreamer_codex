@@ -1,9 +1,9 @@
-# Module 3 — Profilage prédictif, biais, deepfakes & sécurité de l'IA (50 min)
+# Module 3 — Profilage prédictif, biais, deepfakes & sécurité de l'IA (45–60 min)
 
-> [!HORSJEU] Séquence pédagogique EMI (Hors-Jeu)
-> - **Public :** Secondaire supérieur FWB (4e–6e, 15–18 ans).
-> - **Durée :** 1 période (**50 minutes**).
-> - **Fiches élèves projetables :** [06. Profilage prédictif, Nudging & Bulles de filtre](#/fiche-profilage-bulles), [07. Droits d'auteur, Deepfakes & Sécurité des IA](#/fiche-deepfakes-securite) et [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore).
+> [!HORSJEU] Séquence EMI (Hors-Jeu)
+> - **Public :** Jeunes (15–18 ans) & tout public (FWB).
+> - **Durée :** 1 atelier (**45 à 60 minutes**).
+> - **Fiches outils projetables :** [06. Profilage prédictif, Nudging & Bulles de filtre](#/fiche-profilage-bulles), [07. Droits d'auteur, Deepfakes & Sécurité des IA](#/fiche-deepfakes-securite) et [09. Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore).
 > - **Référentiels mobilisés :** Digital Services Act (DSA — UE 2022/2065), AI Act (UE 2024/1689), CLEMI (*Aborder l'IA en classe* & *Désordres de l'information*), Média Animation ASBL (2026), UNESCO.
 
 ---
@@ -17,7 +17,7 @@ Ce module démonte les **mécanismes algorithmiques et techniques** à l'œuvre 
 > - **Enjeux réels :** Jusqu'où le profilage prédictif et le *nudging* (incitation douce) algorithmique réduisent-ils notre libre arbitre ? Quelles pratiques de manipulation subliminale sont explicitement interdites par l'**AI Act** européen ?
 
 > [!EMI] 2. Bulles de filtre et biais algorithmiques
-> - **Dans DREAMER :** Pour maximiser l'engagement, `n00bi` adapte ses réponses aux préférences de chaque élève, renforçant ses préjugés et polarisant la classe.
+> - **Dans DREAMER :** Pour maximiser l'engagement, `n00bi` adapte ses réponses aux préférences de chaque participant·e, renforçant ses préjugés et polarisant le groupe.
 > - **Enjeux réels :** Comment les algorithmes de recommandation (réseaux sociaux, chatbots personnalisés) créent-ils des chambres d'écho ? Pourquoi une IA entraînée sur des données humaines n'est-elle **jamais neutre** (biais d'entraînement et biais de confirmation) ?
 
 > [!EMI] 3. Droits d'auteur, numérisation destructive, deepfakes et intégrité de l'information
@@ -30,7 +30,7 @@ Ce module démonte les **mécanismes algorithmiques et techniques** à l'œuvre 
 
 ---
 
-## 2. Déroulé de la séance (50 minutes) : « Dans la boîte noire des algorithmes »
+## 2. Déroulé de la séance (45–60 minutes) : « Dans la boîte noire des algorithmes »
 
 ### 1. Mise en route — L'illusion de la neutralité (10 min)
 Posez cette question simple au tableau : **« Si on met les mêmes données dans une IA, donne-t-elle une réponse objective ? »**
@@ -42,7 +42,7 @@ Rappelez deux scènes de DREAMER :
 **Idée clé à retenir :** *« Garbage in, garbage out »* (et *« Bias in, bias out »*). Un modèle d'IA reflète les biais, les choix commerciaux et parfois les falsifications de ses données d'entraînement.
 
 ### 2. Étude de 3 mini-cas en îlots (25 min)
-Divisez la classe en groupes qui travaillent chacun sur l'un des 3 dossiers suivants (15 min de préparation + 10 min de restitution croisée) :
+Divisez le groupe en équipes qui travaillent chacune sur l'un des 3 dossiers suivants (15 min de préparation + 10 min de restitution croisée) :
 
 | Dossier | Scène DREAMER | Mission du groupe | Question clé pour le débat |
 | :--- | :--- | :--- | :--- |
@@ -64,6 +64,6 @@ Notez au tableau les trois leviers qui permettent de ne pas rester passif face a
 ## 3. Ressources clés pour préparer ou prolonger la séance
 
 - **CLEMI (France)** — Dossier *« Aborder l'IA en classe »* & Parcours *« Désordres de l'information »* : fiches prêtes à l'emploi sur les deepfakes et la lecture critique des images générées.
-- **Média Animation ASBL (2026)** — *Intelligences artificielles & Éducation aux Médias – 13 activités au sein du Tronc commun* (adaptables au secondaire supérieur pour analyser biais et production de contenus).
+- **Média Animation ASBL (2026)** — *Intelligences artificielles & Éducation aux Médias – 13 activités au sein du Tronc commun* (adaptables en animation jeunesse/citoyenne pour analyser biais et production de contenus).
 - **News Literacy Project — *RumorGuard*** : exemples visuels d'analyses étape par étape de fausses vidéos, comptes anonymes et images générées par IA.
 - **Union européenne** — Textes de référence : *AI Act* (Règlement (UE) 2024/1689) et *Digital Services Act* (Règlement (UE) 2022/2065).

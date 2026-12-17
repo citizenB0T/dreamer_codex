@@ -1,5 +1,5 @@
 /**
- * Application statique du portail enseignant — Projet DREAMER
+ * Application statique du portail Maître du Jeu — Projet DREAMER
  * Zéro build, 100 % compatible GitHub Pages (racine ou sous-dossier).
  */
 (function () {
@@ -11,12 +11,12 @@
     {
       siteTitle: "Projet DREAMER",
       siteSubtitle: "Guide Maître du Jeu & Kit Pédagogique EMI",
-      lockedTabTitle: "Espace Enseignant — Accès restreint",
+      lockedTabTitle: "Espace Maître du Jeu (MJ) — Accès restreint",
       accessCode: "DREAMER-MJ",
       accessHint: "",
       githubRepoUrl: "",
       githubBranch: "main",
-      institutionLabel: "Enseignement secondaire supérieur (FWB) • EMI & Citoyenneté numérique"
+      institutionLabel: "Éducation aux Médias & Citoyenneté numérique (FWB) • Ateliers jeunes & tout public"
     },
     window.DREAMER_CONFIG || {}
   );
@@ -170,6 +170,7 @@
     exitProjectionMode();
     closeMobileSidebar();
     els.body.classList.remove("is-home-page");
+    delete els.body.dataset.mood;
     els.body.dataset.locked = "true";
     els.appShell.hidden = true;
     els.studentShell.hidden = true;
@@ -218,7 +219,8 @@
     els.gate.hidden = true;
     els.appShell.hidden = true;
     els.studentShell.hidden = false;
-    document.title = (page.shortTitle || page.title) + " — Fiche Élève";
+    els.body.dataset.mood = "student";
+    document.title = (page.shortTitle || page.title) + " — Fiche Outil EMI";
 
     const publicSheets = getPublicStudentPages();
     els.studentTabs.innerHTML = publicSheets
@@ -234,7 +236,7 @@
       )
       .join("");
 
-    els.studentMarkdownBody.innerHTML = '<p class="loading-state">Chargement de la fiche élève...</p>';
+    els.studentMarkdownBody.innerHTML = '<p class="loading-state">Chargement de la fiche outil...</p>';
     try {
       const res = await fetch(BASE_PATH + "/" + page.file, { cache: "no-cache" });
       if (!res.ok) throw new Error("Impossible de charger la fiche (" + res.status + ")");
@@ -253,6 +255,7 @@
 
   function closePublicStudentView() {
     exitProjectionMode();
+    delete els.body.dataset.mood;
     els.studentShell.hidden = true;
     els.gate.hidden = false;
     document.title = CONFIG.lockedTabTitle;
@@ -445,7 +448,7 @@
     if (!state.manifest) return;
     const { pageId, anchor } = parseHash();
 
-    // En mode verrouillé, autoriser uniquement les fiches élèves publiques (sans spoiler)
+    // En mode verrouillé, autoriser uniquement les fiches outils publiques (sans spoiler)
     if (els.body.dataset.locked === "true") {
       const requested = state.pagesById[pageId];
       if (window.location.hash && requested && requested.projectable && requested.publicStudent) {
@@ -471,23 +474,70 @@
     }
   }
 
+  const KERNEL_MOOD_PAGES = new Set([
+    "nooiverse-leaks",
+    "nooiverse-code-opsec-folklore",
+    "nooiverse-m0l0ns-lexique",
+    "nooiverse-m0l0ns-dialogues"
+  ]);
+
+  function getPageMood(page) {
+    if (!page) return "editorial";
+    if (KERNEL_MOOD_PAGES.has(page.id)) return "kernel";
+    if (page.sectionId === "nooiverse") return "nooiverse";
+    if (page.sectionId === "folklore") return "folklore";
+    if (page.sectionId === "mj") return "mj";
+    if (page.sectionId === "emi") return "emi";
+    if (page.sectionId === "fiches") return "student";
+    return "editorial";
+  }
+
+  function getDossierCode(page) {
+    const prefixMap = {
+      depart: "IDX",
+      nooiverse: KERNEL_MOOD_PAGES.has(page.id) ? "M0L0N" : "NOO",
+      mj: "MJ",
+      emi: "EMI",
+      folklore: "FLK",
+      fiches: "ELV",
+      edition: "SYS"
+    };
+    const prefix = prefixMap[page.sectionId] || "DOC";
+    const sec = state.manifest && state.manifest.sections.find((s) => s.id === page.sectionId);
+    const idx = sec ? sec.items.findIndex((i) => i.id === page.id) + 1 : 1;
+    return prefix + "-" + String(idx).padStart(2, "0");
+  }
+
   async function loadPage(page) {
     state.currentPage = page;
     closeMobileSidebar();
     updateActiveNav(page.id);
     const isHome = page.id === "accueil";
+    const mood = getPageMood(page);
+    const dossierCode = getDossierCode(page);
     els.body.classList.toggle("is-home-page", isHome);
+    els.body.dataset.mood = mood;
+    const articleContainer = document.getElementById("article-container");
+    if (articleContainer) {
+      articleContainer.dataset.dossierCode = "CODEX // " + dossierCode;
+      articleContainer.dataset.mood = mood;
+    }
     if (els.homeHero) {
       els.homeHero.hidden = !isHome;
     }
     document.title = page.title + " — " + CONFIG.siteTitle;
-    els.printPageBadge.textContent = (page.badge || "") + (page.duration ? " • " + page.duration : "");
+    els.printPageBadge.textContent = dossierCode + " • " + (page.badge || "") + (page.duration ? " • " + page.duration : "");
 
-    // Meta bar
+    // Meta bar façon bordereau de dossier déclassifié
     const projPill = page.projectable
-      ? '<span class="meta-pill meta-pill-safe">✓ Projetable en classe (sans spoiler)</span>'
-      : '<span class="meta-pill meta-pill-mj">🔒 Usage enseignant uniquement</span>';
+      ? '<span class="meta-pill meta-pill-safe">✓ Projetable (sans spoiler)</span>'
+      : mood === "kernel"
+        ? '<span class="meta-pill meta-pill-kernel">⚡ Canal intercepté • Usage MJ</span>'
+        : '<span class="meta-pill meta-pill-mj">🔒 Dossier MJ uniquement</span>';
     els.pageMetaBar.innerHTML =
+      '<span class="meta-code">' +
+      escapeHtml(dossierCode) +
+      "</span>" +
       '<span class="meta-section">' +
       escapeHtml(page.sectionTitle) +
       "</span>" +
@@ -1051,7 +1101,7 @@
         els.gateError.hidden = true;
         unlockApp(els.gateRemember.checked);
       } else {
-        els.gateError.textContent = "Code incorrect. Vérifiez le code enseignant dans votre dossier de préparation.";
+        els.gateError.textContent = "Code incorrect. Vérifiez le code Maître du Jeu dans votre dossier de préparation.";
         els.gateError.hidden = false;
         els.gateInput.focus();
         els.gateInput.select();

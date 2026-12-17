@@ -3,7 +3,7 @@
 DREAMER repose sur une **architecture modulaire à deux entrées**. Dans le récit, l'**Expérience SOLO** sert de **préquelle** à l'**Expérience DIRIGÉE** — mais chaque parcours possède sa propre fin et se joue de manière **100 % autonome**.
 
 > [!IMPORTANT] Pourquoi cette séparation est aussi un garde-fou éthique ?
-> L'équipe DREAMER refuse de diffuser des faux tracts, rumeurs ou deepfakes hors d'un cadre éducatif médié. Le **SOLO** reste donc un **huis clos fermé et auto-débriefé** (mécanique intégrée de vérification + sortie sur `/menterie/`), tandis que la guerre d'information de terrain est **réservée à l'Expérience DIRIGÉE**, encadrée par un éducateur-MJ.
+> L'équipe DREAMER refuse de diffuser des faux tracts, rumeurs ou deepfakes hors d'un cadre médié. Le **SOLO** reste donc un **huis clos fermé et auto-débriefé** (mécanique intégrée de vérification + sortie sur `/menterie/`), tandis que la guerre d'information de terrain est **réservée à l'Expérience DIRIGÉE**, encadrée par un·e animateur·rice-MJ.
 
 ---
 
@@ -26,9 +26,9 @@ Quelle que soit l'issue, le joueur reçoit son **Bilan d'Esprit Critique** (jaug
 
 ## 2. L'Expérience DIRIGÉE — Parcours encadré & Terrain Namur *(Cycle Hiver → Printemps)*
 
-Destinée aux **classes de secondaire supérieur (4e–6e)**, **maisons de jeunesse** et **ateliers** disposant d'un éducateur-MJ, elle prend appui sur les conséquences du chiffrement de `CODEX-0` (sans exiger d'avoir joué le SOLO) :
+Destinée aux **maisons de jeunesse**, **bibliothèques**, **centres culturels**, **associations** et **ateliers** disposant d'un·e animateur·rice-MJ, elle prend appui sur les conséquences du chiffrement de `CODEX-0` (sans exiger d'avoir joué le SOLO) :
 
-- **Acte I — L'Infiltration Bienveillante *(Hiver — Étapes 1 & 2)* :** dissémination de tracts anonymes dans le local ([Étape 1](#/mj-etape-1)), suivie du bêta-test scolaire de `n00bi` en classe ([Étape 2](#/mj-etape-2) : collecte excessive + concours vers Namur).
+- **Acte I — L'Infiltration Bienveillante *(Hiver — Étapes 1 & 2)* :** dissémination de tracts anonymes dans le local ([Étape 1](#/mj-etape-1)), suivie du bêta-test de `n00bi` en atelier ([Étape 2](#/mj-etape-2) : collecte excessive + concours vers Namur).
 - **Acte II — La Fracture & la Sélection *(Fin d'hiver — Étape 3)* :** annonce de la victoire au concours ([Étape 3](#/mj-etape-3)) ; montée du malaise face au ciblage des jeunes et apparition des signaux folkloriques du Kernel.
 - **Acte III — Le Dénouement à Namur *(Printemps des Sciences — Étapes 4 & 5)* :** parcours mobile dans Namur ([Étape 4](#/mj-etape-4)) où l'affrontement NOO vs **Opération *Dubbelboos*** débloque les [4 *Leaks* internes](#/nooiverse-leaks) avant le **Dilemme du Conseil Numérique** (*Option A Resealing*, *Option B Poison Pill*, *Option C Open Codex* → débat sur la « 4e voie citoyenne »), suivi du débriefing hors-jeu et des 4 modules EMI ([Étape 5](#/emi-etape-5-debrief)).
 
@@ -38,7 +38,7 @@ Destinée aux **classes de secondaire supérieur (4e–6e)**, **maisons de jeune
 
 | Critère | Expérience SOLO | Expérience DIRIGÉE |
 | :--- | :--- | :--- |
-| **Public** | Tout public en autonomie en ligne. | Secondaire supérieur, maisons de jeunesse, ateliers encadrés. |
+| **Public** | Tout public en autonomie en ligne. | Maisons de jeunesse, bibliothèques, centres culturels, ateliers encadrés. |
 | **Format** | Huis clos web unique de **50–60 min**. | **4 étapes** sur plusieurs semaines + terrain à Namur + débriefing. |
 | **Clôture** | Pivot VPN (3 épilogues) + Bilan + `/menterie/`. | Dilemme du Conseil Numérique + Étape 5 + 4 modules EMI. |
-| **Lien narratif** | **Préquelle** : explique pourquoi `CODEX-0` est ciblé et verrouillé. | **Suite** : montre la riposte de NOO (accélération CHIMERA + écoles) et l'*Opération Dubbelboos*. |
+| **Lien narratif** | **Préquelle** : explique pourquoi `CODEX-0` est ciblé et verrouillé. | **Suite** : montre la riposte de NOO (accélération CHIMERA + déploiement `n00bi`) et l'*Opération Dubbelboos*. |

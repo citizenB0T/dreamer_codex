@@ -2,8 +2,8 @@
 
 Le **Nooiverse** est l'univers narratif du Projet **DREAMER**. Il relie **récit transmédia**, **culture numérique** (cybersécurité, OPSEC, IA), **folklore namurois/wallon** et **Éducation aux Médias (EMI)** — sur un **cycle annuel sans dates figées**, rejouable chaque année autour du **Printemps des Sciences** à Namur.
 
-> [!WARNING] Espace réservé aux éducateurs / CSEM / Maîtres du Jeu
-> Ne projetez pas les fiches du Nooiverse devant les élèves avant l'Étape 5. Pour la classe, utilisez les [10 Fiches Élèves sans spoiler](#/fiche-tech-ia).
+> [!WARNING] Espace réservé aux animateur·rices / CSEM / Maîtres du Jeu
+> Ne projetez pas les fiches du Nooiverse devant les participant·e·s avant l'Étape 5. Pour vos ateliers, utilisez les [10 Fiches Outils EMI sans spoiler](#/fiche-tech-ia).
 
 > [!NOTE] Graphie de l'assistant
 > L'assistant porte le nom technique **`n00bi`** dans les coulisses et le scénario, et la graphie marketing adoucie **`noobi`** sur la vitrine grand public `www.noo.be` (*« L'IA qui aide vos élèves à apprendre, pas à copier »*).

@@ -10,7 +10,7 @@ Dans le Nooiverse, **NOO (CHIMERA)** convoite précisément ce que les grands mo
 
 Conséquence immédiate dans le monde réel :
 - **Un savoir introuvable en un clic :** face aux défis de `n00bi` (Étape 2) ou aux indices rencontrés dans les rues de Namur (Étape 4), un moteur de recherche ou un chatbot généraliste ne suffit pas — ou hallucine.
-- **Un réflexe d'enquête humaine :** pour comprendre un terme dialectal (*crahia*, *ramponô*, *chiripe*, *arèdje*, *bout-à-tot*), retrouver une anecdote de quartier ou identifier une tradition locale, les jeunes sont amenés à **interroger leurs parents, leurs grands-parents, des voisins, des passants namurois, des archivistes ou des membres de confréries**.
+- **Un réflexe d'enquête humaine :** pour comprendre un terme dialectal (*crahia*, *ramponô*, *chiripe*, *arèdje*, *bout-à-tot*), retrouver une anecdote de quartier ou identifier une tradition locale, les participant·e·s sont amenés à **interroger leurs proches, leurs grands-parents, des voisins, des passants namurois, des archivistes ou des membres de confréries**.
 
 ---
 
@@ -33,6 +33,6 @@ DREAMER met directement en contraste deux visions de la mémoire collective :
 - **La privatisation extractive (fictive — NOO / CHIMERA) :** racheter des fonds uniques (*Fonds Delbrouck*, bandes de bateliers) et détruire les originaux physiques pour verrouiller un monopole commercial.
 - **La numérisation patrimoniale ouverte (réelle — institutions belges) :** préserver les originaux tout en partageant librement les archives avec les citoyens, comme le font **[Neptun (UNamur)](https://neptun.unamur.be)**, **[Numériques.be](https://www.numeriques.be)**, **[BelgicaPress (KBR)](https://www.belgicapress.be)**, le **Musée de la Vie wallonne**, la **Société Archéologique de Namur** et **FolkNam**.
 
-> [!EMI] Exploiter ce levier en classe ou en maison de jeunesse
+> [!EMI] Exploiter ce levier en atelier ou en maison de jeunesse
 > - Explorez les notices courtes de l'[Encyclopédie du folklore régional mobilisé](#/folklore-molons) et le [Répertoire des 21 sources wallonnes](#/folklore-sources).
-> - Projetez aux élèves la [Fiche 09 — Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) (100 % sans spoiler).
+> - Projetez au groupe la [Fiche 09 — Patrimoine, Numérisation destructive & Folklore](#/fiche-patrimoine-folklore) (100 % sans spoiler).

@@ -72,5 +72,5 @@ Cette fiche rassemble les **messages d'intrusion *live*** adressés au visiteur 
 <@sara_b> Parfait. C'est exactement pour ça qu'on a bâti ce réseau. On prépare la soupe, et on laisse les citoyens décider de la recette.
 ```
 
-> [!EMI] Exploitation pédagogique au débriefing (Module 4)
-> Le **Log 02** est une pépite pour animer un débat en classe : *« A-t-on le droit d'exagérer ou de mentir pour éveiller l'esprit critique face à une entreprise qui ment déjà ? »* — permettant de confronter la logique activiste du « Mentir Vrai » aux exigences déontologiques du journalisme et du statut légal de **lanceur d'alerte**.
+> [!EMI] Exploitation au débriefing (Module 4)
+> Le **Log 02** est une pépite pour animer un débat en groupe : *« A-t-on le droit d'exagérer ou de mentir pour éveiller l'esprit critique face à une entreprise qui ment déjà ? »* — permettant de confronter la logique activiste du « Mentir Vrai » aux exigences déontologiques du journalisme et du statut légal de **lanceur d'alerte**.

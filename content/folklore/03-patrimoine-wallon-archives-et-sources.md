@@ -4,8 +4,8 @@ Dans le **Nooiverse (v6.1)**, le programme **CHIMERA** de NOO illustre une déri
 
 À l'exact opposé de cette privatisation destructrice, de nombreuses **institutions publiques, universités, musées et bibliothèques belges** mènent depuis des décennies un travail exemplaire de **numérisation patrimoniale ouverte**, préservant les originaux tout en partageant la mémoire collective en bien commun.
 
-> [!EMI] Contraste clé pour vos cours (Module 2, Module 3 & Fiche élève 09)
-> Montrez aux élèves un portail réel comme **Neptun (UNamur)** ou **Numériques.be** en regard de la méthode fictive de NOO :
+> [!EMI] Contraste clé pour vos ateliers (Module 2, Module 3 & Fiche outil 09)
+> Montrez aux participant·e·s un portail réel comme **Neptun (UNamur)** ou **Numériques.be** en regard de la méthode fictive de NOO :
 > - **Numérisation patrimoniale publique :** conserve et restaure les documents physiques, cite les auteurs et sources, garantit un accès libre, gratuit et pérenne aux citoyens et chercheurs.
 > - **Numérisation extractive / destructive privée (CHIMERA) :** rachète ou aspire des œuvres rares sans consentement, peut détruire l'original pour créer un monopole numérique, et enferme le savoir dans un modèle commercial opaque.
 
