@@ -13,9 +13,31 @@
           "file": "content/00-accueil.md",
           "badge": "Guide",
           "badgeType": "editorial",
-          "duration": "5 min",
+          "duration": "3 min",
           "projectable": false,
-          "tags": ["accueil", "dreamer", "chronologie", "namur", "n00bi", "noo", "kernel"]
+          "tags": ["accueil", "dreamer", "chronologie", "namur", "n00bi", "noo", "kernel", "m0l0ns"]
+        },
+        {
+          "id": "arg-lexique",
+          "title": "Qu'est-ce qu'un ARG ? Principes & Lexique (14 notions)",
+          "shortTitle": "ARG & Lexique (14 notions)",
+          "file": "content/01-arg-et-lexique.md",
+          "badge": "Lexique",
+          "badgeType": "editorial",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["arg", "lexique", "transmedia", "unfiction", "tinag", "trailhead", "rabbit hole", "breadcrumbs", "red herring", "diegetique", "dead drop", "puppet master", "hive mind", "quatrieme mur"]
+        },
+        {
+          "id": "intergenerationnel-patrimoine",
+          "title": "Patrimoine local & interactions intergénérationnelles",
+          "shortTitle": "Patrimoine & Intergénérationnel",
+          "file": "content/02-patrimoine-et-lien-intergenerationnel.md",
+          "badge": "Médiation",
+          "badgeType": "editorial",
+          "duration": "3 min",
+          "projectable": false,
+          "tags": ["intergenerationnel", "patrimoine", "aines", "grands-parents", "wallon", "folklore", "fracture numerique", "biens communs", "neptun", "numeriques.be"]
         }
       ]
     },
@@ -26,36 +48,91 @@
       "items": [
         {
           "id": "nooiverse-bible",
-          "title": "Bienvenue dans le Nooiverse : Lore, Chronologie & CHIMERA (v6.1)",
-          "shortTitle": "Lore, Chronologie & CHIMERA",
+          "title": "Bienvenue dans le Nooiverse : L'essentiel & Chronologie (v6.1)",
+          "shortTitle": "01. L'essentiel & Chronologie",
           "file": "content/nooiverse/01-bienvenue-nooiverse.md",
-          "badge": "Nooiverse",
+          "badge": "v6.1",
           "badgeType": "nooiverse",
-          "duration": "Référence",
+          "duration": "3 min",
           "projectable": false,
-          "tags": ["nooiverse", "lore", "solo", "huis clos numerique", "bout-a-tot", "codex-0", "chimera", "dubbelboos", "argus", "mnemosyne", "namur", "printemps des sciences", "fonds delbrouck", "n00bi", "noo2", "nounou", "jeunes", "mineurs", "noo", "kernel"]
+          "tags": ["nooiverse", "lore", "chronologie", "cycle annuel", "argus", "mnemosyne", "chimera", "codex-0", "dubbelboos", "n00bi", "noo", "kernel", "m0l0ns"]
+        },
+        {
+          "id": "nooiverse-experiences",
+          "title": "Deux expériences complémentaires : SOLO & DIRIGÉE",
+          "shortTitle": "02. SOLO & DIRIGÉE",
+          "file": "content/nooiverse/02-solo-et-dirigee.md",
+          "badge": "Parcours",
+          "badgeType": "nooiverse",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["solo", "dirigee", "huis clos numerique", "vpn", "fact-checking inverse", "7 dossiers", "3 epilogues", "bilan esprit critique", "menterie", "printemps des sciences"]
+        },
+        {
+          "id": "nooiverse-jeunes-chimera",
+          "title": "Montée en tension : Pivot Jeunes (n00bi / NOO²) & Pillage CHIMERA",
+          "shortTitle": "03. Pivot Jeunes, NOO² & CHIMERA",
+          "file": "content/nooiverse/03-pivot-jeunes-noo2-et-chimera.md",
+          "badge": "Enjeux",
+          "badgeType": "nooiverse",
+          "duration": "4 min",
+          "projectable": false,
+          "tags": ["jeunes", "mineurs", "n00bi", "noo2", "nounou", "care", "ladbible", "chimera", "fonds delbrouck", "bateliers", "numerisation destructive", "dilemme"]
         },
         {
           "id": "nooiverse-personnages",
-          "title": "Galerie des 8 Personnages & Dossier des 4 Leaks",
-          "shortTitle": "Personnages & 4 Leaks NOO",
-          "file": "content/nooiverse/02-personnages-et-leaks.md",
-          "badge": "Nooiverse",
+          "title": "Galerie des 8 Personnages & Fractures internes",
+          "shortTitle": "04. Les 8 Personnages",
+          "file": "content/nooiverse/04-galerie-personnages.md",
+          "badge": "Profils",
           "badgeType": "nooiverse",
-          "duration": "8 profils · 4 leaks",
+          "duration": "4 min",
           "projectable": false,
-          "tags": ["personnages", "adrien delvaux", "dad", "claire vandenberghe", "thomas lemaire", "eleanor vance", "whitefield", "sara bellarbi", "guetteur", "damien delcourt", "sapeur", "julien pirotte", "fifre", "helene marchal", "voltigeur", "molon", "leaks", "dubbelboos", "radicalisation"]
+          "tags": ["personnages", "adrien delvaux", "dad", "grand mentor", "claire vandenberghe", "thomas lemaire", "eleanor vance", "whitefield", "sara bellarbi", "guetteur", "damien delcourt", "sapeur", "julien pirotte", "fifre", "helene marchal", "cercle des quarante"]
+        },
+        {
+          "id": "nooiverse-leaks",
+          "title": "Dossier des 4 Leaks internes de NOO (Artefacts jouables)",
+          "shortTitle": "05. Les 4 Leaks NOO",
+          "file": "content/nooiverse/05-dossier-4-leaks-noo.md",
+          "badge": "Leaks",
+          "badgeType": "nooiverse",
+          "duration": "4 artefacts",
+          "projectable": false,
+          "tags": ["leaks", "artefacts", "fonds delbrouck", "claire vandenberghe", "whitefield", "noo2", "nounou", "thomas lemaire", "matelote.sync", "menterie-seed"]
         },
         {
           "id": "nooiverse-code-opsec-folklore",
-          "title": "Code secret OPSEC, Culture numérique, Folklore & EMI",
-          "shortTitle": "Code OPSEC, Culture num. & EMI",
-          "file": "content/nooiverse/03-code-secret-culture-numerique-folklore.md",
-          "badge": "Pont",
+          "title": "Code secret OPSEC, Culture numérique & Pont EMI",
+          "shortTitle": "06. Code OPSEC & Culture num.",
+          "file": "content/nooiverse/06-code-opsec-et-culture-numerique.md",
+          "badge": "OPSEC",
           "badgeType": "nooiverse",
-          "duration": "Glossaire & Pont",
+          "duration": "5 min",
           "projectable": false,
-          "tags": ["opsec", "dlp", "ransomware", "supply chain", "proxy", "passphrase", "data poisoning", "backdoor", "data moat", "edge", "culture numerique", "cybersecurite", "code secret", "gw-chiripe", "relay-chwan", "node-chinel", "vault-bateliers", "edge-herbatte", "bout-a-tot.bin", "matelote.sync", "passe-pied.sh", "aredje.py", "menterie-seed", "dubbelboos", "folklore", "emi"]
+          "tags": ["opsec", "dlp", "ransomware", "supply chain", "proxy", "vpn", "passphrase", "data poisoning", "backdoor", "data moat", "edge", "dubbelboos", "gw-chiripe", "relay-chwan", "node-chinel", "vault-bateliers", "edge-herbatte", "bout-a-tot.bin", "matelote.sync", "passe-pied.sh", "aredje.py", "menterie-seed"]
+        },
+        {
+          "id": "nooiverse-m0l0ns-lexique",
+          "title": "Bible de langage des m0l0ns : Mentir Vrai & Argot cyber-wallon",
+          "shortTitle": "07. Lexique des m0l0ns",
+          "file": "content/nooiverse/07-lexique-des-m0l0ns.md",
+          "badge": "Cant",
+          "badgeType": "nooiverse",
+          "duration": "5 min",
+          "projectable": false,
+          "tags": ["m0l0ns", "mentir vrai", "cant", "cercle des quarante", "grand mentor", "soupe", "baluchon", "couyonnade", "crahia", "grisou", "rampono", "houppe", "bwes-d'bo", "blanc-moussi", "macrale", "arbalete", "terreau", "eclosion", "lumcon", "ecluse", "colombier", "soufre"]
+        },
+        {
+          "id": "nooiverse-m0l0ns-dialogues",
+          "title": "Dialogues & Intrusions des m0l0ns (SOLO & Logs IRC/Matrix)",
+          "shortTitle": "08. Dialogues & Logs m0l0ns",
+          "file": "content/nooiverse/08-dialogues-et-intrusions-m0l0ns.md",
+          "badge": "Logs",
+          "badgeType": "nooiverse",
+          "duration": "4 logs",
+          "projectable": false,
+          "tags": ["dialogues", "intrusions", "logs", "irc", "matrix", "sara_b", "hanneton_07", "menterie_40", "crahia_null", "terreau_profond", "soupe_populaire", "urgence_fosse", "cercle_des_40", "mentir vrai"]
         }
       ]
     },

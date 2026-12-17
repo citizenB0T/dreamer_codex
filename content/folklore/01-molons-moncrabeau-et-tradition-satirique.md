@@ -34,7 +34,7 @@ Chaque année, la Société Royale Moncrabeau organise le célèbre **concours a
 > [!KERNEL] Dans le code secret OPSEC du Nooiverse
 > - **`gw-chiripe`** : passerelle d'ingestion anonymisée du Kernel (clin d'œil à la *chiripe* qui « récolte » sans bruit) ; *« passer la chiripe »* signifie exfiltrer un document interne de NOO.
 > - **`menterie-seed`** : le paquet de *data poisoning* (fausses données) préparé pour l'Option B (*Poison Pill*), nommé d'après le concours de menteries de Moncrabeau.
-> - **`Molon-01` / `Molon-02`** : opérateurs clandestins chargés des opérations d'humour subversif et d'affichage terrain. *(Voir [Code OPSEC, Culture numérique & EMI](#/nooiverse-code-opsec-folklore)).*
+> - **`Molon-01` / `Molon-02`** : opérateurs clandestins chargés des opérations d'humour subversif et d'affichage terrain. *(Voir [Code OPSEC](#/nooiverse-code-opsec-folklore), [Lexique complet des `m0l0ns`](#/nooiverse-m0l0ns-lexique) et [Dialogues & Logs](#/nooiverse-m0l0ns-dialogues)).*
 
 ---
 

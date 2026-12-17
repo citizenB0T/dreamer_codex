@@ -1,49 +1,13 @@
-# Galerie des 8 Personnages & Dossier des 4 *Leaks* internes
+# Dossier des 4 *Leaks* internes de NOO *(Artefacts jouables)*
 
-Cette fiche du **Nooiverse (v6.1)** présente les visages humains (et les fractures internes) des deux camps, suivis des **4 documents *in-universe* fuités** (volontairement datés au jour/mois sans année pour rester rejouables chaque année) que les participants peuvent débloquer lors du terrain à Namur (Étape 4) ou analyser au débriefing (Étape 5).
+Ces **4 documents diégétiques** (volontairement datés au **jour/mois sans année** pour rester rejouables chaque année) sont débloqués sur le terrain à Namur (Étape 4) ou analysés lors du débriefing (Étape 5).
 
-> [!MJ] Pourquoi ces fractures internes sont-elles précieuses en classe ?
-> Elles empêchent une lecture manichéenne (« gentils contre méchants ») : chez NOO, une ancienne professeure sincère découvre avec effroi que l'entreprise utilise les adolescents et lorgne déjà sur les tout-petits (`NOO²`) ; chez Le Kernel, une ex-ingénieure attachée aux communs voit son mouvement radicalisé par un saboteur offensif.
-
----
-
-## 1. Les 8 personnages du Nooiverse (4 sphères)
-
-### Sphère NOO (entre hubris visionnaire, idéalisme EdTech et malaise interne)
-
-| Personnage | Fonction | Profil & fracture interne |
-| :--- | :--- | :--- |
-| **Adrien Delvaux (« DAD »)** *(fin de trentaine)* | Fondateur & CEO de NOO | Namurois brillant, recalé par l'université belge puis docteur à Tsinghua (Pékin). Persuadé qu'il bâtit l'IA européenne du consensus, mais pris en étau par les exigences financières de Whitefield jusqu'à couvrir la numérisation destructive, la collecte sur mineurs (`n00bi`) et les études exploratoires de **`NOO²`**. |
-| **Claire Vandenberghe** *(mi-trentaine)* | Directrice EdTech & Relations Écoles | Ancienne enseignante du secondaire, visage chaleureux de `www.noo.be` (*« L'IA qui aide vos élèves à apprendre, pas à copier »*). Découvre trop tard les champs intrusifs ajoutés dans `n00bi` et les rumeurs d'une « Phase 2 petite enfance » (**Leak #02**) — figure réaliste de l'idéalisme piégé dans l'*ethics-washing*. |
-| **Thomas Lemaire** *(fin de vingtaine)* | Ingénieur Infrastructure & Données | Basé entre Bruxelles et Namur. Pragmatique et mal à l'aise, il repère les traces techniques du Kernel dans `n00bi` (**Leak #04**) et s'inquiète que des mineurs soient « pris en sandwich » entre les deux camps. |
-
-### Sphère Whitefield Incorporated
-
-| Personnage | Fonction | Profil & rôle narratif |
-| :--- | :--- | :--- |
-| **Eleanor Vance** *(fin de quarantaine)* | Administratrice déléguée (Board NOO) | Froide et rationnelle, elle raisonne en termes d'actifs rares (*unindexed regional moat*) et de capture d'utilisateurs dès le plus jeune âge (*cradle-to-campus*). C'est elle qui exige l'accélération de CHIMERA à Namur, pousse discrètement la feuille de route **`NOO²` (« nounou »)** et recommande une simple charte volontaire pour rassurer les écoles (**Leak #03**). |
-
-### Sphère Le Kernel (fracture entre communs patrimoniaux et aile radicale)
-
-| Nom de code & Identité | Rôle | Profil & tension interne |
-| :--- | :--- | :--- |
-| **`Guetteur`** — **Sara Bellarbi** *(début de trentaine)* | Fondatrice du Kernel *(ex-CHIMERA, Charleroi)* | Licenciée à l'automne pour avoir refusé de signer la destruction du *Fonds Delbrouck* et contesté la collecte sur mineurs. Veut défendre les communs numériques par la révélation de preuves, mais **perd progressivement la main face à l'aile radicale** du groupe. |
-| **`Sapeur`** — **Damien Delcourt** *(début de trentaine)* | Architecte offensif *(aile radicale)* | Auteur du ransomware `bout-a-tot.bin` (huis clos SOLO), de la faille `matelote.sync`, des deepfakes de DAD et du pipeline `menterie-seed`. Galvanisé par la bascule de NOO vers les jeunes et `NOO²`, il est prêt à instrumentaliser les élèves sans scrupules (« la fin justifie les moyens »). |
-| **`Fifre`** — **Julien Pirotte** *(mi-trentaine)* | Architecte du code secret & médiateur patrimoine | Ex-collaborateur dialectologie de CHIMERA. Connaissant les angles morts de `n00bi`, il crée le **code secret OPSEC** wallon/folklorique, les clés dérivées d'archives rares et les énigmes de terrain. |
-
-### Sphère Locale Namuroise
-
-| Personnage | Fonction | Profil & rôle narratif |
-| :--- | :--- | :--- |
-| **Hélène Marchal** *(fin de cinquantaine)* | Archiviste & bibliothécaire patrimoniale (Namur) | Proche des cercles d'histoire locale (*Le Guetteur Wallon*, *Cahiers Wallons*). Première à alerter sur la disparition de fonds privés namurois rachetés par des sociétés-écrans ; ses alertes ignorées donnent une assise humaine au scandale CHIMERA. |
+> [!MJ] Clé pédagogique de lecture
+> **Les 3 premiers documents accablent NOO et Whitefield** (numérisation destructive, collecte intrusive sur mineurs, projet discret **`NOO²` / « nounou »**), tandis que **le 4e révèle aux élèves attentifs que Le Kernel aussi** détourne leurs téléphones comme chevaux de Troie.
 
 ---
 
-## 2. Dossier des 4 *Leaks* internes de NOO (artefacts jouables)
-
-Les 3 premiers documents accablent NOO et Whitefield (jusqu'à laisser entrevoir en filigrane le projet **`NOO²` / « nounou »**) ; le 4e révèle aux élèves attentifs que **Le Kernel aussi** détourne leurs téléphones à leur insu !
-
-### LEAK #01 — Bordereau CHIMERA : Fonds Delbrouck
+## LEAK #01 — Bordereau CHIMERA : Fonds Delbrouck
 
 ```text
 [CONFIDENTIEL INTERNE — NOO / PROJET CHIMERA]
@@ -69,7 +33,9 @@ Date : 14 octobre
    - Note : signalement de S. Bellarbi (refus de contre-signature) transmis à la Direction RH.
 ```
 
-### LEAK #02 — Échange e-mail interne : Claire Vandenberghe ↔ DAD
+---
+
+## LEAK #02 — Échange e-mail interne : Claire Vandenberghe ↔ DAD
 
 ```text
 De : Claire Vandenberghe <c.vandenberghe@noo.be>
@@ -120,7 +86,9 @@ Amitiés,
 DAD
 ```
 
-### LEAK #03 — Note confidentielle du Board (Whitefield Inc. → DAD)
+---
+
+## LEAK #03 — Note confidentielle du Board (Whitefield Inc. → DAD)
 
 ```text
 [STRICTLY CONFIDENTIAL — WHITEFIELD INCORPORATED / EUROPEAN AI VENTURES]
@@ -163,7 +131,9 @@ Regards,
 Eleanor Vance
 ```
 
-### LEAK #04 — Rapport d'incident technique (Thomas Lemaire)
+---
+
+## LEAK #04 — Rapport d'incident technique (Thomas Lemaire)
 
 ```text
 [INTERNAL INCIDENT LOG #INC-NAM-0311 — INFRASTRUCTURE NAMUR]

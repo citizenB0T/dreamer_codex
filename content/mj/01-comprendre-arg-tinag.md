@@ -15,7 +15,7 @@ Un **ARG** (jeu en réalité alternée) est une fiction interactive et **transm�
 - Les joueurs ne contrôlent pas un avatar : **ils jouent leur propre rôle** d'élèves du secondaire.
 - L'histoire réagit à leurs choix, leurs discussions et leurs enquêtes collectives.
 
-### Les 4 concepts clés à maîtriser
+### Les 4 concepts clés à maîtriser *(voir aussi le [Lexique complet de 14 notions : *breadcrumbs*, *trailhead*, *red herring*, *dead drop*…](#/arg-lexique))*
 
 | Concept | Définition | Traduction concrète dans DREAMER |
 | :--- | :--- | :--- |
